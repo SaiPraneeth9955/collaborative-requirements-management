@@ -1,0 +1,34 @@
+name: crm-feasibility
+services:
+  mongo:
+    image: mongo:8.0@sha256:409c6c0c62512e19f2b24460e17d5114ed147d555ef4b782d72c902cb816c81c
+    mem_limit: 768m
+    cpus: 1.5
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: crm_admin
+      MONGO_INITDB_ROOT_PASSWORD: ${CRM_MONGO_PASSWORD:?Set CRM_MONGO_PASSWORD}
+    entrypoint: ["/bin/bash", "-ec"]
+    command:
+      - |
+        umask 077
+        if [ ! -s /data/configdb/replica.key ]; then
+          openssl rand -base64 512 > /data/configdb/replica.key
+        fi
+        chown mongodb:mongodb /data/configdb/replica.key
+        exec docker-entrypoint.sh mongod --replSet crmrs --keyFile /data/configdb/replica.key --bind_ip_all --wiredTigerCacheSizeGB 0.25
+    ports:
+      - "127.0.0.1:27181:27017"
+    volumes:
+      - mongo-data:/data/db
+      - mongo-config:/data/configdb
+  redis:
+    image: redis:7.4-alpine@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
+    mem_limit: 128m
+    cpus: 0.5
+    command: ["redis-server", "--maxmemory", "64mb", "--maxmemory-policy", "noeviction", "--save", "", "--appendonly", "no"]
+    ports:
+      - "127.0.0.1:27281:6379"
+volumes:
+  mongo-data:
+  mongo-config:
+

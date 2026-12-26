@@ -1,0 +1,2 @@
+{"BlockIO":"401MB / 717MB","CPUPerc":"0.91%","Container":"crm-feasibility-mongo-1","ID":"14504da8dca6","MemPerc":"58.94%","MemUsage":"452.7MiB / 768MiB","Name":"crm-feasibility-mongo-1","NetIO":"196MB / 1.27GB","PIDs":"95"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.37%","Container":"crm-feasibility-redis-1","ID":"1bfb3f4741ef","MemPerc":"3.46%","MemUsage":"4.43MiB / 128MiB","Name":"crm-feasibility-redis-1","NetIO":"1.79MB / 2.01MB","PIDs":"6"}

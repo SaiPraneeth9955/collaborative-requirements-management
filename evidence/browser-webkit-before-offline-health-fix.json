@@ -1,0 +1,55 @@
+{
+  "started": "2026-12-25T14:53:43.710Z",
+  "engine": "webkit",
+  "checks": {
+    "authenticatedIndependentBrowsers": true,
+    "keyboardEditing": true,
+    "concurrentStructuredEditing": true,
+    "anchoredFeedback": true,
+    "reviewApprovalPublication": true,
+    "keyboardApproval": true,
+    "offlineReloadReconnect": true,
+    "structuredRevisionComparison": true,
+    "mobileNoHorizontalOverflow": true,
+    "authenticatedServerRenderedAccount": true,
+    "permissionManagementViaUI": true
+  },
+  "accessibility": [
+    {
+      "view": "editor",
+      "violations": []
+    },
+    {
+      "view": "published-review",
+      "violations": []
+    }
+  ],
+  "responsive": [
+    {
+      "width": 360,
+      "noOverflow": true
+    },
+    {
+      "width": 390,
+      "noOverflow": true
+    },
+    {
+      "width": 768,
+      "noOverflow": true
+    },
+    {
+      "width": 1024,
+      "noOverflow": true
+    },
+    {
+      "width": 1440,
+      "noOverflow": true
+    },
+    {
+      "width": 1920,
+      "noOverflow": true
+    }
+  ],
+  "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n    blocks: [\n      {\n+       content: 'Unauthorized offline update retained locally.',\n-       content: 'Offline recovered and edited again.',\n        id: '8199324d-fecf-4f92-8c80-5aaa9055a129',\n        kind: 'functional',\n        priority: 'normal',\n        rank: 100,\n        title: 'Payment authorization survives interruption'\n",
+  "finished": "2026-12-25T14:53:59.931Z"
+}

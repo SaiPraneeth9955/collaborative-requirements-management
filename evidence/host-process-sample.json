@@ -1,0 +1,23 @@
+[
+  {
+    "port": 3000,
+    "pid": 41628,
+    "workingSetBytes": 97685504,
+    "privateBytes": 91860992,
+    "cpuSeconds": 1.265625
+  },
+  {
+    "port": 27482,
+    "pid": 17120,
+    "workingSetBytes": 130293760,
+    "privateBytes": 150798336,
+    "cpuSeconds": 3.375
+  },
+  {
+    "port": 27481,
+    "pid": 20616,
+    "workingSetBytes": 158142464,
+    "privateBytes": 180555776,
+    "cpuSeconds": 5.59375
+  }
+]

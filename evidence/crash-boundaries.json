@@ -1,0 +1,354 @@
+{
+  "started": "2026-12-25T14:38:00.295Z",
+  "trials": [
+    {
+      "boundary": "before-update-commit",
+      "trial": 1,
+      "faultLog": "{\"event\":\"fault.boundary\",\"boundary\":\"before-update-commit\",\"identity\":\"5a7fb459-d9c5-4f6c-994a-b308e6de482c\"}",
+      "exitCode": 1,
+      "signal": null,
+      "ackObserved": false,
+      "beforeRetry": {
+        "committed": 0,
+        "updates": 0,
+        "snapshots": 0,
+        "sequence": 0,
+        "watermark": 0
+      },
+      "recoveryMs": 64844.56079999999,
+      "retryAck": {
+        "version": 1,
+        "type": "ack",
+        "id": "5a7fb459-d9c5-4f6c-994a-b308e6de482c",
+        "sequence": 1,
+        "duplicate": false
+      },
+      "reconstructed": {
+        "version": 1,
+        "blocks": [
+          {
+            "id": "f5f1652a-e2bd-410d-9bff-245baadb2f25",
+            "kind": "functional",
+            "rank": 0,
+            "priority": "high",
+            "title": "Durable requirement",
+            "content": "before-update-commit 1"
+          }
+        ]
+      },
+      "finalSequence": 1,
+      "success": true
+    },
+    {
+      "boundary": "before-update-commit",
+      "trial": 2,
+      "faultLog": "{\"event\":\"fault.boundary\",\"boundary\":\"before-update-commit\",\"identity\":\"e101dbcd-7c5f-4509-86af-950204ae6a7a\"}",
+      "exitCode": 1,
+      "signal": null,
+      "ackObserved": false,
+      "beforeRetry": {
+        "committed": 0,
+        "updates": 0,
+        "snapshots": 0,
+        "sequence": 0,
+        "watermark": 0
+      },
+      "recoveryMs": 87206.1081,
+      "retryAck": {
+        "version": 1,
+        "type": "ack",
+        "id": "e101dbcd-7c5f-4509-86af-950204ae6a7a",
+        "sequence": 1,
+        "duplicate": false
+      },
+      "reconstructed": {
+        "version": 1,
+        "blocks": [
+          {
+            "id": "19b3f3a5-f448-418d-8f58-0f95b17cf5cc",
+            "kind": "functional",
+            "rank": 0,
+            "priority": "high",
+            "title": "Durable requirement",
+            "content": "before-update-commit 2"
+          }
+        ]
+      },
+      "finalSequence": 1,
+      "success": true
+    },
+    {
+      "boundary": "after-update-commit",
+      "trial": 1,
+      "faultLog": "{\"event\":\"fault.boundary\",\"boundary\":\"after-update-commit\",\"identity\":\"d03cab2f-b068-407d-9b8a-7384047d8166\"}",
+      "exitCode": 1,
+      "signal": null,
+      "ackObserved": false,
+      "beforeRetry": {
+        "committed": 1,
+        "updates": 1,
+        "snapshots": 0,
+        "sequence": 1,
+        "watermark": 0
+      },
+      "recoveryMs": 62.25600000002305,
+      "retryAck": {
+        "version": 1,
+        "type": "ack",
+        "id": "d03cab2f-b068-407d-9b8a-7384047d8166",
+        "sequence": 1,
+        "duplicate": true
+      },
+      "reconstructed": {
+        "version": 1,
+        "blocks": [
+          {
+            "id": "56869614-cda7-46a6-9779-a1402d9265ba",
+            "kind": "functional",
+            "rank": 0,
+            "priority": "high",
+            "title": "Durable requirement",
+            "content": "after-update-commit 1"
+          }
+        ]
+      },
+      "finalSequence": 1,
+      "success": true
+    },
+    {
+      "boundary": "after-update-commit",
+      "trial": 2,
+      "faultLog": "{\"event\":\"fault.boundary\",\"boundary\":\"after-update-commit\",\"identity\":\"ee913d9a-3d01-43f0-b187-bd37057fd223\"}",
+      "exitCode": 1,
+      "signal": null,
+      "ackObserved": false,
+      "beforeRetry": {
+        "committed": 1,
+        "updates": 1,
+        "snapshots": 0,
+        "sequence": 1,
+        "watermark": 0
+      },
+      "recoveryMs": 69.00899999999092,
+      "retryAck": {
+        "version": 1,
+        "type": "ack",
+        "id": "ee913d9a-3d01-43f0-b187-bd37057fd223",
+        "sequence": 1,
+        "duplicate": true
+      },
+      "reconstructed": {
+        "version": 1,
+        "blocks": [
+          {
+            "id": "18928970-b367-4e65-897a-e31cd0a3c7b6",
+            "kind": "functional",
+            "rank": 0,
+            "priority": "high",
+            "title": "Durable requirement",
+            "content": "after-update-commit 2"
+          }
+        ]
+      },
+      "finalSequence": 1,
+      "success": true
+    },
+    {
+      "boundary": "after-ack-before-broadcast",
+      "trial": 1,
+      "faultLog": "{\"event\":\"fault.boundary\",\"boundary\":\"after-ack-before-broadcast\",\"identity\":\"76a34622-cd1f-41aa-9107-44089aa3daa5\"}",
+      "exitCode": 1,
+      "signal": null,
+      "ackObserved": true,
+      "beforeRetry": {
+        "committed": 1,
+        "updates": 1,
+        "snapshots": 0,
+        "sequence": 1,
+        "watermark": 0
+      },
+      "recoveryMs": 68.56450000000768,
+      "retryAck": {
+        "version": 1,
+        "type": "ack",
+        "id": "76a34622-cd1f-41aa-9107-44089aa3daa5",
+        "sequence": 1,
+        "duplicate": true
+      },
+      "reconstructed": {
+        "version": 1,
+        "blocks": [
+          {
+            "id": "534e4085-8c0b-4320-9e3e-14c4ac71663e",
+            "kind": "functional",
+            "rank": 0,
+            "priority": "high",
+            "title": "Durable requirement",
+            "content": "after-ack-before-broadcast 1"
+          }
+        ]
+      },
+      "finalSequence": 1,
+      "success": true
+    },
+    {
+      "boundary": "after-ack-before-broadcast",
+      "trial": 2,
+      "faultLog": "{\"event\":\"fault.boundary\",\"boundary\":\"after-ack-before-broadcast\",\"identity\":\"e50a70b6-4d7e-45f1-8481-e56a96272970\"}",
+      "exitCode": 1,
+      "signal": null,
+      "ackObserved": true,
+      "beforeRetry": {
+        "committed": 1,
+        "updates": 1,
+        "snapshots": 0,
+        "sequence": 1,
+        "watermark": 0
+      },
+      "recoveryMs": 84.03820000000997,
+      "retryAck": {
+        "version": 1,
+        "type": "ack",
+        "id": "e50a70b6-4d7e-45f1-8481-e56a96272970",
+        "sequence": 1,
+        "duplicate": true
+      },
+      "reconstructed": {
+        "version": 1,
+        "blocks": [
+          {
+            "id": "ceab4541-b612-432e-aae0-ceee48fdca49",
+            "kind": "functional",
+            "rank": 0,
+            "priority": "high",
+            "title": "Durable requirement",
+            "content": "after-ack-before-broadcast 2"
+          }
+        ]
+      },
+      "finalSequence": 1,
+      "success": true
+    },
+    {
+      "boundary": "during-snapshot",
+      "trial": 1,
+      "faultLog": "{\"event\":\"fault.boundary\",\"boundary\":\"during-snapshot\",\"identity\":\"c9e6b081-c823-4255-bc50-8bdd44550ab0\"}",
+      "exitCode": 1,
+      "signal": null,
+      "ackObserved": false,
+      "beforeRetry": {
+        "committed": 1,
+        "updates": 1,
+        "snapshots": 0,
+        "sequence": 1,
+        "watermark": 0
+      },
+      "reconstructed": {
+        "version": 1,
+        "blocks": [
+          {
+            "id": "4c0d27f6-de6f-45f2-be2f-b5fb720646ad",
+            "kind": "functional",
+            "rank": 0,
+            "priority": "high",
+            "title": "Durable requirement",
+            "content": "during-snapshot 1"
+          }
+        ]
+      },
+      "finalSequence": 1,
+      "success": true
+    },
+    {
+      "boundary": "during-snapshot",
+      "trial": 2,
+      "faultLog": "{\"event\":\"fault.boundary\",\"boundary\":\"during-snapshot\",\"identity\":\"a71aec3a-4516-4d7b-ba54-39b309fe61a4\"}",
+      "exitCode": 1,
+      "signal": null,
+      "ackObserved": false,
+      "beforeRetry": {
+        "committed": 1,
+        "updates": 1,
+        "snapshots": 0,
+        "sequence": 1,
+        "watermark": 0
+      },
+      "reconstructed": {
+        "version": 1,
+        "blocks": [
+          {
+            "id": "5f1dd424-4e6b-4587-8134-7fbcc6018314",
+            "kind": "functional",
+            "rank": 0,
+            "priority": "high",
+            "title": "Durable requirement",
+            "content": "during-snapshot 2"
+          }
+        ]
+      },
+      "finalSequence": 1,
+      "success": true
+    },
+    {
+      "boundary": "during-compaction",
+      "trial": 1,
+      "faultLog": "{\"event\":\"fault.boundary\",\"boundary\":\"during-compaction\",\"identity\":\"fe361811-e33b-45ab-b46d-6f82c196c0a3\"}",
+      "exitCode": 1,
+      "signal": null,
+      "ackObserved": false,
+      "beforeRetry": {
+        "committed": 1,
+        "updates": 1,
+        "snapshots": 0,
+        "sequence": 1,
+        "watermark": 0
+      },
+      "reconstructed": {
+        "version": 1,
+        "blocks": [
+          {
+            "id": "6240f9c8-6fcb-4f9c-ae49-67c0583b2c54",
+            "kind": "functional",
+            "rank": 0,
+            "priority": "high",
+            "title": "Durable requirement",
+            "content": "during-compaction 1"
+          }
+        ]
+      },
+      "finalSequence": 1,
+      "success": true
+    },
+    {
+      "boundary": "during-compaction",
+      "trial": 2,
+      "faultLog": "{\"event\":\"fault.boundary\",\"boundary\":\"during-compaction\",\"identity\":\"36fafdcf-2661-4c1c-bc4c-23077f169a2e\"}",
+      "exitCode": 1,
+      "signal": null,
+      "ackObserved": false,
+      "beforeRetry": {
+        "committed": 1,
+        "updates": 1,
+        "snapshots": 0,
+        "sequence": 1,
+        "watermark": 0
+      },
+      "reconstructed": {
+        "version": 1,
+        "blocks": [
+          {
+            "id": "5c22a181-a6ed-4602-9945-9f457325a722",
+            "kind": "functional",
+            "rank": 0,
+            "priority": "high",
+            "title": "Durable requirement",
+            "content": "during-compaction 2"
+          }
+        ]
+      },
+      "finalSequence": 1,
+      "success": true
+    }
+  ],
+  "finished": "2026-12-25T14:46:37.976Z"
+}

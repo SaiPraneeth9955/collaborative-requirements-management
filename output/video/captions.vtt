@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.315 --> 00:00:07.187
+Two independently authenticated engineers open the same requirements document.
+
+00:00:07.187 --> 00:00:14.366
+Morgan authors a functional requirement while Samira adds a separate acceptance criterion.
+
+00:00:14.366 --> 00:00:18.387
+Morgan disconnects and edits the requirement locally. The durable status is withdrawn.
+
+00:00:18.387 --> 00:00:24.234
+Reloading the offline shell restores the local Yjs document from IndexedDB.
+
+00:00:24.234 --> 00:00:31.435
+The gateway revalidates access and acknowledges the pending update after MongoDB commit.
+
+00:00:31.435 --> 00:00:37.529
+A comment references the requirement identity and relative position, while the draft remains editable.
+
+00:00:37.529 --> 00:00:43.629
+A review snapshot captures the current update sequence and canonical content hash.
+
+00:00:43.629 --> 00:00:51.782
+Samira selects the frozen revision and approves the exact snapshot identity and hash.
+
+00:00:51.782 --> 00:00:58.830
+Publication references the recorded approval and the same immutable snapshot.
+
+00:00:58.830 --> 00:01:06.886
+The working draft changes again, while the published review remains the original revision.
+
+00:01:06.886 --> 00:01:12.780
+The review comparison shows the field-level draft change without modifying frozen requirements.
+
+00:01:12.780 --> 00:01:20.780
+Recorded benchmark evidence: 900 of 900 updates reached every peer during three ten-client dual-gateway measurement windows.

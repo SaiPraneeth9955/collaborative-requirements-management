@@ -1,0 +1,86 @@
+[
+  {
+    "text": "Two independently authenticated engineers open the same requirements document.",
+    "startMs": 315,
+    "endMs": 7187,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Morgan authors a functional requirement while Samira adds a separate acceptance criterion.",
+    "startMs": 7187,
+    "endMs": 14366,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Morgan disconnects and edits the requirement locally. The durable status is withdrawn.",
+    "startMs": 14366,
+    "endMs": 18387,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Reloading the offline shell restores the local Yjs document from IndexedDB.",
+    "startMs": 18387,
+    "endMs": 24234,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "The gateway revalidates access and acknowledges the pending update after MongoDB commit.",
+    "startMs": 24234,
+    "endMs": 31435,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "A comment references the requirement identity and relative position, while the draft remains editable.",
+    "startMs": 31435,
+    "endMs": 37529,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "A review snapshot captures the current update sequence and canonical content hash.",
+    "startMs": 37529,
+    "endMs": 43629,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Samira selects the frozen revision and approves the exact snapshot identity and hash.",
+    "startMs": 43629,
+    "endMs": 51782,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Publication references the recorded approval and the same immutable snapshot.",
+    "startMs": 51782,
+    "endMs": 58830,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "The working draft changes again, while the published review remains the original revision.",
+    "startMs": 58830,
+    "endMs": 66886,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "The review comparison shows the field-level draft change without modifying frozen requirements.",
+    "startMs": 66886,
+    "endMs": 72780,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Recorded benchmark evidence: 900 of 900 updates reached every peer during three ten-client dual-gateway measurement windows.",
+    "startMs": 72780,
+    "endMs": 80780,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

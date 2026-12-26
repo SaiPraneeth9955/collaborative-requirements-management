@@ -1,0 +1,6000 @@
+{
+  "started": "2026-12-25T10:01:28.708Z",
+  "methodology": {
+    "warmupSec": 5,
+    "measureSec": 10,
+    "repetitions": 1,
+    "profiles": [
+      "single",
+      "dual"
+    ],
+    "clients": [
+      2,
+      5,
+      10
+    ],
+    "operation": "one deterministic six-character append to client-owned Y.Text per client per second; no update backlog admission cap in generator",
+    "peerVisibility": "all other replicas have observed the exact operation marker",
+    "fixture": "one structured block per client",
+    "mode": "real WebSocket clients, not browser rendering"
+  },
+  "hardware": {
+    "cpu": "AMD Ryzen 7 6800H with Radeon Graphics         ",
+    "threads": 16,
+    "memory": 16387997696,
+    "node": "v24.20.0"
+  },
+  "runs": [
+    {
+      "profile": "single",
+      "clients": 2,
+      "repetition": 1,
+      "started": "2026-12-25T10:01:28.964Z",
+      "samples": [
+        {
+          "id": "0f242a44-34ee-4cfb-9bec-1c7ad519dd86",
+          "owner": 0,
+          "block": "ba7222e8-ad3b-4271-bda9-13d578dcbae8",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 41.27400000000034,
+          "peerMs": 50.74200000000019,
+          "seenPeers": 1
+        },
+        {
+          "id": "fe5c423f-bb4d-4433-ba80-ac63e742d7d1",
+          "owner": 1,
+          "block": "110a53d1-10a3-4388-b703-32ba0de84421",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 22.302999999999884,
+          "peerMs": 54.19329999999991,
+          "seenPeers": 1
+        },
+        {
+          "id": "23e2a71f-0839-42aa-9045-953c318aea19",
+          "owner": 0,
+          "block": "ba7222e8-ad3b-4271-bda9-13d578dcbae8",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 23.314800000000105,
+          "peerMs": 63.23700000000008,
+          "seenPeers": 1
+        },
+        {
+          "id": "c6129c79-49a1-4eb8-85b5-a618c9dd42b4",
+          "owner": 1,
+          "block": "110a53d1-10a3-4388-b703-32ba0de84421",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 44.6532000000002,
+          "peerMs": 58.660199999999804,
+          "seenPeers": 1
+        },
+        {
+          "id": "b53b7a62-ea4b-4143-8f21-2e27167eae29",
+          "owner": 0,
+          "block": "ba7222e8-ad3b-4271-bda9-13d578dcbae8",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 34.48670000000038,
+          "peerMs": 41.714100000000144,
+          "seenPeers": 1
+        },
+        {
+          "id": "a5d9e044-4dbe-4da8-b700-66058dab63d1",
+          "owner": 1,
+          "block": "110a53d1-10a3-4388-b703-32ba0de84421",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 19.632800000000316,
+          "peerMs": 44.39050000000043,
+          "seenPeers": 1
+        },
+        {
+          "id": "5a41528d-8f3b-4f29-85dc-d92adc67f07d",
+          "owner": 0,
+          "block": "ba7222e8-ad3b-4271-bda9-13d578dcbae8",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 23.539200000000164,
+          "peerMs": 53.89459999999963,
+          "seenPeers": 1
+        },
+        {
+          "id": "04698063-5ee1-45d2-9cd3-ab8e7521a72b",
+          "owner": 1,
+          "block": "110a53d1-10a3-4388-b703-32ba0de84421",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 41.0025999999998,
+          "peerMs": 49.65399999999954,
+          "seenPeers": 1
+        },
+        {
+          "id": "e72009d0-bc76-4a30-9f38-8578058f323a",
+          "owner": 0,
+          "block": "ba7222e8-ad3b-4271-bda9-13d578dcbae8",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 41.35999999999967,
+          "peerMs": 58.09090000000015,
+          "seenPeers": 1
+        },
+        {
+          "id": "612058ec-5733-4a6f-a043-dcdbaf6eb810",
+          "owner": 1,
+          "block": "110a53d1-10a3-4388-b703-32ba0de84421",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 21.490200000000186,
+          "peerMs": 52.67900000000009,
+          "seenPeers": 1
+        },
+        {
+          "id": "f408ac4d-a276-4b78-9fcc-fcebe0599cfc",
+          "owner": 0,
+          "block": "ba7222e8-ad3b-4271-bda9-13d578dcbae8",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 21.342099999999846,
+          "peerMs": 50.76100000000042,
+          "seenPeers": 1
+        },
+        {
+          "id": "a36e6956-0f3b-47e3-9746-2cd181be9594",
+          "owner": 1,
+          "block": "110a53d1-10a3-4388-b703-32ba0de84421",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 35.53740000000016,
+          "peerMs": 43.0009,
+          "seenPeers": 1
+        },
+        {
+          "id": "30ce60fe-c85c-4ee3-859e-dea80c6c112f",
+          "owner": 0,
+          "block": "ba7222e8-ad3b-4271-bda9-13d578dcbae8",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 40.051400000000285,
+          "peerMs": 58.66699999999946,
+          "seenPeers": 1
+        },
+        {
+          "id": "fe43505c-bf13-4085-b199-d183c6432fe6",
+          "owner": 1,
+          "block": "110a53d1-10a3-4388-b703-32ba0de84421",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 18.22689999999966,
+          "peerMs": 51.81290000000081,
+          "seenPeers": 1
+        },
+        {
+          "id": "0e3c160f-771d-4131-ae4f-165bc4adf5da",
+          "owner": 0,
+          "block": "ba7222e8-ad3b-4271-bda9-13d578dcbae8",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 17.80749999999898,
+          "peerMs": 54.0604000000003,
+          "seenPeers": 1
+        },
+        {
+          "id": "63943f45-9ebf-44a0-bed4-2f5adb701004",
+          "owner": 1,
+          "block": "110a53d1-10a3-4388-b703-32ba0de84421",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 37.48250000000007,
+          "peerMs": 44.18790000000081,
+          "seenPeers": 1
+        },
+        {
+          "id": "442a1602-75e7-4cbc-bc9e-616b5ba527bf",
+          "owner": 0,
+          "block": "ba7222e8-ad3b-4271-bda9-13d578dcbae8",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 17.582099999999627,
+          "peerMs": 46.983399999999165,
+          "seenPeers": 1
+        },
+        {
+          "id": "54dbe21a-ba70-4f6c-b0da-bb83eb496e39",
+          "owner": 1,
+          "block": "110a53d1-10a3-4388-b703-32ba0de84421",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 34.130699999999706,
+          "peerMs": 44.29600000000028,
+          "seenPeers": 1
+        },
+        {
+          "id": "8b37c32f-b33f-41f3-a320-9de2aa2afafc",
+          "owner": 0,
+          "block": "ba7222e8-ad3b-4271-bda9-13d578dcbae8",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 19.454799999999523,
+          "peerMs": 53.079499999999825,
+          "seenPeers": 1
+        },
+        {
+          "id": "42b82a33-5cad-4e11-a6f5-898731b1fcf1",
+          "owner": 1,
+          "block": "110a53d1-10a3-4388-b703-32ba0de84421",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 38.56840000000011,
+          "peerMs": 49.62169999999969,
+          "seenPeers": 1
+        },
+        {
+          "id": "0269dcd7-320a-4ccc-832f-0bfa09e85c54",
+          "owner": 0,
+          "block": "ba7222e8-ad3b-4271-bda9-13d578dcbae8",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 46.67699999999968,
+          "peerMs": 56.30619999999908,
+          "seenPeers": 1
+        },
+        {
+          "id": "934ff471-9b32-475f-9bd6-d32d1e1cb506",
+          "owner": 1,
+          "block": "110a53d1-10a3-4388-b703-32ba0de84421",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 24.909200000000055,
+          "peerMs": 59.658799999999246,
+          "seenPeers": 1
+        },
+        {
+          "id": "d4836e0b-0946-4aa7-bc9e-88e0b6046df2",
+          "owner": 0,
+          "block": "ba7222e8-ad3b-4271-bda9-13d578dcbae8",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 40.693099999998594,
+          "peerMs": 52.71669999999904,
+          "seenPeers": 1
+        },
+        {
+          "id": "16fcac74-22e0-4feb-8cab-9e024f684b58",
+          "owner": 1,
+          "block": "110a53d1-10a3-4388-b703-32ba0de84421",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 23.094699999999648,
+          "peerMs": 54.78759999999966,
+          "seenPeers": 1
+        },
+        {
+          "id": "8ad19de8-f4c6-4600-8db9-97d22080b8d9",
+          "owner": 0,
+          "block": "ba7222e8-ad3b-4271-bda9-13d578dcbae8",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 39.11409999999887,
+          "peerMs": 46.49619999999959,
+          "seenPeers": 1
+        },
+        {
+          "id": "85e3ed9d-93de-4520-aeb5-4975af1d2fc3",
+          "owner": 1,
+          "block": "110a53d1-10a3-4388-b703-32ba0de84421",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 22.062200000000303,
+          "peerMs": 55.65240000000085,
+          "seenPeers": 1
+        },
+        {
+          "id": "c45ff0c1-f061-49e9-8bdd-d191a8932021",
+          "owner": 0,
+          "block": "ba7222e8-ad3b-4271-bda9-13d578dcbae8",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 48.077400000000125,
+          "peerMs": 57.46349999999984,
+          "seenPeers": 1
+        },
+        {
+          "id": "3f1b06ce-67d0-450d-ad6d-d134dc71acd3",
+          "owner": 1,
+          "block": "110a53d1-10a3-4388-b703-32ba0de84421",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 28.024499999999534,
+          "peerMs": 65.59709999999905,
+          "seenPeers": 1
+        },
+        {
+          "id": "392c31eb-a3af-455e-a542-46cfc00d4685",
+          "owner": 0,
+          "block": "ba7222e8-ad3b-4271-bda9-13d578dcbae8",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 23.13550000000032,
+          "peerMs": 60.91349999999875,
+          "seenPeers": 1
+        },
+        {
+          "id": "38609701-d8d6-4bcc-8edf-a45919084e6d",
+          "owner": 1,
+          "block": "110a53d1-10a3-4388-b703-32ba0de84421",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 47.509900000000926,
+          "peerMs": 51.28240000000005,
+          "seenPeers": 1
+        }
+      ],
+      "errors": [],
+      "resources": [
+        {
+          "phase": "before",
+          "hostFreeBytes": 2306637824,
+          "containers": [
+            {
+              "BlockIO": "401MB / 36.6MB",
+              "CPUPerc": "1.30%",
+              "Container": "crm-feasibility-mongo-1",
+              "ID": "14504da8dca6",
+              "MemPerc": "63.56%",
+              "MemUsage": "488.2MiB / 768MiB",
+              "Name": "crm-feasibility-mongo-1",
+              "NetIO": "5.41MB / 3.22MB",
+              "PIDs": "96"
+            },
+            {
+              "BlockIO": "31.6MB / 0B",
+              "CPUPerc": "0.35%",
+              "Container": "crm-feasibility-redis-1",
+              "ID": "1bfb3f4741ef",
+              "MemPerc": "5.50%",
+              "MemUsage": "7.039MiB / 128MiB",
+              "Name": "crm-feasibility-redis-1",
+              "NetIO": "94.8kB / 86.2kB",
+              "PIDs": "6"
+            }
+          ],
+          "harnessRss": 84791296
+        },
+        {
+          "phase": "after",
+          "hostFreeBytes": 2248355840,
+          "containers": [
+            {
+              "BlockIO": "401MB / 37.6MB",
+              "CPUPerc": "1.44%",
+              "Container": "crm-feasibility-mongo-1",
+              "ID": "14504da8dca6",
+              "MemPerc": "63.49%",
+              "MemUsage": "487.6MiB / 768MiB",
+              "Name": "crm-feasibility-mongo-1",
+              "NetIO": "6.08MB / 4.46MB",
+              "PIDs": "96"
+            },
+            {
+              "BlockIO": "31.6MB / 0B",
+              "CPUPerc": "0.39%",
+              "Container": "crm-feasibility-redis-1",
+              "ID": "1bfb3f4741ef",
+              "MemPerc": "6.24%",
+              "MemUsage": "7.992MiB / 128MiB",
+              "Name": "crm-feasibility-redis-1",
+              "NetIO": "112kB / 105kB",
+              "PIDs": "6"
+            }
+          ],
+          "harnessRss": 75874304
+        }
+      ],
+      "atMeasurementEnd": {
+        "submitted": 20,
+        "accepted": 20,
+        "peerVisible": 20
+      },
+      "drainMs": 0.23909999999887077,
+      "logicalConvergence": true,
+      "ack": {
+        "count": 20,
+        "p50": 28.024499999999534,
+        "p95": 47.509900000000926,
+        "p99": null
+      },
+      "peer": {
+        "count": 20,
+        "p50": 52.71669999999904,
+        "p95": 60.91349999999875,
+        "p99": null
+      },
+      "finished": "2026-12-25T10:01:47.430Z"
+    },
+    {
+      "profile": "single",
+      "clients": 5,
+      "repetition": 1,
+      "started": "2026-12-25T10:01:47.432Z",
+      "samples": [
+        {
+          "id": "1f802ef0-36c1-48ed-8504-1ff5fbebf361",
+          "owner": 0,
+          "block": "1e309ec5-58ec-46fd-859b-022eda43ba29",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 110.36490000000049,
+          "peerMs": 174.57110000000102,
+          "seenPeers": 4
+        },
+        {
+          "id": "b8cb0d99-cc43-43ed-b92f-9ca564f6c2a7",
+          "owner": 1,
+          "block": "da8867ae-590c-45d7-afa1-9141b35a2b27",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 61.46980000000258,
+          "peerMs": 174.34760000000097,
+          "seenPeers": 4
+        },
+        {
+          "id": "bf1d6914-8914-414e-a8cd-fedb14da7702",
+          "owner": 2,
+          "block": "84376472-d10b-4c54-815c-dd430fc32adf",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 28.058000000000902,
+          "peerMs": 174.20630000000165,
+          "seenPeers": 4
+        },
+        {
+          "id": "1acd0678-e5a5-4d42-961b-764c5da410e0",
+          "owner": 3,
+          "block": "2a8eb900-83bc-4f50-a180-8202fbade00c",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 159.1942999999992,
+          "peerMs": 195.6929999999993,
+          "seenPeers": 4
+        },
+        {
+          "id": "9fd0b914-4706-4178-9d37-8a938a014d99",
+          "owner": 4,
+          "block": "7eac81d9-44a2-41ce-b46a-6e58888b9213",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 79.75950000000012,
+          "peerMs": 173.96099999999933,
+          "seenPeers": 4
+        },
+        {
+          "id": "2eaa980a-5051-4c52-9c53-4f63f8bf6059",
+          "owner": 0,
+          "block": "1e309ec5-58ec-46fd-859b-022eda43ba29",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 24.931000000000495,
+          "peerMs": 402.64010000000053,
+          "seenPeers": 4
+        },
+        {
+          "id": "be57fac2-f69f-48b6-b0dc-4307f51ecffe",
+          "owner": 1,
+          "block": "da8867ae-590c-45d7-afa1-9141b35a2b27",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 46.507400000002235,
+          "peerMs": 402.3633000000009,
+          "seenPeers": 4
+        },
+        {
+          "id": "7ff1aff3-7535-4e48-9848-1021a8662ba3",
+          "owner": 2,
+          "block": "84376472-d10b-4c54-815c-dd430fc32adf",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 61.375199999998586,
+          "peerMs": 402.18429999999717,
+          "seenPeers": 4
+        },
+        {
+          "id": "a73cd5d8-095f-4e61-9bc9-98f57ff48cb8",
+          "owner": 3,
+          "block": "2a8eb900-83bc-4f50-a180-8202fbade00c",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 139.62059999999838,
+          "peerMs": 402.02400000000125,
+          "seenPeers": 4
+        },
+        {
+          "id": "30a48cc7-94f9-489e-9758-f87b08fef7cc",
+          "owner": 4,
+          "block": "7eac81d9-44a2-41ce-b46a-6e58888b9213",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 345.1978999999992,
+          "peerMs": 411.2498999999989,
+          "seenPeers": 4
+        },
+        {
+          "id": "1f3efa43-7a9b-4380-9860-3032e4eee027",
+          "owner": 0,
+          "block": "1e309ec5-58ec-46fd-859b-022eda43ba29",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 38.087899999998626,
+          "peerMs": 200.72929999999906,
+          "seenPeers": 4
+        },
+        {
+          "id": "f7e18b23-52ec-43a4-853a-c94df28011f5",
+          "owner": 1,
+          "block": "da8867ae-590c-45d7-afa1-9141b35a2b27",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 84.20379999999932,
+          "peerMs": 200.4981000000007,
+          "seenPeers": 4
+        },
+        {
+          "id": "1e78c7eb-2484-4746-bd38-4a0a9a424fc3",
+          "owner": 2,
+          "block": "84376472-d10b-4c54-815c-dd430fc32adf",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 18.405500000000757,
+          "peerMs": 200.3636000000006,
+          "seenPeers": 4
+        },
+        {
+          "id": "b26994d9-570e-4753-a4c2-f8b096c2e159",
+          "owner": 3,
+          "block": "2a8eb900-83bc-4f50-a180-8202fbade00c",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 63.3579000000027,
+          "peerMs": 200.25750000000335,
+          "seenPeers": 4
+        },
+        {
+          "id": "d88d9235-4077-4b76-9624-6a3c362795ce",
+          "owner": 4,
+          "block": "7eac81d9-44a2-41ce-b46a-6e58888b9213",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 179.79379999999946,
+          "peerMs": 398.5701000000008,
+          "seenPeers": 4
+        },
+        {
+          "id": "38a5151a-e661-4b4e-a022-c728761208c7",
+          "owner": 0,
+          "block": "1e309ec5-58ec-46fd-859b-022eda43ba29",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 109.39869999999792,
+          "peerMs": 273.60819999999876,
+          "seenPeers": 4
+        },
+        {
+          "id": "c4fee231-2673-4c83-91ee-d03ae625e9d5",
+          "owner": 1,
+          "block": "da8867ae-590c-45d7-afa1-9141b35a2b27",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 79.46180000000095,
+          "peerMs": 199.48530000000028,
+          "seenPeers": 4
+        },
+        {
+          "id": "e6a39dc1-1a3f-47de-b130-f75209265b08",
+          "owner": 2,
+          "block": "84376472-d10b-4c54-815c-dd430fc32adf",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 22.521100000001752,
+          "peerMs": 199.39390000000276,
+          "seenPeers": 4
+        },
+        {
+          "id": "5bcb22f6-700e-4af7-9fa6-1afe34b5e374",
+          "owner": 3,
+          "block": "2a8eb900-83bc-4f50-a180-8202fbade00c",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 48.731700000000274,
+          "peerMs": 199.31300000000192,
+          "seenPeers": 4
+        },
+        {
+          "id": "8ad0c3d9-a466-4196-b70a-167864114e93",
+          "owner": 4,
+          "block": "7eac81d9-44a2-41ce-b46a-6e58888b9213",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 142.7563999999984,
+          "peerMs": 273.16100000000006,
+          "seenPeers": 4
+        },
+        {
+          "id": "76f1f484-714b-4470-9965-001f31e9ef7f",
+          "owner": 0,
+          "block": "1e309ec5-58ec-46fd-859b-022eda43ba29",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 174.8055000000022,
+          "peerMs": 290.41979999999967,
+          "seenPeers": 4
+        },
+        {
+          "id": "e4d49283-ccd5-474a-b8c0-1b35b50ccb85",
+          "owner": 1,
+          "block": "da8867ae-590c-45d7-afa1-9141b35a2b27",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 30.936600000000908,
+          "peerMs": 190.77350000000297,
+          "seenPeers": 4
+        },
+        {
+          "id": "a45a5621-0a4d-417f-9647-046ca19d5e27",
+          "owner": 2,
+          "block": "84376472-d10b-4c54-815c-dd430fc32adf",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 75.97899999999936,
+          "peerMs": 190.54910000000018,
+          "seenPeers": 4
+        },
+        {
+          "id": "b6cceb44-b195-4e09-9185-5c11b53d2b9f",
+          "owner": 3,
+          "block": "2a8eb900-83bc-4f50-a180-8202fbade00c",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 153.39170000000013,
+          "peerMs": 289.7429999999986,
+          "seenPeers": 4
+        },
+        {
+          "id": "279a5426-0731-4b6a-8bfd-7bfe98cd5363",
+          "owner": 4,
+          "block": "7eac81d9-44a2-41ce-b46a-6e58888b9213",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 61.862999999997555,
+          "peerMs": 190.24129999999786,
+          "seenPeers": 4
+        },
+        {
+          "id": "d1241f3d-dc76-4ac2-9270-5078565521e8",
+          "owner": 0,
+          "block": "1e309ec5-58ec-46fd-859b-022eda43ba29",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 54.0528000000013,
+          "peerMs": 128.59739999999874,
+          "seenPeers": 4
+        },
+        {
+          "id": "99e3daa6-6f5c-440b-bc42-6e59a6bff025",
+          "owner": 1,
+          "block": "da8867ae-590c-45d7-afa1-9141b35a2b27",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 102.4994000000006,
+          "peerMs": 172.77289999999994,
+          "seenPeers": 4
+        },
+        {
+          "id": "7717a300-9cc9-4243-8bf9-fbf5616cdbd2",
+          "owner": 2,
+          "block": "84376472-d10b-4c54-815c-dd430fc32adf",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 69.27179999999862,
+          "peerMs": 172.64589999999953,
+          "seenPeers": 4
+        },
+        {
+          "id": "a7b5f5d9-f16e-42bc-b077-da5c72552384",
+          "owner": 3,
+          "block": "2a8eb900-83bc-4f50-a180-8202fbade00c",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 32.58270000000266,
+          "peerMs": 172.53410000000076,
+          "seenPeers": 4
+        },
+        {
+          "id": "1f08ab0b-6afd-4f83-b4a8-4ec3c537142d",
+          "owner": 4,
+          "block": "7eac81d9-44a2-41ce-b46a-6e58888b9213",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 18.36699999999837,
+          "peerMs": 172.43299999999726,
+          "seenPeers": 4
+        },
+        {
+          "id": "9611c1d2-2e03-4324-b5f3-97bd21882427",
+          "owner": 0,
+          "block": "1e309ec5-58ec-46fd-859b-022eda43ba29",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 127.78580000000147,
+          "peerMs": 266.34470000000147,
+          "seenPeers": 4
+        },
+        {
+          "id": "99362da8-c350-4632-9484-49de1ccec56f",
+          "owner": 1,
+          "block": "da8867ae-590c-45d7-afa1-9141b35a2b27",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 74.6339999999982,
+          "peerMs": 187.78570000000036,
+          "seenPeers": 4
+        },
+        {
+          "id": "68c2b372-ebab-4bde-bc5e-0a372763c534",
+          "owner": 2,
+          "block": "84376472-d10b-4c54-815c-dd430fc32adf",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 95.10090000000127,
+          "peerMs": 187.65940000000046,
+          "seenPeers": 4
+        },
+        {
+          "id": "de9a10f3-61a5-4ecc-beb4-dcdbf3a5035c",
+          "owner": 3,
+          "block": "2a8eb900-83bc-4f50-a180-8202fbade00c",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 21.65440000000308,
+          "peerMs": 187.52050000000236,
+          "seenPeers": 4
+        },
+        {
+          "id": "6e56a4fa-681b-4595-b063-edb991e5b669",
+          "owner": 4,
+          "block": "7eac81d9-44a2-41ce-b46a-6e58888b9213",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 40.21879999999874,
+          "peerMs": 187.4383999999991,
+          "seenPeers": 4
+        },
+        {
+          "id": "6c6b327f-049a-412e-b6c5-65b6b35b0afe",
+          "owner": 0,
+          "block": "1e309ec5-58ec-46fd-859b-022eda43ba29",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 100.31749999999738,
+          "peerMs": 362.42479999999705,
+          "seenPeers": 4
+        },
+        {
+          "id": "24a484e4-140c-4be0-a06c-d029b7716088",
+          "owner": 1,
+          "block": "da8867ae-590c-45d7-afa1-9141b35a2b27",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 142.29520000000048,
+          "peerMs": 374.96039999999994,
+          "seenPeers": 4
+        },
+        {
+          "id": "86263b87-69f3-4519-9740-0ee0805cc0d7",
+          "owner": 2,
+          "block": "84376472-d10b-4c54-815c-dd430fc32adf",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 82.78280000000086,
+          "peerMs": 362.14810000000216,
+          "seenPeers": 4
+        },
+        {
+          "id": "4e4204ab-8c8c-4545-bfcf-69eb83556768",
+          "owner": 3,
+          "block": "2a8eb900-83bc-4f50-a180-8202fbade00c",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 19.85689999999886,
+          "peerMs": 362.10129999999845,
+          "seenPeers": 4
+        },
+        {
+          "id": "15158be0-6d4f-4b77-90ad-ff935d42d852",
+          "owner": 4,
+          "block": "7eac81d9-44a2-41ce-b46a-6e58888b9213",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 59.27410000000236,
+          "peerMs": 155.83720000000176,
+          "seenPeers": 4
+        },
+        {
+          "id": "fbada24e-1214-4e17-9c15-adc525a765e2",
+          "owner": 0,
+          "block": "1e309ec5-58ec-46fd-859b-022eda43ba29",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 53.53489999999874,
+          "peerMs": 112.04100000000108,
+          "seenPeers": 4
+        },
+        {
+          "id": "ffffd7eb-82a0-4986-8ad2-630ee6d4cc34",
+          "owner": 1,
+          "block": "da8867ae-590c-45d7-afa1-9141b35a2b27",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 33.75140000000101,
+          "peerMs": 181.96870000000126,
+          "seenPeers": 4
+        },
+        {
+          "id": "1dcb029b-a7fb-43d1-b85f-262c34b3f90a",
+          "owner": 2,
+          "block": "84376472-d10b-4c54-815c-dd430fc32adf",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 66.09080000000176,
+          "peerMs": 181.85410000000047,
+          "seenPeers": 4
+        },
+        {
+          "id": "0b626464-487b-40f7-b925-463c32bab25c",
+          "owner": 3,
+          "block": "2a8eb900-83bc-4f50-a180-8202fbade00c",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 18.517900000002555,
+          "peerMs": 181.7468000000008,
+          "seenPeers": 4
+        },
+        {
+          "id": "02df1fdb-0d4c-471a-9de4-365a53eb8f01",
+          "owner": 4,
+          "block": "7eac81d9-44a2-41ce-b46a-6e58888b9213",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 79.78919999999925,
+          "peerMs": 181.63680000000022,
+          "seenPeers": 4
+        },
+        {
+          "id": "59223da0-709f-46ab-88aa-86fa4f561b88",
+          "owner": 0,
+          "block": "1e309ec5-58ec-46fd-859b-022eda43ba29",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 68.12349999999788,
+          "peerMs": 258.6935999999987,
+          "seenPeers": 4
+        },
+        {
+          "id": "852774c5-1463-4bbd-b403-7b41c3731f89",
+          "owner": 1,
+          "block": "da8867ae-590c-45d7-afa1-9141b35a2b27",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 230.8675000000003,
+          "peerMs": 399.52330000000075,
+          "seenPeers": 4
+        },
+        {
+          "id": "77568358-5edf-423b-8b02-035d80211938",
+          "owner": 2,
+          "block": "84376472-d10b-4c54-815c-dd430fc32adf",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 88.26599999999962,
+          "peerMs": 258.3631000000023,
+          "seenPeers": 4
+        },
+        {
+          "id": "22e6064e-e244-4b37-ba66-3c1d8c068c60",
+          "owner": 3,
+          "block": "2a8eb900-83bc-4f50-a180-8202fbade00c",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 26.53660000000309,
+          "peerMs": 258.2431000000033,
+          "seenPeers": 4
+        },
+        {
+          "id": "77cbdf67-3696-47f9-9d57-12c37ed96b51",
+          "owner": 4,
+          "block": "7eac81d9-44a2-41ce-b46a-6e58888b9213",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 50.66259999999966,
+          "peerMs": 258.1154999999999,
+          "seenPeers": 4
+        },
+        {
+          "id": "70063241-cddd-4765-a5d8-24d612eb80c4",
+          "owner": 0,
+          "block": "1e309ec5-58ec-46fd-859b-022eda43ba29",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 69.28989999999976,
+          "peerMs": 557.1572000000015,
+          "seenPeers": 4
+        },
+        {
+          "id": "2770b22d-244d-42c6-ab24-a0a474e9c6ef",
+          "owner": 1,
+          "block": "da8867ae-590c-45d7-afa1-9141b35a2b27",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 28.03689999999915,
+          "peerMs": 556.9543999999987,
+          "seenPeers": 4
+        },
+        {
+          "id": "ed11adb7-5f7d-44ae-bcc0-f4d2faef9519",
+          "owner": 2,
+          "block": "84376472-d10b-4c54-815c-dd430fc32adf",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 531.9057999999968,
+          "peerMs": 582.4853999999978,
+          "seenPeers": 4
+        },
+        {
+          "id": "354a5daf-2e7a-4754-ac69-4bd199f74bc7",
+          "owner": 3,
+          "block": "2a8eb900-83bc-4f50-a180-8202fbade00c",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 40.6291999999994,
+          "peerMs": 556.730599999999,
+          "seenPeers": 4
+        },
+        {
+          "id": "00cde353-8a23-4b29-a9b5-efab9ef87025",
+          "owner": 4,
+          "block": "7eac81d9-44a2-41ce-b46a-6e58888b9213",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 96.68119999999908,
+          "peerMs": 556.6538,
+          "seenPeers": 4
+        },
+        {
+          "id": "46cffa35-8d04-4103-8c83-4c8edfb6def8",
+          "owner": 0,
+          "block": "1e309ec5-58ec-46fd-859b-022eda43ba29",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 141.0725999999995,
+          "peerMs": 246.12669999999707,
+          "seenPeers": 4
+        },
+        {
+          "id": "b5b8ee67-a196-49a8-af06-5aa3eb08e884",
+          "owner": 1,
+          "block": "da8867ae-590c-45d7-afa1-9141b35a2b27",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 48.16830000000118,
+          "peerMs": 160.4873000000007,
+          "seenPeers": 4
+        },
+        {
+          "id": "fc14ce21-8e09-460f-9cbb-6d7fc8c12547",
+          "owner": 2,
+          "block": "84376472-d10b-4c54-815c-dd430fc32adf",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 81.34739999999874,
+          "peerMs": 160.3895999999986,
+          "seenPeers": 4
+        },
+        {
+          "id": "1fa92ddd-c01b-4445-a6f1-2c8eb299878c",
+          "owner": 3,
+          "block": "2a8eb900-83bc-4f50-a180-8202fbade00c",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 25.69919999999911,
+          "peerMs": 160.30959999999686,
+          "seenPeers": 4
+        },
+        {
+          "id": "576db4f1-1d8a-4e5e-a3a4-028a80795fda",
+          "owner": 4,
+          "block": "7eac81d9-44a2-41ce-b46a-6e58888b9213",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 101.40489999999772,
+          "peerMs": 160.23309999999765,
+          "seenPeers": 4
+        },
+        {
+          "id": "b521b235-57f8-467f-9f79-9379298c9857",
+          "owner": 0,
+          "block": "1e309ec5-58ec-46fd-859b-022eda43ba29",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 73.7184999999954,
+          "peerMs": 258.90009999999893,
+          "seenPeers": 4
+        },
+        {
+          "id": "34157195-34c2-4f5d-943a-1b98a4907319",
+          "owner": 1,
+          "block": "da8867ae-590c-45d7-afa1-9141b35a2b27",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 190.20120000000315,
+          "peerMs": 247.91619999999966,
+          "seenPeers": 4
+        },
+        {
+          "id": "2809e3e4-3105-4849-819d-c3c5091a48c8",
+          "owner": 2,
+          "block": "84376472-d10b-4c54-815c-dd430fc32adf",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 38.43260000000009,
+          "peerMs": 258.43700000000536,
+          "seenPeers": 4
+        },
+        {
+          "id": "484b09ac-89be-4e7b-8bf0-6e6e976852d5",
+          "owner": 3,
+          "block": "2a8eb900-83bc-4f50-a180-8202fbade00c",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 138.460699999996,
+          "peerMs": 258.3222999999998,
+          "seenPeers": 4
+        },
+        {
+          "id": "635a07e8-8986-4989-a345-982189d31b8d",
+          "owner": 4,
+          "block": "7eac81d9-44a2-41ce-b46a-6e58888b9213",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 106.41569999999774,
+          "peerMs": 258.20880000000034,
+          "seenPeers": 4
+        },
+        {
+          "id": "edb5e0da-8647-4a83-8721-903325e50678",
+          "owner": 0,
+          "block": "1e309ec5-58ec-46fd-859b-022eda43ba29",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 29.442000000002736,
+          "peerMs": 198.58499999999913,
+          "seenPeers": 4
+        },
+        {
+          "id": "8d253879-00a3-45bf-a3f9-b8291699e134",
+          "owner": 1,
+          "block": "da8867ae-590c-45d7-afa1-9141b35a2b27",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 168.11789999999746,
+          "peerMs": 263.7123999999967,
+          "seenPeers": 4
+        },
+        {
+          "id": "1911f085-e60a-4d0e-a1df-dc376a333b7c",
+          "owner": 2,
+          "block": "84376472-d10b-4c54-815c-dd430fc32adf",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 77.92549999999756,
+          "peerMs": 198.21349999999802,
+          "seenPeers": 4
+        },
+        {
+          "id": "03793cff-844c-4131-8803-2014683ca96a",
+          "owner": 3,
+          "block": "2a8eb900-83bc-4f50-a180-8202fbade00c",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 51.49060000000463,
+          "peerMs": 198.0963000000047,
+          "seenPeers": 4
+        },
+        {
+          "id": "1655f23d-fa04-4a07-a28b-9d4e81960674",
+          "owner": 4,
+          "block": "7eac81d9-44a2-41ce-b46a-6e58888b9213",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 128.50399999999354,
+          "peerMs": 198.0025999999998,
+          "seenPeers": 4
+        },
+        {
+          "id": "37c702a1-4c79-40bb-bdfe-c7dbcde0f482",
+          "owner": 0,
+          "block": "1e309ec5-58ec-46fd-859b-022eda43ba29",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 24.32589999999618,
+          "peerMs": 159.0795999999973,
+          "seenPeers": 4
+        },
+        {
+          "id": "a0d5f9a7-ff7a-48cb-b643-df6ff9cf8b84",
+          "owner": 1,
+          "block": "da8867ae-590c-45d7-afa1-9141b35a2b27",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 63.49689999999828,
+          "peerMs": 158.79879999999685,
+          "seenPeers": 4
+        },
+        {
+          "id": "724cc815-e895-4808-a52c-8295ea7d2016",
+          "owner": 2,
+          "block": "84376472-d10b-4c54-815c-dd430fc32adf",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 129.67519999999786,
+          "peerMs": 166.3376999999964,
+          "seenPeers": 4
+        },
+        {
+          "id": "98f5b08c-8d41-4072-84a3-07d1f9cf8ab0",
+          "owner": 3,
+          "block": "2a8eb900-83bc-4f50-a180-8202fbade00c",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 45.10889999999927,
+          "peerMs": 158.48369999999704,
+          "seenPeers": 4
+        },
+        {
+          "id": "fd8d3161-9546-4234-9b38-51d766a18164",
+          "owner": 4,
+          "block": "7eac81d9-44a2-41ce-b46a-6e58888b9213",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 90.30509999999776,
+          "peerMs": 151.16389999999956,
+          "seenPeers": 4
+        }
+      ],
+      "errors": [],
+      "resources": [
+        {
+          "phase": "before",
+          "hostFreeBytes": 2129186816,
+          "containers": [
+            {
+              "BlockIO": "401MB / 37.7MB",
+              "CPUPerc": "3.03%",
+              "Container": "crm-feasibility-mongo-1",
+              "ID": "14504da8dca6",
+              "MemPerc": "63.67%",
+              "MemUsage": "489MiB / 768MiB",
+              "Name": "crm-feasibility-mongo-1",
+              "NetIO": "6.2MB / 4.58MB",
+              "PIDs": "96"
+            },
+            {
+              "BlockIO": "31.6MB / 0B",
+              "CPUPerc": "0.35%",
+              "Container": "crm-feasibility-redis-1",
+              "ID": "1bfb3f4741ef",
+              "MemPerc": "5.68%",
+              "MemUsage": "7.266MiB / 128MiB",
+              "Name": "crm-feasibility-redis-1",
+              "NetIO": "120kB / 111kB",
+              "PIDs": "6"
+            }
+          ],
+          "harnessRss": 77225984
+        },
+        {
+          "phase": "after",
+          "hostFreeBytes": 2264866816,
+          "containers": [
+            {
+              "BlockIO": "401MB / 46.2MB",
+              "CPUPerc": "4.76%",
+              "Container": "crm-feasibility-mongo-1",
+              "ID": "14504da8dca6",
+              "MemPerc": "63.51%",
+              "MemUsage": "487.7MiB / 768MiB",
+              "Name": "crm-feasibility-mongo-1",
+              "NetIO": "10.6MB / 17MB",
+              "PIDs": "96"
+            },
+            {
+              "BlockIO": "31.6MB / 0B",
+              "CPUPerc": "0.36%",
+              "Container": "crm-feasibility-redis-1",
+              "ID": "1bfb3f4741ef",
+              "MemPerc": "5.11%",
+              "MemUsage": "6.543MiB / 128MiB",
+              "Name": "crm-feasibility-redis-1",
+              "NetIO": "153kB / 151kB",
+              "PIDs": "6"
+            }
+          ],
+          "harnessRss": 77062144
+        }
+      ],
+      "atMeasurementEnd": {
+        "submitted": 50,
+        "accepted": 50,
+        "peerVisible": 50
+      },
+      "drainMs": 0.05410000000119908,
+      "logicalConvergence": true,
+      "ack": {
+        "count": 50,
+        "p50": 69.27179999999862,
+        "p95": 190.20120000000315,
+        "p99": null
+      },
+      "peer": {
+        "count": 50,
+        "p50": 198.0025999999998,
+        "p95": 556.9543999999987,
+        "p99": null
+      },
+      "finished": "2026-12-25T10:02:05.626Z"
+    },
+    {
+      "profile": "single",
+      "clients": 10,
+      "repetition": 1,
+      "started": "2026-12-25T10:02:05.627Z",
+      "samples": [
+        {
+          "id": "432267e7-438f-4fa3-a7b9-4495c38268f4",
+          "owner": 0,
+          "block": "799967e4-c045-4ebb-9551-16be2767ea85",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 272.19319999999425,
+          "peerMs": 1712.7551999999996,
+          "seenPeers": 9
+        },
+        {
+          "id": "58db7095-39c2-4a5c-90ec-b7361d0ccc5e",
+          "owner": 1,
+          "block": "3ae7c9fa-286f-407b-a5be-f61a5ade1ad2",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 28.239199999996345,
+          "peerMs": 764.7291999999943,
+          "seenPeers": 9
+        },
+        {
+          "id": "0c8af8b9-22c8-488a-9e06-0becbe89e89b",
+          "owner": 2,
+          "block": "6f09a715-6b9f-4165-9396-bf93982e06d5",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 68.40490000000136,
+          "peerMs": 764.6109999999971,
+          "seenPeers": 9
+        },
+        {
+          "id": "5921974e-1667-48cc-9860-3bbdba8b00b0",
+          "owner": 3,
+          "block": "8ad8e8ab-2fa4-4749-9849-5b5733b4163c",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 240.7566999999981,
+          "peerMs": 764.5148999999947,
+          "seenPeers": 9
+        },
+        {
+          "id": "622a6a41-8088-4a2e-b21e-ee82da4ba79b",
+          "owner": 4,
+          "block": "6e611066-c7d0-4c3c-a5cf-616eea1593bd",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 100.71809999999823,
+          "peerMs": 764.4205999999976,
+          "seenPeers": 9
+        },
+        {
+          "id": "faafc0a4-8a74-4f70-8677-c353735e1bf0",
+          "owner": 5,
+          "block": "d4192724-4556-44ed-8449-70fa1ada8fe6",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 121.29949999999371,
+          "peerMs": 764.3349999999991,
+          "seenPeers": 9
+        },
+        {
+          "id": "437fd2e2-55ae-4f76-a794-c8cf020b9e04",
+          "owner": 6,
+          "block": "35423240-3bcc-4421-bfb4-bbc23e3017d7",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 85.00120000000607,
+          "peerMs": 764.2593000000052,
+          "seenPeers": 9
+        },
+        {
+          "id": "af443cbc-c6f5-437e-bacb-0cad00e664e8",
+          "owner": 7,
+          "block": "0c66e574-80f7-4f02-b600-12f2d31c0dc0",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 49.33860000000277,
+          "peerMs": 764.1886000000013,
+          "seenPeers": 9
+        },
+        {
+          "id": "9cea9bb8-8fe6-448c-b5ac-a415cdc9be6c",
+          "owner": 8,
+          "block": "80c2fe76-5a58-48d5-b6b2-ebb61707742c",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 167.26420000000508,
+          "peerMs": 764.1091000000015,
+          "seenPeers": 9
+        },
+        {
+          "id": "9edcd904-1fd7-462c-ac6e-bb852cd3b24a",
+          "owner": 9,
+          "block": "939e4ebb-38eb-4675-848c-22d8cec3d3e6",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 220.94600000000355,
+          "peerMs": 764.0388999999996,
+          "seenPeers": 9
+        },
+        {
+          "id": "886d2151-7d6e-4b00-b3e6-3f907d413b5a",
+          "owner": 0,
+          "block": "799967e4-c045-4ebb-9551-16be2767ea85",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 413.84210000000166,
+          "peerMs": 712.055100000005,
+          "seenPeers": 9
+        },
+        {
+          "id": "cf64a42e-3c41-48ef-8286-36d46e2de9d1",
+          "owner": 1,
+          "block": "3ae7c9fa-286f-407b-a5be-f61a5ade1ad2",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 989.359199999999,
+          "peerMs": 1140.2560000000012,
+          "seenPeers": 9
+        },
+        {
+          "id": "59c98477-3e62-4f41-9fb3-64820bb106ca",
+          "owner": 2,
+          "block": "6f09a715-6b9f-4165-9396-bf93982e06d5",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 105.0630999999994,
+          "peerMs": 711.7553000000044,
+          "seenPeers": 9
+        },
+        {
+          "id": "a7407523-609c-4111-8ff2-5d8dcae3ee14",
+          "owner": 3,
+          "block": "8ad8e8ab-2fa4-4749-9849-5b5733b4163c",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 381.3755999999994,
+          "peerMs": 711.6493000000046,
+          "seenPeers": 9
+        },
+        {
+          "id": "51e2d928-b313-4739-aae9-1b4b12660b15",
+          "owner": 4,
+          "block": "6e611066-c7d0-4c3c-a5cf-616eea1593bd",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 569.2742000000071,
+          "peerMs": 711.556700000001,
+          "seenPeers": 9
+        },
+        {
+          "id": "3263217e-9930-4ea0-85e1-9b6ce5e693fd",
+          "owner": 5,
+          "block": "d4192724-4556-44ed-8449-70fa1ada8fe6",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 19.917299999993702,
+          "peerMs": 711.4712999999974,
+          "seenPeers": 9
+        },
+        {
+          "id": "0411e21b-9c50-40ce-b54f-b3fd8a27b8f1",
+          "owner": 6,
+          "block": "35423240-3bcc-4421-bfb4-bbc23e3017d7",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 234.19689999999537,
+          "peerMs": 711.3885000000009,
+          "seenPeers": 9
+        },
+        {
+          "id": "371331d3-9ed1-48cb-bb60-4fc79808de89",
+          "owner": 7,
+          "block": "0c66e574-80f7-4f02-b600-12f2d31c0dc0",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 76.8752999999997,
+          "peerMs": 711.3112000000037,
+          "seenPeers": 9
+        },
+        {
+          "id": "5c0d4454-bc89-455a-86c3-0f3927f03b52",
+          "owner": 8,
+          "block": "80c2fe76-5a58-48d5-b6b2-ebb61707742c",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 51.73370000000432,
+          "peerMs": 711.202400000002,
+          "seenPeers": 9
+        },
+        {
+          "id": "d438b013-8992-4e44-814c-df8bfba656b6",
+          "owner": 9,
+          "block": "939e4ebb-38eb-4675-848c-22d8cec3d3e6",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 35.71149999999761,
+          "peerMs": 711.1213999999964,
+          "seenPeers": 9
+        },
+        {
+          "id": "5fcf49b0-05b0-44f8-be1f-931fb6cdab62",
+          "owner": 0,
+          "block": "799967e4-c045-4ebb-9551-16be2767ea85",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 187.8559000000023,
+          "peerMs": 556.2644,
+          "seenPeers": 9
+        },
+        {
+          "id": "89381031-a310-4a3e-b8d6-217976d7e08e",
+          "owner": 1,
+          "block": "3ae7c9fa-286f-407b-a5be-f61a5ade1ad2",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 1161.1633999999976,
+          "seenPeers": 8
+        },
+        {
+          "id": "d411a9e1-5ada-4cd7-ac0f-bf20c982e286",
+          "owner": 2,
+          "block": "6f09a715-6b9f-4165-9396-bf93982e06d5",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 168.85919999999896,
+          "peerMs": 556.0064000000057,
+          "seenPeers": 9
+        },
+        {
+          "id": "abf73140-ed3b-4902-930f-7b815c3eaa4e",
+          "owner": 3,
+          "block": "8ad8e8ab-2fa4-4749-9849-5b5733b4163c",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 118.23329999999987,
+          "peerMs": 555.9017999999996,
+          "seenPeers": 9
+        },
+        {
+          "id": "f160f007-81c4-45e7-9121-53d3b60af47d",
+          "owner": 4,
+          "block": "6e611066-c7d0-4c3c-a5cf-616eea1593bd",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 360.29469999999856,
+          "peerMs": 555.8021999999983,
+          "seenPeers": 9
+        },
+        {
+          "id": "e5edda33-b99c-4a34-ac55-af8e8c968ac0",
+          "owner": 5,
+          "block": "d4192724-4556-44ed-8449-70fa1ada8fe6",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 72.86209999999846,
+          "peerMs": 555.7203999999983,
+          "seenPeers": 9
+        },
+        {
+          "id": "f52e7a00-af8b-4a1a-99f1-9e5557a7ce45",
+          "owner": 6,
+          "block": "35423240-3bcc-4421-bfb4-bbc23e3017d7",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 568.9734000000026,
+          "seenPeers": 8
+        },
+        {
+          "id": "70aadcc7-6dff-4c0b-9b94-8f4351f26ff9",
+          "owner": 7,
+          "block": "0c66e574-80f7-4f02-b600-12f2d31c0dc0",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 739.4349000000002,
+          "seenPeers": 8
+        },
+        {
+          "id": "67eb3ea1-ea3d-4d56-b90c-e3c7acef04c7",
+          "owner": 8,
+          "block": "80c2fe76-5a58-48d5-b6b2-ebb61707742c",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 50.39689999999973,
+          "peerMs": 555.490899999997,
+          "seenPeers": 9
+        },
+        {
+          "id": "75e08445-a070-49f5-814d-396390adad89",
+          "owner": 9,
+          "block": "939e4ebb-38eb-4675-848c-22d8cec3d3e6",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 215.40690000000177,
+          "peerMs": 555.4191000000064,
+          "seenPeers": 9
+        },
+        {
+          "id": "6d87405b-82f8-4d97-a240-3a611bbfbb64",
+          "owner": 0,
+          "block": "799967e4-c045-4ebb-9551-16be2767ea85",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 661.1350999999995,
+          "seenPeers": 8
+        },
+        {
+          "id": "900dd96b-c2e2-4a27-bc0b-c64fbf7d6850",
+          "owner": 1,
+          "block": "3ae7c9fa-286f-407b-a5be-f61a5ade1ad2",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 895.2122000000018,
+          "seenPeers": 8
+        },
+        {
+          "id": "f5719c6d-fed1-4a37-9fe2-69bca838b46e",
+          "owner": 2,
+          "block": "6f09a715-6b9f-4165-9396-bf93982e06d5",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 30.18880000000354,
+          "seenPeers": 8
+        },
+        {
+          "id": "9f641ca4-1458-44e7-b76a-79f781cd6650",
+          "owner": 3,
+          "block": "8ad8e8ab-2fa4-4749-9849-5b5733b4163c",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "seenPeers": 7
+        },
+        {
+          "id": "a7b43736-57d0-40e3-90d1-e2ba5bce88cb",
+          "owner": 4,
+          "block": "6e611066-c7d0-4c3c-a5cf-616eea1593bd",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 398.27390000000014,
+          "seenPeers": 8
+        },
+        {
+          "id": "189207d7-4093-4b95-be4a-8344f303afea",
+          "owner": 5,
+          "block": "d4192724-4556-44ed-8449-70fa1ada8fe6",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 254.37739999999758,
+          "seenPeers": 8
+        },
+        {
+          "id": "6a37aab0-3178-43b1-a6fa-21dbe40c055f",
+          "owner": 6,
+          "block": "35423240-3bcc-4421-bfb4-bbc23e3017d7",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 1245.761900000005,
+          "seenPeers": 8
+        },
+        {
+          "id": "a8405057-9f79-4f65-b32a-98d4580e12be",
+          "owner": 7,
+          "block": "0c66e574-80f7-4f02-b600-12f2d31c0dc0",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 530.9329999999973,
+          "seenPeers": 8
+        },
+        {
+          "id": "238a4575-0c46-4582-9826-3166fab83d9e",
+          "owner": 8,
+          "block": "80c2fe76-5a58-48d5-b6b2-ebb61707742c",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 451.07890000000043,
+          "seenPeers": 8
+        },
+        {
+          "id": "70e3089d-ae9f-4d86-97a5-c9f7353fb56a",
+          "owner": 9,
+          "block": "939e4ebb-38eb-4675-848c-22d8cec3d3e6",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 58.42240000000311,
+          "seenPeers": 8
+        },
+        {
+          "id": "2c3247b8-cbd2-448b-9e53-a71f5ce2584f",
+          "owner": 0,
+          "block": "799967e4-c045-4ebb-9551-16be2767ea85",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 399.8064000000013,
+          "seenPeers": 7
+        },
+        {
+          "id": "18dfd342-64ac-4c48-a3b8-762b3f1a0bcf",
+          "owner": 1,
+          "block": "3ae7c9fa-286f-407b-a5be-f61a5ade1ad2",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 988.0204999999987,
+          "seenPeers": 6
+        },
+        {
+          "id": "b9373f0c-9837-45c8-93ce-8f723918ad26",
+          "owner": 2,
+          "block": "6f09a715-6b9f-4165-9396-bf93982e06d5",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 132.40860000000248,
+          "seenPeers": 8
+        },
+        {
+          "id": "924f7c87-7a77-4bc4-b7f3-613a1e9e33a8",
+          "owner": 3,
+          "block": "8ad8e8ab-2fa4-4749-9849-5b5733b4163c",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "seenPeers": 0
+        },
+        {
+          "id": "64eebb10-188c-4627-a3ca-543b25586bc5",
+          "owner": 4,
+          "block": "6e611066-c7d0-4c3c-a5cf-616eea1593bd",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "seenPeers": 7
+        },
+        {
+          "id": "0ae9b057-85a1-485e-9e94-a3119360e640",
+          "owner": 5,
+          "block": "d4192724-4556-44ed-8449-70fa1ada8fe6",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 1077.1172000000006,
+          "seenPeers": 6
+        },
+        {
+          "id": "8f2bb1c4-b56f-42ff-b034-13177e6e8c30",
+          "owner": 6,
+          "block": "35423240-3bcc-4421-bfb4-bbc23e3017d7",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "seenPeers": 6
+        },
+        {
+          "id": "feccaf02-942f-4920-8a27-e46810b0c34b",
+          "owner": 7,
+          "block": "0c66e574-80f7-4f02-b600-12f2d31c0dc0",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 588.0636999999988,
+          "seenPeers": 7
+        },
+        {
+          "id": "d837b453-69fe-460e-924d-942e7061bdca",
+          "owner": 8,
+          "block": "80c2fe76-5a58-48d5-b6b2-ebb61707742c",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 388.38870000000315,
+          "seenPeers": 7
+        },
+        {
+          "id": "82095fa3-7e7f-4a7b-ac49-fda183adf464",
+          "owner": 9,
+          "block": "939e4ebb-38eb-4675-848c-22d8cec3d3e6",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 94.0963999999949,
+          "seenPeers": 8
+        },
+        {
+          "id": "7069b1c3-3987-4be9-9f7c-935f345b034c",
+          "owner": 0,
+          "block": "799967e4-c045-4ebb-9551-16be2767ea85",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 214.81609999999637,
+          "seenPeers": 6
+        },
+        {
+          "id": "a1b24142-5d4e-4ffd-95d0-58bc551222ca",
+          "owner": 1,
+          "block": "3ae7c9fa-286f-407b-a5be-f61a5ade1ad2",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 765.3535999999949,
+          "seenPeers": 5
+        },
+        {
+          "id": "ffcbfa52-9648-41ae-813a-c2685ccd56bc",
+          "owner": 2,
+          "block": "6f09a715-6b9f-4165-9396-bf93982e06d5",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 115.88229999999749,
+          "seenPeers": 6
+        },
+        {
+          "id": "47f269ce-0567-496c-9463-fb9c36921d3c",
+          "owner": 3,
+          "block": "8ad8e8ab-2fa4-4749-9849-5b5733b4163c",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "68b2bdfa-f2a0-4ddb-a3d6-fd353b299416",
+          "owner": 4,
+          "block": "6e611066-c7d0-4c3c-a5cf-616eea1593bd",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "seenPeers": 6
+        },
+        {
+          "id": "0f9198b7-d605-40b9-b42a-b9e32948bf98",
+          "owner": 5,
+          "block": "d4192724-4556-44ed-8449-70fa1ada8fe6",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "seenPeers": 6
+        },
+        {
+          "id": "fbb893ea-d349-43dc-b355-9049657580e8",
+          "owner": 6,
+          "block": "35423240-3bcc-4421-bfb4-bbc23e3017d7",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "seenPeers": 6
+        },
+        {
+          "id": "998fa2c4-35ba-4d34-9f13-da65d487d48a",
+          "owner": 7,
+          "block": "0c66e574-80f7-4f02-b600-12f2d31c0dc0",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 723.1958000000013,
+          "seenPeers": 5
+        },
+        {
+          "id": "928728c6-a55e-43a8-969f-6e4c547e922c",
+          "owner": 8,
+          "block": "80c2fe76-5a58-48d5-b6b2-ebb61707742c",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 64.74789999999484,
+          "seenPeers": 6
+        },
+        {
+          "id": "05527fb7-ef31-4468-92ba-6aa120258c18",
+          "owner": 9,
+          "block": "939e4ebb-38eb-4675-848c-22d8cec3d3e6",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 147.51540000000386,
+          "seenPeers": 6
+        },
+        {
+          "id": "491f104e-b505-46ab-942b-c69360a77453",
+          "owner": 0,
+          "block": "799967e4-c045-4ebb-9551-16be2767ea85",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 463.6249000000025,
+          "seenPeers": 5
+        },
+        {
+          "id": "a62a160f-c23a-453c-91fb-b2a4ed7301c1",
+          "owner": 1,
+          "block": "3ae7c9fa-286f-407b-a5be-f61a5ade1ad2",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 664.938900000001,
+          "seenPeers": 5
+        },
+        {
+          "id": "99e41773-cf0f-4596-b415-169f99556ffd",
+          "owner": 2,
+          "block": "6f09a715-6b9f-4165-9396-bf93982e06d5",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 273.1025000000009,
+          "seenPeers": 5
+        },
+        {
+          "id": "e83491b1-7809-4203-acf6-205c9b23281f",
+          "owner": 3,
+          "block": "8ad8e8ab-2fa4-4749-9849-5b5733b4163c",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "b12973ac-975a-4297-a0ff-5a89d73d8b25",
+          "owner": 4,
+          "block": "6e611066-c7d0-4c3c-a5cf-616eea1593bd",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "79baebc3-9f5c-4aac-be47-cc42fb291ff2",
+          "owner": 5,
+          "block": "d4192724-4556-44ed-8449-70fa1ada8fe6",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "b7486ea5-1faa-445b-8c41-ab59499aad01",
+          "owner": 6,
+          "block": "35423240-3bcc-4421-bfb4-bbc23e3017d7",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "506f9c35-68d7-4a61-8537-81f32a1dfb7a",
+          "owner": 7,
+          "block": "0c66e574-80f7-4f02-b600-12f2d31c0dc0",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 380.1848000000027,
+          "seenPeers": 5
+        },
+        {
+          "id": "08c926f2-0d3f-4111-b68d-11dddb160afb",
+          "owner": 8,
+          "block": "80c2fe76-5a58-48d5-b6b2-ebb61707742c",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 795.1247000000003,
+          "seenPeers": 5
+        },
+        {
+          "id": "760f73c5-0694-4fdf-916e-4f17c67621f1",
+          "owner": 9,
+          "block": "939e4ebb-38eb-4675-848c-22d8cec3d3e6",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 27.29080000000249,
+          "seenPeers": 5
+        },
+        {
+          "id": "e01be09e-69bf-4d94-9d73-f79622d3c853",
+          "owner": 0,
+          "block": "799967e4-c045-4ebb-9551-16be2767ea85",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 561.787900000003,
+          "seenPeers": 5
+        },
+        {
+          "id": "f4079005-cd0e-4aff-9390-1d02065c0947",
+          "owner": 1,
+          "block": "3ae7c9fa-286f-407b-a5be-f61a5ade1ad2",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 275.2046000000046,
+          "seenPeers": 5
+        },
+        {
+          "id": "82249528-e669-41f8-b0ca-8fe23d4b9220",
+          "owner": 2,
+          "block": "6f09a715-6b9f-4165-9396-bf93982e06d5",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 298.3986999999979,
+          "seenPeers": 5
+        },
+        {
+          "id": "376f7d2b-c99f-4bdf-8f20-1e9cfedb0a1b",
+          "owner": 3,
+          "block": "8ad8e8ab-2fa4-4749-9849-5b5733b4163c",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "b5353ad0-877b-48d5-a4f4-a652c9e30915",
+          "owner": 4,
+          "block": "6e611066-c7d0-4c3c-a5cf-616eea1593bd",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "0ea000eb-5107-4753-8e50-7b2f64e18a66",
+          "owner": 5,
+          "block": "d4192724-4556-44ed-8449-70fa1ada8fe6",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "22b98ed7-f92f-46c9-a341-0e3dd386b8ed",
+          "owner": 6,
+          "block": "35423240-3bcc-4421-bfb4-bbc23e3017d7",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "7499c889-765e-4f57-993a-6e0144cd2b59",
+          "owner": 7,
+          "block": "0c66e574-80f7-4f02-b600-12f2d31c0dc0",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 63.44410000000062,
+          "seenPeers": 5
+        },
+        {
+          "id": "fb81fa47-cf9f-45cd-9437-f782e3c17ec1",
+          "owner": 8,
+          "block": "80c2fe76-5a58-48d5-b6b2-ebb61707742c",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 533.4673000000039,
+          "seenPeers": 5
+        },
+        {
+          "id": "6258c655-8226-4fa6-8365-0a4879efae3f",
+          "owner": 9,
+          "block": "939e4ebb-38eb-4675-848c-22d8cec3d3e6",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 37.71970000000147,
+          "seenPeers": 5
+        },
+        {
+          "id": "cc9ac80e-c692-4b62-95d8-fa6407d15d08",
+          "owner": 0,
+          "block": "799967e4-c045-4ebb-9551-16be2767ea85",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 249.5028999999995,
+          "seenPeers": 5
+        },
+        {
+          "id": "54714625-fd58-4a75-ade9-927e1046beef",
+          "owner": 1,
+          "block": "3ae7c9fa-286f-407b-a5be-f61a5ade1ad2",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 156.81300000000192,
+          "seenPeers": 5
+        },
+        {
+          "id": "04d0af46-6c07-4a54-b190-0b8aabf14d10",
+          "owner": 2,
+          "block": "6f09a715-6b9f-4165-9396-bf93982e06d5",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 23.252599999999802,
+          "seenPeers": 5
+        },
+        {
+          "id": "3c8698ed-a216-4ce7-836b-9c4669972042",
+          "owner": 3,
+          "block": "8ad8e8ab-2fa4-4749-9849-5b5733b4163c",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "cc4cedb5-8004-4697-9af0-54f820f2b2ee",
+          "owner": 4,
+          "block": "6e611066-c7d0-4c3c-a5cf-616eea1593bd",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "68b2f4c0-d50b-4e7a-a52d-07b59da8f043",
+          "owner": 5,
+          "block": "d4192724-4556-44ed-8449-70fa1ada8fe6",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "6ec4126f-cd37-41a6-a037-63cdf9cceba6",
+          "owner": 6,
+          "block": "35423240-3bcc-4421-bfb4-bbc23e3017d7",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "a81926e2-4d65-4264-8108-57cfdbabf7db",
+          "owner": 7,
+          "block": "0c66e574-80f7-4f02-b600-12f2d31c0dc0",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 107.32819999999629,
+          "seenPeers": 5
+        },
+        {
+          "id": "fc76fad6-0367-4b4c-979d-ae2ed706bc9f",
+          "owner": 8,
+          "block": "80c2fe76-5a58-48d5-b6b2-ebb61707742c",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 53.63590000000113,
+          "seenPeers": 5
+        },
+        {
+          "id": "705e0072-22b8-4b85-b35f-d8c4eb8f44da",
+          "owner": 9,
+          "block": "939e4ebb-38eb-4675-848c-22d8cec3d3e6",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 73.33849999999802,
+          "seenPeers": 5
+        },
+        {
+          "id": "54c51168-9f9b-488a-9ddd-f3e044a9aa83",
+          "owner": 0,
+          "block": "799967e4-c045-4ebb-9551-16be2767ea85",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 29.09730000000127,
+          "seenPeers": 5
+        },
+        {
+          "id": "8ce45d98-2944-4d6a-9306-8824072dbd5f",
+          "owner": 1,
+          "block": "3ae7c9fa-286f-407b-a5be-f61a5ade1ad2",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 60.13089999999647,
+          "seenPeers": 5
+        },
+        {
+          "id": "dab888a3-e238-4a84-a0fe-71e28c7def85",
+          "owner": 2,
+          "block": "6f09a715-6b9f-4165-9396-bf93982e06d5",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 90.12809999999445,
+          "seenPeers": 5
+        },
+        {
+          "id": "68db4796-7ca2-4b67-aa38-81618e72f98c",
+          "owner": 3,
+          "block": "8ad8e8ab-2fa4-4749-9849-5b5733b4163c",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "17855c9d-b0e7-4af4-987c-0a309f979578",
+          "owner": 4,
+          "block": "6e611066-c7d0-4c3c-a5cf-616eea1593bd",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "49d00b65-8a4f-4785-9d1d-13d2e08b1eab",
+          "owner": 5,
+          "block": "d4192724-4556-44ed-8449-70fa1ada8fe6",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "d22af866-6468-41f6-b673-fb25dcaa610e",
+          "owner": 6,
+          "block": "35423240-3bcc-4421-bfb4-bbc23e3017d7",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "3c40e6f6-f27b-4528-971e-cc610d83ef87",
+          "owner": 7,
+          "block": "0c66e574-80f7-4f02-b600-12f2d31c0dc0",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 116.54740000000311,
+          "seenPeers": 5
+        },
+        {
+          "id": "a9f71309-b22c-4b95-940a-53092b5e75ae",
+          "owner": 8,
+          "block": "80c2fe76-5a58-48d5-b6b2-ebb61707742c",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 240.24789999999484,
+          "seenPeers": 5
+        },
+        {
+          "id": "a2a9bd8a-e168-4b33-95b1-888a5ab76079",
+          "owner": 9,
+          "block": "939e4ebb-38eb-4675-848c-22d8cec3d3e6",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 43.13180000000284,
+          "seenPeers": 5
+        },
+        {
+          "id": "4bec53aa-6453-4f2a-ac81-d1dc65da7d64",
+          "owner": 0,
+          "block": "799967e4-c045-4ebb-9551-16be2767ea85",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 152.3234999999986,
+          "seenPeers": 5
+        },
+        {
+          "id": "9a2ad7ae-1705-40e1-8e2b-b09fafc58f60",
+          "owner": 1,
+          "block": "3ae7c9fa-286f-407b-a5be-f61a5ade1ad2",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 29.775000000001455,
+          "seenPeers": 5
+        },
+        {
+          "id": "ebdf3915-2a95-4505-8315-7d0a9eee7929",
+          "owner": 2,
+          "block": "6f09a715-6b9f-4165-9396-bf93982e06d5",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 86.91289999999572,
+          "seenPeers": 5
+        },
+        {
+          "id": "77e7e9b3-432b-41fc-b465-d9f26f84badf",
+          "owner": 3,
+          "block": "8ad8e8ab-2fa4-4749-9849-5b5733b4163c",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "661982d3-8883-4f38-a9ba-54d2bf61131e",
+          "owner": 4,
+          "block": "6e611066-c7d0-4c3c-a5cf-616eea1593bd",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "4b20c6f4-3117-4e51-aac9-e17ddeba00db",
+          "owner": 5,
+          "block": "d4192724-4556-44ed-8449-70fa1ada8fe6",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "e6d3f83e-b98d-4ccc-b549-6b700f77d256",
+          "owner": 6,
+          "block": "35423240-3bcc-4421-bfb4-bbc23e3017d7",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "03bd7044-e5b6-4363-80dd-5c4b42b03adb",
+          "owner": 7,
+          "block": "0c66e574-80f7-4f02-b600-12f2d31c0dc0",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 173.86360000000423,
+          "seenPeers": 5
+        },
+        {
+          "id": "5b7c8c0c-51af-4de3-bba9-0db720eabe57",
+          "owner": 8,
+          "block": "80c2fe76-5a58-48d5-b6b2-ebb61707742c",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 115.085699999996,
+          "seenPeers": 5
+        },
+        {
+          "id": "bec53dcb-fd0d-4c01-ad81-ee8de315cbc4",
+          "owner": 9,
+          "block": "939e4ebb-38eb-4675-848c-22d8cec3d3e6",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 50.75830000000133,
+          "seenPeers": 5
+        },
+        {
+          "id": "7830c437-27cd-4e24-aee6-d8ed04a122f4",
+          "owner": 0,
+          "block": "799967e4-c045-4ebb-9551-16be2767ea85",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 57.80589999999938,
+          "seenPeers": 5
+        },
+        {
+          "id": "08f292eb-05ac-4ca8-ad04-02d736e08380",
+          "owner": 1,
+          "block": "3ae7c9fa-286f-407b-a5be-f61a5ade1ad2",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 30.50209999999788,
+          "seenPeers": 5
+        },
+        {
+          "id": "e7757107-49af-480b-9e1a-f7552bcbc09d",
+          "owner": 2,
+          "block": "6f09a715-6b9f-4165-9396-bf93982e06d5",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 155.1319999999978,
+          "seenPeers": 5
+        },
+        {
+          "id": "a36b3708-2b18-46ab-b2f9-855cb374d4e9",
+          "owner": 3,
+          "block": "8ad8e8ab-2fa4-4749-9849-5b5733b4163c",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "1b89b6ae-4ac0-4eee-b877-2cd224b00d73",
+          "owner": 4,
+          "block": "6e611066-c7d0-4c3c-a5cf-616eea1593bd",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "ea672882-fab0-4ab1-b327-960beff4f3d9",
+          "owner": 5,
+          "block": "d4192724-4556-44ed-8449-70fa1ada8fe6",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "d308a659-ec26-4c80-9b6e-b73753cc9c02",
+          "owner": 6,
+          "block": "35423240-3bcc-4421-bfb4-bbc23e3017d7",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "315b8a81-1d2d-4a06-83d7-6c9aa427d338",
+          "owner": 7,
+          "block": "0c66e574-80f7-4f02-b600-12f2d31c0dc0",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 97.66679999999906,
+          "seenPeers": 5
+        },
+        {
+          "id": "99b715e7-3f10-4483-b02b-1039e12d3b27",
+          "owner": 8,
+          "block": "80c2fe76-5a58-48d5-b6b2-ebb61707742c",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 74.35689999999886,
+          "seenPeers": 5
+        },
+        {
+          "id": "9c37311a-a8af-4285-8257-544c2855c0b7",
+          "owner": 9,
+          "block": "939e4ebb-38eb-4675-848c-22d8cec3d3e6",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 119.11500000000524,
+          "seenPeers": 5
+        },
+        {
+          "id": "121a1fbf-72f3-4a21-ae7c-66a3bc62660c",
+          "owner": 0,
+          "block": "799967e4-c045-4ebb-9551-16be2767ea85",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 131.42749999999796,
+          "seenPeers": 5
+        },
+        {
+          "id": "c858d145-14a3-48e0-952b-05db7091c7ba",
+          "owner": 1,
+          "block": "3ae7c9fa-286f-407b-a5be-f61a5ade1ad2",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 282.71429999999964,
+          "seenPeers": 5
+        },
+        {
+          "id": "e8480b0b-3cff-4dec-824a-78fd25b1af7a",
+          "owner": 2,
+          "block": "6f09a715-6b9f-4165-9396-bf93982e06d5",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 102.97709999999643,
+          "seenPeers": 5
+        },
+        {
+          "id": "021e9211-330f-4168-9bde-e4f6be7e4cb0",
+          "owner": 3,
+          "block": "8ad8e8ab-2fa4-4749-9849-5b5733b4163c",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "e8c0b9b1-a332-4576-87de-af61174bf13d",
+          "owner": 4,
+          "block": "6e611066-c7d0-4c3c-a5cf-616eea1593bd",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "7da9fe86-2692-4f1c-acfe-80904ee03bfe",
+          "owner": 5,
+          "block": "d4192724-4556-44ed-8449-70fa1ada8fe6",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "3b2e7fbc-ce69-4fe1-aab9-646f5af034fa",
+          "owner": 6,
+          "block": "35423240-3bcc-4421-bfb4-bbc23e3017d7",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "4c525fec-afc4-4a83-b1cc-b2d9c5490c9c",
+          "owner": 7,
+          "block": "0c66e574-80f7-4f02-b600-12f2d31c0dc0",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 26.796300000001793,
+          "seenPeers": 5
+        },
+        {
+          "id": "cb7a0ef2-6d41-40aa-a2c3-ac8dee02a0ad",
+          "owner": 8,
+          "block": "80c2fe76-5a58-48d5-b6b2-ebb61707742c",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 66.36689999999362,
+          "seenPeers": 5
+        },
+        {
+          "id": "8128c33c-e50e-40a9-a646-f02fb6c3e317",
+          "owner": 9,
+          "block": "939e4ebb-38eb-4675-848c-22d8cec3d3e6",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 632.2514999999985,
+          "seenPeers": 5
+        },
+        {
+          "id": "77ef870e-966c-460e-b042-a07ff271fbf3",
+          "owner": 0,
+          "block": "799967e4-c045-4ebb-9551-16be2767ea85",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 131.51750000000175,
+          "seenPeers": 5
+        },
+        {
+          "id": "f8456536-77d8-45a6-9111-ace3719afa72",
+          "owner": 1,
+          "block": "3ae7c9fa-286f-407b-a5be-f61a5ade1ad2",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 84.41240000000107,
+          "seenPeers": 5
+        },
+        {
+          "id": "91d9c2e1-e199-4066-b401-41530fede277",
+          "owner": 2,
+          "block": "6f09a715-6b9f-4165-9396-bf93982e06d5",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 33.14910000000236,
+          "seenPeers": 5
+        },
+        {
+          "id": "93051ed1-cc5b-41af-8aa3-45f4aa12787b",
+          "owner": 3,
+          "block": "8ad8e8ab-2fa4-4749-9849-5b5733b4163c",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "40456893-b76c-4440-aaa1-424211b5d73e",
+          "owner": 4,
+          "block": "6e611066-c7d0-4c3c-a5cf-616eea1593bd",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "840aceaa-6fe2-4f32-84e5-3f77a1dba6fe",
+          "owner": 5,
+          "block": "d4192724-4556-44ed-8449-70fa1ada8fe6",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "1178b18c-ba35-487a-9cea-7f24dd9fd0a7",
+          "owner": 6,
+          "block": "35423240-3bcc-4421-bfb4-bbc23e3017d7",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "b1f9e341-3a45-4e1d-9823-fe0335319d21",
+          "owner": 7,
+          "block": "0c66e574-80f7-4f02-b600-12f2d31c0dc0",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 344.98429999999644,
+          "seenPeers": 5
+        },
+        {
+          "id": "b2caec6f-ba91-4bf0-bfc3-478d27b2bfeb",
+          "owner": 8,
+          "block": "80c2fe76-5a58-48d5-b6b2-ebb61707742c",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 54.04790000000503,
+          "seenPeers": 5
+        },
+        {
+          "id": "2c9fdb1b-ae81-4274-8a1a-69ee6fd926a5",
+          "owner": 9,
+          "block": "939e4ebb-38eb-4675-848c-22d8cec3d3e6",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 684.6382999999987,
+          "seenPeers": 5
+        },
+        {
+          "id": "100f42b2-b2e9-4f7f-bb2e-b0ecf53869d4",
+          "owner": 0,
+          "block": "799967e4-c045-4ebb-9551-16be2767ea85",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 28.817799999997078,
+          "seenPeers": 5
+        },
+        {
+          "id": "3539504c-fb91-4f8d-be90-97cb67facf06",
+          "owner": 1,
+          "block": "3ae7c9fa-286f-407b-a5be-f61a5ade1ad2",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 162.4644000000044,
+          "seenPeers": 5
+        },
+        {
+          "id": "9c7c54c1-4e08-4307-8750-b1d518e7a7e5",
+          "owner": 2,
+          "block": "6f09a715-6b9f-4165-9396-bf93982e06d5",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 49.91330000000016,
+          "seenPeers": 5
+        },
+        {
+          "id": "d26c687d-3f84-450c-b2c3-3270f854bb9d",
+          "owner": 3,
+          "block": "8ad8e8ab-2fa4-4749-9849-5b5733b4163c",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "4c405b19-b29c-4467-985b-c07e242bd6a2",
+          "owner": 4,
+          "block": "6e611066-c7d0-4c3c-a5cf-616eea1593bd",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "aa765631-6961-42a3-976c-0fd6305c911e",
+          "owner": 5,
+          "block": "d4192724-4556-44ed-8449-70fa1ada8fe6",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "b207f0e2-9437-4231-90e1-bd6380b56286",
+          "owner": 6,
+          "block": "35423240-3bcc-4421-bfb4-bbc23e3017d7",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "5f570713-7358-4832-80dd-b8230a5a4a58",
+          "owner": 7,
+          "block": "0c66e574-80f7-4f02-b600-12f2d31c0dc0",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 216.93789999999717,
+          "seenPeers": 5
+        },
+        {
+          "id": "202bd175-0146-4427-829f-428bae73032b",
+          "owner": 8,
+          "block": "80c2fe76-5a58-48d5-b6b2-ebb61707742c",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 74.66610000000219,
+          "seenPeers": 5
+        },
+        {
+          "id": "1a1c1598-a6c3-4f55-90f8-5f44d98c930d",
+          "owner": 9,
+          "block": "939e4ebb-38eb-4675-848c-22d8cec3d3e6",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 342.7054000000062,
+          "seenPeers": 5
+        }
+      ],
+      "errors": [
+        "client 3 closed 1013",
+        "client 3 disconnected at 4",
+        "client 3 disconnected at 5",
+        "client 4 closed 1013",
+        "client 6 closed 1013",
+        "client 5 closed 1013",
+        "client 3 disconnected at 6",
+        "client 4 disconnected at 6",
+        "client 5 disconnected at 6",
+        "client 6 disconnected at 6",
+        "client 3 disconnected at 7",
+        "client 4 disconnected at 7",
+        "client 5 disconnected at 7",
+        "client 6 disconnected at 7",
+        "client 3 disconnected at 8",
+        "client 4 disconnected at 8",
+        "client 5 disconnected at 8",
+        "client 6 disconnected at 8",
+        "client 3 disconnected at 9",
+        "client 4 disconnected at 9",
+        "client 5 disconnected at 9",
+        "client 6 disconnected at 9",
+        "client 3 disconnected at 10",
+        "client 4 disconnected at 10",
+        "client 5 disconnected at 10",
+        "client 6 disconnected at 10",
+        "client 3 disconnected at 11",
+        "client 4 disconnected at 11",
+        "client 5 disconnected at 11",
+        "client 6 disconnected at 11",
+        "client 3 disconnected at 12",
+        "client 4 disconnected at 12",
+        "client 5 disconnected at 12",
+        "client 6 disconnected at 12",
+        "client 3 disconnected at 13",
+        "client 4 disconnected at 13",
+        "client 5 disconnected at 13",
+        "client 6 disconnected at 13",
+        "client 3 disconnected at 14",
+        "client 4 disconnected at 14",
+        "client 5 disconnected at 14",
+        "client 6 disconnected at 14",
+        "Timed out waiting for fixture"
+      ],
+      "resources": [
+        {
+          "phase": "before",
+          "hostFreeBytes": 2254307328,
+          "containers": [
+            {
+              "BlockIO": "401MB / 46.6MB",
+              "CPUPerc": "7.07%",
+              "Container": "crm-feasibility-mongo-1",
+              "ID": "14504da8dca6",
+              "MemPerc": "63.70%",
+              "MemUsage": "489.2MiB / 768MiB",
+              "Name": "crm-feasibility-mongo-1",
+              "NetIO": "10.9MB / 17.3MB",
+              "PIDs": "99"
+            },
+            {
+              "BlockIO": "31.6MB / 0B",
+              "CPUPerc": "0.39%",
+              "Container": "crm-feasibility-redis-1",
+              "ID": "1bfb3f4741ef",
+              "MemPerc": "5.12%",
+              "MemUsage": "6.551MiB / 128MiB",
+              "Name": "crm-feasibility-redis-1",
+              "NetIO": "173kB / 164kB",
+              "PIDs": "6"
+            }
+          ],
+          "harnessRss": 78450688
+        },
+        {
+          "phase": "after",
+          "hostFreeBytes": 1725886464,
+          "containers": [
+            {
+              "BlockIO": "401MB / 60.8MB",
+              "CPUPerc": "29.61%",
+              "Container": "crm-feasibility-mongo-1",
+              "ID": "14504da8dca6",
+              "MemPerc": "71.91%",
+              "MemUsage": "552.3MiB / 768MiB",
+              "Name": "crm-feasibility-mongo-1",
+              "NetIO": "21.9MB / 54.1MB",
+              "PIDs": "105"
+            },
+            {
+              "BlockIO": "31.6MB / 0B",
+              "CPUPerc": "0.38%",
+              "Container": "crm-feasibility-redis-1",
+              "ID": "1bfb3f4741ef",
+              "MemPerc": "4.93%",
+              "MemUsage": "6.305MiB / 128MiB",
+              "Name": "crm-feasibility-redis-1",
+              "NetIO": "233kB / 229kB",
+              "PIDs": "6"
+            }
+          ],
+          "harnessRss": 81797120
+        }
+      ],
+      "atMeasurementEnd": {
+        "submitted": 100,
+        "accepted": 60,
+        "peerVisible": 0
+      },
+      "drainMs": 15027.443600000006,
+      "logicalConvergence": false,
+      "ack": {
+        "count": 60,
+        "p50": 115.88229999999749,
+        "p95": 684.6382999999987,
+        "p99": null
+      },
+      "peer": {
+        "count": 0,
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "finished": "2026-12-25T10:02:38.918Z"
+    },
+    {
+      "profile": "dual",
+      "clients": 2,
+      "repetition": 1,
+      "started": "2026-12-25T10:02:38.920Z",
+      "samples": [
+        {
+          "id": "9d0fde89-8a4b-471a-abc7-6ff5224c7bde",
+          "owner": 0,
+          "block": "cab22770-7481-4565-ae22-def49e45ef00",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 64.21659999999974,
+          "peerMs": 81.31489999999758,
+          "seenPeers": 1
+        },
+        {
+          "id": "36565007-bcc4-482e-9a74-0c59896034e4",
+          "owner": 1,
+          "block": "6ee2ff0e-6112-422d-be64-b680ec181803",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 22.735299999985727,
+          "peerMs": 77.91079999999783,
+          "seenPeers": 1
+        },
+        {
+          "id": "ea8bd679-2771-4250-ab84-5a3a092c94d3",
+          "owner": 0,
+          "block": "cab22770-7481-4565-ae22-def49e45ef00",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 25.908600000009756,
+          "peerMs": 89.27590000000782,
+          "seenPeers": 1
+        },
+        {
+          "id": "679a2378-5918-4c59-9126-8dc62cfb5be7",
+          "owner": 1,
+          "block": "6ee2ff0e-6112-422d-be64-b680ec181803",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 69.30659999999625,
+          "peerMs": 88.97720000000845,
+          "seenPeers": 1
+        },
+        {
+          "id": "cb9c38fd-5b2a-4cf5-930e-aad210ed59e0",
+          "owner": 0,
+          "block": "cab22770-7481-4565-ae22-def49e45ef00",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 62.02270000000135,
+          "peerMs": 78.79339999999502,
+          "seenPeers": 1
+        },
+        {
+          "id": "84aa4ce0-eb77-4f63-93cc-b7cd185d6717",
+          "owner": 1,
+          "block": "6ee2ff0e-6112-422d-be64-b680ec181803",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 19.31479999999283,
+          "peerMs": 75.53299999999581,
+          "seenPeers": 1
+        },
+        {
+          "id": "ab796fed-d39d-468c-8b05-02d0dd1f2924",
+          "owner": 0,
+          "block": "cab22770-7481-4565-ae22-def49e45ef00",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 22.343500000002678,
+          "peerMs": 59.03530000000319,
+          "seenPeers": 1
+        },
+        {
+          "id": "1a1de2b2-491b-4ec6-9d53-f30a27cff257",
+          "owner": 1,
+          "block": "6ee2ff0e-6112-422d-be64-b680ec181803",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 44.116500000003725,
+          "peerMs": 58.705100000006496,
+          "seenPeers": 1
+        },
+        {
+          "id": "04cb31da-0d6c-4ef9-91d6-47a9a6732f0d",
+          "owner": 0,
+          "block": "cab22770-7481-4565-ae22-def49e45ef00",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 39.21400000000722,
+          "peerMs": 59.021000000007916,
+          "seenPeers": 1
+        },
+        {
+          "id": "b50973e9-e2b6-41a4-bd4d-1a97f0f9a807",
+          "owner": 1,
+          "block": "6ee2ff0e-6112-422d-be64-b680ec181803",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 20.698300000003655,
+          "peerMs": 52.83200000000943,
+          "seenPeers": 1
+        },
+        {
+          "id": "f33269ce-6b7f-4995-8d59-54aceb500813",
+          "owner": 0,
+          "block": "cab22770-7481-4565-ae22-def49e45ef00",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 20.098400000002584,
+          "peerMs": 47.44310000000405,
+          "seenPeers": 1
+        },
+        {
+          "id": "e9ffb66a-bf45-4cbe-b629-a682e1e880db",
+          "owner": 1,
+          "block": "6ee2ff0e-6112-422d-be64-b680ec181803",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 34.66159999999218,
+          "peerMs": 42.79509999998845,
+          "seenPeers": 1
+        },
+        {
+          "id": "b9059649-a994-4d08-86ce-e221f77f8e55",
+          "owner": 0,
+          "block": "cab22770-7481-4565-ae22-def49e45ef00",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 24.775499999988824,
+          "peerMs": 66.20639999999548,
+          "seenPeers": 1
+        },
+        {
+          "id": "a21340cd-9021-44e3-b0ee-ae4fdf64bc6b",
+          "owner": 1,
+          "block": "6ee2ff0e-6112-422d-be64-b680ec181803",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 51.819699999992736,
+          "peerMs": 68.47509999999602,
+          "seenPeers": 1
+        },
+        {
+          "id": "95f85f8e-31f0-418f-932f-e0d8dd1d32b5",
+          "owner": 0,
+          "block": "cab22770-7481-4565-ae22-def49e45ef00",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 72.22149999999965,
+          "peerMs": 137.41830000000482,
+          "seenPeers": 1
+        },
+        {
+          "id": "0aebca7d-7030-465a-9bf7-bbb8b799433a",
+          "owner": 1,
+          "block": "6ee2ff0e-6112-422d-be64-b680ec181803",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 107.47339999998803,
+          "peerMs": 138.8243999999977,
+          "seenPeers": 1
+        },
+        {
+          "id": "d25af10d-ac3f-4b0d-a64b-625d851db3b0",
+          "owner": 0,
+          "block": "cab22770-7481-4565-ae22-def49e45ef00",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 36.41030000000319,
+          "peerMs": 92.15790000000561,
+          "seenPeers": 1
+        },
+        {
+          "id": "b3f607b9-d7f1-4749-ab7a-4b32be2b6bab",
+          "owner": 1,
+          "block": "6ee2ff0e-6112-422d-be64-b680ec181803",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 70.78220000000147,
+          "peerMs": 95.4326000000001,
+          "seenPeers": 1
+        },
+        {
+          "id": "b1130c1c-15d3-4bb7-b528-fa65db11d1c4",
+          "owner": 0,
+          "block": "cab22770-7481-4565-ae22-def49e45ef00",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 67.16680000000633,
+          "peerMs": 96.78919999999925,
+          "seenPeers": 1
+        },
+        {
+          "id": "3a40badb-5df6-4b74-aa90-10e061d0d547",
+          "owner": 1,
+          "block": "6ee2ff0e-6112-422d-be64-b680ec181803",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 36.1932000000088,
+          "peerMs": 86.77210000000196,
+          "seenPeers": 1
+        },
+        {
+          "id": "0eef8050-3fff-4e8c-84b9-84c4e7526d27",
+          "owner": 0,
+          "block": "cab22770-7481-4565-ae22-def49e45ef00",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 38.14539999999397,
+          "peerMs": 110.21360000000277,
+          "seenPeers": 1
+        },
+        {
+          "id": "940176c4-eaed-43cc-a812-85a1c94c8d40",
+          "owner": 1,
+          "block": "6ee2ff0e-6112-422d-be64-b680ec181803",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 80.31759999999485,
+          "peerMs": 112.4094999999943,
+          "seenPeers": 1
+        },
+        {
+          "id": "2b19ba54-9d36-4c4e-9a98-03227efd9ab9",
+          "owner": 0,
+          "block": "cab22770-7481-4565-ae22-def49e45ef00",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 31.568599999998696,
+          "peerMs": 74.25890000000072,
+          "seenPeers": 1
+        },
+        {
+          "id": "125a0e1a-0f7c-454f-932c-a267f9bf811b",
+          "owner": 1,
+          "block": "6ee2ff0e-6112-422d-be64-b680ec181803",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 55.50840000000608,
+          "peerMs": 64.78029999999853,
+          "seenPeers": 1
+        },
+        {
+          "id": "e3ccd4c6-53b8-4a67-b6df-26a5df49d54c",
+          "owner": 0,
+          "block": "cab22770-7481-4565-ae22-def49e45ef00",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 57.3972999999969,
+          "peerMs": 75.87690000000293,
+          "seenPeers": 1
+        },
+        {
+          "id": "b2ff947e-4c49-4114-ba3f-208b8fd33c04",
+          "owner": 1,
+          "block": "6ee2ff0e-6112-422d-be64-b680ec181803",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 25.189500000007683,
+          "peerMs": 70.53110000000743,
+          "seenPeers": 1
+        },
+        {
+          "id": "fe5e036e-44f2-4bc0-9342-bf0596249b9e",
+          "owner": 0,
+          "block": "cab22770-7481-4565-ae22-def49e45ef00",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 23.840199999991455,
+          "peerMs": 70.54509999998845,
+          "seenPeers": 1
+        },
+        {
+          "id": "9ce7bdf0-e60b-410b-bc73-b0a74f268298",
+          "owner": 1,
+          "block": "6ee2ff0e-6112-422d-be64-b680ec181803",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 51.82529999999679,
+          "peerMs": 77.56969999999274,
+          "seenPeers": 1
+        },
+        {
+          "id": "ff74e610-2e47-4316-ba34-f90d7de476e2",
+          "owner": 0,
+          "block": "cab22770-7481-4565-ae22-def49e45ef00",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 45.666299999997136,
+          "peerMs": 70.77339999999094,
+          "seenPeers": 1
+        },
+        {
+          "id": "38b9ff0c-b2d7-42a4-9769-f81ea83f3ab5",
+          "owner": 1,
+          "block": "6ee2ff0e-6112-422d-be64-b680ec181803",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 24.404099999999744,
+          "peerMs": 60.24790000000212,
+          "seenPeers": 1
+        }
+      ],
+      "errors": [],
+      "resources": [
+        {
+          "phase": "before",
+          "hostFreeBytes": 1733193728,
+          "containers": [
+            {
+              "BlockIO": "401MB / 60.9MB",
+              "CPUPerc": "0.92%",
+              "Container": "crm-feasibility-mongo-1",
+              "ID": "14504da8dca6",
+              "MemPerc": "54.90%",
+              "MemUsage": "421.6MiB / 768MiB",
+              "Name": "crm-feasibility-mongo-1",
+              "NetIO": "22MB / 54.2MB",
+              "PIDs": "99"
+            },
+            {
+              "BlockIO": "31.6MB / 0B",
+              "CPUPerc": "0.37%",
+              "Container": "crm-feasibility-redis-1",
+              "ID": "1bfb3f4741ef",
+              "MemPerc": "5.11%",
+              "MemUsage": "6.547MiB / 128MiB",
+              "Name": "crm-feasibility-redis-1",
+              "NetIO": "242kB / 236kB",
+              "PIDs": "6"
+            }
+          ],
+          "harnessRss": 81944576
+        },
+        {
+          "phase": "after",
+          "hostFreeBytes": 1838694400,
+          "containers": [
+            {
+              "BlockIO": "401MB / 63.4MB",
+              "CPUPerc": "1.41%",
+              "Container": "crm-feasibility-mongo-1",
+              "ID": "14504da8dca6",
+              "MemPerc": "55.13%",
+              "MemUsage": "423.4MiB / 768MiB",
+              "Name": "crm-feasibility-mongo-1",
+              "NetIO": "22.5MB / 55.2MB",
+              "PIDs": "99"
+            },
+            {
+              "BlockIO": "31.6MB / 0B",
+              "CPUPerc": "0.44%",
+              "Container": "crm-feasibility-redis-1",
+              "ID": "1bfb3f4741ef",
+              "MemPerc": "5.87%",
+              "MemUsage": "7.512MiB / 128MiB",
+              "Name": "crm-feasibility-redis-1",
+              "NetIO": "271kB / 267kB",
+              "PIDs": "6"
+            }
+          ],
+          "harnessRss": 82186240
+        }
+      ],
+      "atMeasurementEnd": {
+        "submitted": 20,
+        "accepted": 20,
+        "peerVisible": 20
+      },
+      "drainMs": 0.030100000003585592,
+      "logicalConvergence": true,
+      "ack": {
+        "count": 20,
+        "p50": 38.14539999999397,
+        "p95": 80.31759999999485,
+        "p99": null
+      },
+      "peer": {
+        "count": 20,
+        "p50": 74.25890000000072,
+        "p95": 137.41830000000482,
+        "p99": null
+      },
+      "finished": "2026-12-25T10:02:58.150Z"
+    },
+    {
+      "profile": "dual",
+      "clients": 5,
+      "repetition": 1,
+      "started": "2026-12-25T10:02:58.152Z",
+      "samples": [
+        {
+          "id": "aac41600-32f3-4b00-9365-063c579fec65",
+          "owner": 0,
+          "block": "778ceffa-226c-4217-bf4a-75de73d7116d",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 22.610700000004726,
+          "peerMs": 223.75130000000354,
+          "seenPeers": 4
+        },
+        {
+          "id": "212597de-b798-4b41-9632-694bde9e5416",
+          "owner": 1,
+          "block": "b38ac5bc-994c-4c4f-906a-53450120c7c7",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 44.30909999999858,
+          "peerMs": 223.57050000000163,
+          "seenPeers": 4
+        },
+        {
+          "id": "f63995f3-2ca4-44c3-90f4-67b174bf8078",
+          "owner": 2,
+          "block": "f07e75fb-674b-4dff-87af-23678f979618",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 183.22560000000522,
+          "peerMs": 223.47870000000694,
+          "seenPeers": 4
+        },
+        {
+          "id": "dcd1431d-7d75-4ade-8ed6-92b98c8f107c",
+          "owner": 3,
+          "block": "80cb6eda-e07e-41b9-97cf-e25fc89f2073",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 59.17299999999523,
+          "peerMs": 223.37979999999516,
+          "seenPeers": 4
+        },
+        {
+          "id": "3538e1ad-1aa2-4256-8daa-2b3220f1b6d4",
+          "owner": 4,
+          "block": "ecb05cd4-8962-4356-9f7b-4a1fe8fb0d0a",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 88.3643000000011,
+          "peerMs": 211.77330000000075,
+          "seenPeers": 4
+        },
+        {
+          "id": "0844cc9b-e2f4-45c9-a863-eb96c3f6f198",
+          "owner": 0,
+          "block": "778ceffa-226c-4217-bf4a-75de73d7116d",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 87.69010000000708,
+          "peerMs": 190.3590000000113,
+          "seenPeers": 4
+        },
+        {
+          "id": "b4ad87f8-c5f1-4efe-afc2-cb09c4353eea",
+          "owner": 1,
+          "block": "b38ac5bc-994c-4c4f-906a-53450120c7c7",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 41.736699999994016,
+          "peerMs": 190.0755000000063,
+          "seenPeers": 4
+        },
+        {
+          "id": "cfe3dab4-c55e-445f-bb40-493bb0260bab",
+          "owner": 2,
+          "block": "f07e75fb-674b-4dff-87af-23678f979618",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 51.50990000000456,
+          "peerMs": 189.90069999999832,
+          "seenPeers": 4
+        },
+        {
+          "id": "9ce05111-420b-431f-ac3f-582d5d40252a",
+          "owner": 3,
+          "block": "80cb6eda-e07e-41b9-97cf-e25fc89f2073",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 159.65419999998994,
+          "peerMs": 227.07589999999618,
+          "seenPeers": 4
+        },
+        {
+          "id": "67f957be-92a2-490d-b65c-c8d546c64214",
+          "owner": 4,
+          "block": "ecb05cd4-8962-4356-9f7b-4a1fe8fb0d0a",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 21.43289999999979,
+          "peerMs": 189.6250999999902,
+          "seenPeers": 4
+        },
+        {
+          "id": "296eb88b-4113-4f3e-afe6-912358718f63",
+          "owner": 0,
+          "block": "778ceffa-226c-4217-bf4a-75de73d7116d",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 182.57179999999062,
+          "peerMs": 259.92979999999807,
+          "seenPeers": 4
+        },
+        {
+          "id": "43914735-8868-4d3e-bfe5-046531430746",
+          "owner": 1,
+          "block": "b38ac5bc-994c-4c4f-906a-53450120c7c7",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 78.74589999999444,
+          "peerMs": 197.09339999999793,
+          "seenPeers": 4
+        },
+        {
+          "id": "4b585d6d-0d57-460a-a8bc-0eb1e95966f9",
+          "owner": 2,
+          "block": "f07e75fb-674b-4dff-87af-23678f979618",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 52.49180000000342,
+          "peerMs": 196.97609999999986,
+          "seenPeers": 4
+        },
+        {
+          "id": "4d937e0f-5b98-4d70-95fe-a9427f5b283a",
+          "owner": 3,
+          "block": "80cb6eda-e07e-41b9-97cf-e25fc89f2073",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 33.00079999999434,
+          "peerMs": 196.8735000000015,
+          "seenPeers": 4
+        },
+        {
+          "id": "8b7c2ca9-fffd-4113-a031-cec23847e638",
+          "owner": 4,
+          "block": "ecb05cd4-8962-4356-9f7b-4a1fe8fb0d0a",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 22.806500000006054,
+          "peerMs": 196.77360000000044,
+          "seenPeers": 4
+        },
+        {
+          "id": "7cb80434-3c93-46ea-a162-adf1879e03c1",
+          "owner": 0,
+          "block": "778ceffa-226c-4217-bf4a-75de73d7116d",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 49.11740000000282,
+          "peerMs": 150.46959999999672,
+          "seenPeers": 4
+        },
+        {
+          "id": "dec72e3d-047f-4d22-9e86-3973004447cc",
+          "owner": 1,
+          "block": "b38ac5bc-994c-4c4f-906a-53450120c7c7",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 131.94929999999295,
+          "peerMs": 278.5423999999912,
+          "seenPeers": 4
+        },
+        {
+          "id": "a7906559-3648-434f-b5a2-11b90c5fd005",
+          "owner": 2,
+          "block": "f07e75fb-674b-4dff-87af-23678f979618",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 66.03160000000207,
+          "peerMs": 278.39330000001064,
+          "seenPeers": 4
+        },
+        {
+          "id": "32fc4d3f-0098-49f5-beaf-25d3c97835dd",
+          "owner": 3,
+          "block": "80cb6eda-e07e-41b9-97cf-e25fc89f2073",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 84.20140000000538,
+          "peerMs": 278.24430000000575,
+          "seenPeers": 4
+        },
+        {
+          "id": "9e3a8fa5-2bfe-4fdf-910d-344fbd7e07f3",
+          "owner": 4,
+          "block": "ecb05cd4-8962-4356-9f7b-4a1fe8fb0d0a",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 24.164099999994505,
+          "peerMs": 278.094299999997,
+          "seenPeers": 4
+        },
+        {
+          "id": "28a4a854-11e9-4393-9d2e-2b928327134f",
+          "owner": 0,
+          "block": "778ceffa-226c-4217-bf4a-75de73d7116d",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 131.40499999999884,
+          "peerMs": 166.69340000000375,
+          "seenPeers": 4
+        },
+        {
+          "id": "630b3748-61c0-4b46-b3f5-a7dd90e73aa3",
+          "owner": 1,
+          "block": "b38ac5bc-994c-4c4f-906a-53450120c7c7",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 71.3243999999977,
+          "peerMs": 166.43649999999616,
+          "seenPeers": 4
+        },
+        {
+          "id": "cc3879b4-5fb2-4826-8459-b5e998015b68",
+          "owner": 2,
+          "block": "f07e75fb-674b-4dff-87af-23678f979618",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 28.221199999999953,
+          "peerMs": 166.25880000001052,
+          "seenPeers": 4
+        },
+        {
+          "id": "3a3d1b3f-9e6b-4378-b3e4-d5ee38b85ee9",
+          "owner": 3,
+          "block": "80cb6eda-e07e-41b9-97cf-e25fc89f2073",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 46.51610000000801,
+          "peerMs": 166.11269999999786,
+          "seenPeers": 4
+        },
+        {
+          "id": "2d9ef599-da44-42d1-a4c6-cefbc50fd106",
+          "owner": 4,
+          "block": "ecb05cd4-8962-4356-9f7b-4a1fe8fb0d0a",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 110.73889999999665,
+          "peerMs": 163.72469999999157,
+          "seenPeers": 4
+        },
+        {
+          "id": "e58f8ac1-5855-482c-9475-effadebe8b87",
+          "owner": 0,
+          "block": "778ceffa-226c-4217-bf4a-75de73d7116d",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 21.396400000012363,
+          "peerMs": 137.5463000000018,
+          "seenPeers": 4
+        },
+        {
+          "id": "85f8b9bf-b691-4181-833f-2a84c6b07e89",
+          "owner": 1,
+          "block": "b38ac5bc-994c-4c4f-906a-53450120c7c7",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 81.77400000000489,
+          "peerMs": 137.35689999999886,
+          "seenPeers": 4
+        },
+        {
+          "id": "8cd2c135-138d-40e6-86d3-634b955b1c80",
+          "owner": 2,
+          "block": "f07e75fb-674b-4dff-87af-23678f979618",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 92.48960000000079,
+          "peerMs": 134.15709999999672,
+          "seenPeers": 4
+        },
+        {
+          "id": "39774be9-a089-474b-910c-36c8d0544418",
+          "owner": 3,
+          "block": "80cb6eda-e07e-41b9-97cf-e25fc89f2073",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 61.38189999999304,
+          "peerMs": 136.93959999999788,
+          "seenPeers": 4
+        },
+        {
+          "id": "4a700129-afc4-47fe-ae7c-3759431e9511",
+          "owner": 4,
+          "block": "ecb05cd4-8962-4356-9f7b-4a1fe8fb0d0a",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 36.0680999999895,
+          "peerMs": 136.78779999999097,
+          "seenPeers": 4
+        },
+        {
+          "id": "75383423-e482-4999-8c32-1ed3ae566895",
+          "owner": 0,
+          "block": "778ceffa-226c-4217-bf4a-75de73d7116d",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 24.07279999999446,
+          "peerMs": 200.44640000000072,
+          "seenPeers": 4
+        },
+        {
+          "id": "84452058-9298-4bdf-8ebf-d254f3db12d4",
+          "owner": 1,
+          "block": "b38ac5bc-994c-4c4f-906a-53450120c7c7",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 60.08100000000559,
+          "peerMs": 200.26520000000892,
+          "seenPeers": 4
+        },
+        {
+          "id": "acd094ab-4f8e-4b6c-92c5-f78b209f3cef",
+          "owner": 2,
+          "block": "f07e75fb-674b-4dff-87af-23678f979618",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 39.80229999999574,
+          "peerMs": 200.18249999999534,
+          "seenPeers": 4
+        },
+        {
+          "id": "a81d8f52-5e5a-411f-911d-4054198fe2e0",
+          "owner": 3,
+          "block": "80cb6eda-e07e-41b9-97cf-e25fc89f2073",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 167.83460000000196,
+          "peerMs": 302.09820000000764,
+          "seenPeers": 4
+        },
+        {
+          "id": "01d9ab8d-ba39-498a-9bce-981ddd1815d5",
+          "owner": 4,
+          "block": "ecb05cd4-8962-4356-9f7b-4a1fe8fb0d0a",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 104.39669999999751,
+          "peerMs": 302.0185999999958,
+          "seenPeers": 4
+        },
+        {
+          "id": "0c1d0336-8fc1-42a3-8a8e-42c8e97a079c",
+          "owner": 0,
+          "block": "778ceffa-226c-4217-bf4a-75de73d7116d",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 20.05570000001171,
+          "peerMs": 144.3070000000007,
+          "seenPeers": 4
+        },
+        {
+          "id": "64f64ff8-45de-4878-b5ed-56bab6efcc57",
+          "owner": 1,
+          "block": "b38ac5bc-994c-4c4f-906a-53450120c7c7",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 116.10719999999856,
+          "peerMs": 304.91290000001027,
+          "seenPeers": 4
+        },
+        {
+          "id": "c50b3e39-fe06-4ce2-b82b-48ed9a4c2172",
+          "owner": 2,
+          "block": "f07e75fb-674b-4dff-87af-23678f979618",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 54.91820000000007,
+          "peerMs": 304.79529999999795,
+          "seenPeers": 4
+        },
+        {
+          "id": "7fcb05b7-17b5-46af-97da-a20508bed490",
+          "owner": 3,
+          "block": "80cb6eda-e07e-41b9-97cf-e25fc89f2073",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 74.8744000000006,
+          "peerMs": 304.66530000000785,
+          "seenPeers": 4
+        },
+        {
+          "id": "c92a0ca5-fe3e-49a4-9348-a83952e76211",
+          "owner": 4,
+          "block": "ecb05cd4-8962-4356-9f7b-4a1fe8fb0d0a",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 35.951800000009825,
+          "peerMs": 304.58520000000135,
+          "seenPeers": 4
+        },
+        {
+          "id": "0390b05a-fe5e-4db9-8317-c1a38ba0df7d",
+          "owner": 0,
+          "block": "778ceffa-226c-4217-bf4a-75de73d7116d",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 50.86109999999462,
+          "peerMs": 146.15020000000368,
+          "seenPeers": 4
+        },
+        {
+          "id": "937cd318-23b0-46b3-a6a1-78fabe2ce427",
+          "owner": 1,
+          "block": "b38ac5bc-994c-4c4f-906a-53450120c7c7",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 126.7046999999875,
+          "peerMs": 158.96359999998822,
+          "seenPeers": 4
+        },
+        {
+          "id": "ce7ab6bd-070f-4cf0-a365-ae65accc3ae5",
+          "owner": 2,
+          "block": "f07e75fb-674b-4dff-87af-23678f979618",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 34.60139999999956,
+          "peerMs": 145.79839999999967,
+          "seenPeers": 4
+        },
+        {
+          "id": "750b6bdb-b923-46db-9976-a27263907b3d",
+          "owner": 3,
+          "block": "80cb6eda-e07e-41b9-97cf-e25fc89f2073",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 73.35700000000361,
+          "peerMs": 145.68979999999283,
+          "seenPeers": 4
+        },
+        {
+          "id": "dbdb0045-325c-499e-84d4-de2f49b7c07f",
+          "owner": 4,
+          "block": "ecb05cd4-8962-4356-9f7b-4a1fe8fb0d0a",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 18.523500000010245,
+          "peerMs": 145.5963000000047,
+          "seenPeers": 4
+        },
+        {
+          "id": "eaee8826-a030-4e6e-ac24-3d780f217958",
+          "owner": 0,
+          "block": "778ceffa-226c-4217-bf4a-75de73d7116d",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 57.40260000000126,
+          "peerMs": 125.66820000000007,
+          "seenPeers": 4
+        },
+        {
+          "id": "1be2f787-033e-445a-b921-35a8a29e670a",
+          "owner": 1,
+          "block": "b38ac5bc-994c-4c4f-906a-53450120c7c7",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 92.12519999999495,
+          "peerMs": 179.88839999999618,
+          "seenPeers": 4
+        },
+        {
+          "id": "e31eab76-2232-4a62-9058-72ed332a1692",
+          "owner": 2,
+          "block": "f07e75fb-674b-4dff-87af-23678f979618",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 24.536899999991874,
+          "peerMs": 144.08269999999902,
+          "seenPeers": 4
+        },
+        {
+          "id": "9404b7f2-a155-483f-abbd-5f213a1956e9",
+          "owner": 3,
+          "block": "80cb6eda-e07e-41b9-97cf-e25fc89f2073",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 37.26829999999609,
+          "peerMs": 143.98289999998815,
+          "seenPeers": 4
+        },
+        {
+          "id": "c1a0d3ff-8631-4107-8ede-ede771dcb4b0",
+          "owner": 4,
+          "block": "ecb05cd4-8962-4356-9f7b-4a1fe8fb0d0a",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 111.28209999999672,
+          "peerMs": 179.5807999999961,
+          "seenPeers": 4
+        },
+        {
+          "id": "46a4d9f3-649d-4356-a952-6a266e671776",
+          "owner": 0,
+          "block": "778ceffa-226c-4217-bf4a-75de73d7116d",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 185.1018999999942,
+          "peerMs": 238.00539999999455,
+          "seenPeers": 4
+        },
+        {
+          "id": "2544808d-f0f9-4e70-9107-16b39e59fdfb",
+          "owner": 1,
+          "block": "b38ac5bc-994c-4c4f-906a-53450120c7c7",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 22.75920000000042,
+          "peerMs": 212.3067999999912,
+          "seenPeers": 4
+        },
+        {
+          "id": "b84036ee-4e1d-41e8-a5ce-a3cb935d32e3",
+          "owner": 2,
+          "block": "f07e75fb-674b-4dff-87af-23678f979618",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 59.01480000000447,
+          "peerMs": 212.15600000000268,
+          "seenPeers": 4
+        },
+        {
+          "id": "99522aba-1508-4a9c-a127-5e85eb48c3da",
+          "owner": 3,
+          "block": "80cb6eda-e07e-41b9-97cf-e25fc89f2073",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 75.69460000000254,
+          "peerMs": 212.0356000000029,
+          "seenPeers": 4
+        },
+        {
+          "id": "9bba60c2-a012-47ae-932a-615b392500c2",
+          "owner": 4,
+          "block": "ecb05cd4-8962-4356-9f7b-4a1fe8fb0d0a",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 41.04199999998673,
+          "peerMs": 211.91029999998864,
+          "seenPeers": 4
+        },
+        {
+          "id": "dfccb08d-7e0f-4afa-801d-e948f8c3b8c3",
+          "owner": 0,
+          "block": "778ceffa-226c-4217-bf4a-75de73d7116d",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 22.29660000000149,
+          "peerMs": 162.46349999999802,
+          "seenPeers": 4
+        },
+        {
+          "id": "8f3e9f48-f0ea-4bd8-9775-e58c2b188613",
+          "owner": 1,
+          "block": "b38ac5bc-994c-4c4f-906a-53450120c7c7",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 54.349500000011176,
+          "peerMs": 162.15020000000368,
+          "seenPeers": 4
+        },
+        {
+          "id": "947dcba7-9de5-45c2-a88a-10efc0132b9e",
+          "owner": 2,
+          "block": "f07e75fb-674b-4dff-87af-23678f979618",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 102.18769999999495,
+          "peerMs": 130.37609999999404,
+          "seenPeers": 4
+        },
+        {
+          "id": "94cccaee-f734-40c3-babf-94c924cdc793",
+          "owner": 3,
+          "block": "80cb6eda-e07e-41b9-97cf-e25fc89f2073",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 36.80760000000009,
+          "peerMs": 161.94749999999476,
+          "seenPeers": 4
+        },
+        {
+          "id": "8451547d-e2a9-4079-98aa-3b0de4efae00",
+          "owner": 4,
+          "block": "ecb05cd4-8962-4356-9f7b-4a1fe8fb0d0a",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 79.216499999995,
+          "peerMs": 161.82219999999506,
+          "seenPeers": 4
+        },
+        {
+          "id": "77bd9a93-6c42-4e44-a2a8-cc60cfde4da9",
+          "owner": 0,
+          "block": "778ceffa-226c-4217-bf4a-75de73d7116d",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 27.027000000001863,
+          "peerMs": 232.63989999999467,
+          "seenPeers": 4
+        },
+        {
+          "id": "14599650-74c7-4fb0-a61c-99f54870252b",
+          "owner": 1,
+          "block": "b38ac5bc-994c-4c4f-906a-53450120c7c7",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 122.82559999999648,
+          "peerMs": 232.4366999999911,
+          "seenPeers": 4
+        },
+        {
+          "id": "565ff6a1-1c9f-4caf-8f3b-cafca1f825ef",
+          "owner": 2,
+          "block": "f07e75fb-674b-4dff-87af-23678f979618",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 215.1206999999995,
+          "peerMs": 315.6618000000017,
+          "seenPeers": 4
+        },
+        {
+          "id": "f50ccf7c-f5da-47b3-b234-9cc9a7acc220",
+          "owner": 3,
+          "block": "80cb6eda-e07e-41b9-97cf-e25fc89f2073",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 61.085800000000745,
+          "peerMs": 232.17839999998978,
+          "seenPeers": 4
+        },
+        {
+          "id": "e7d8d9e4-bef5-4b2a-a069-4bd9eb807dcf",
+          "owner": 4,
+          "block": "ecb05cd4-8962-4356-9f7b-4a1fe8fb0d0a",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 38.94319999999425,
+          "peerMs": 232.08249999998952,
+          "seenPeers": 4
+        },
+        {
+          "id": "9887cabe-d0e0-445e-ad90-2d1a6aabd406",
+          "owner": 0,
+          "block": "778ceffa-226c-4217-bf4a-75de73d7116d",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 126.51639999999315,
+          "peerMs": 372.48159999999916,
+          "seenPeers": 4
+        },
+        {
+          "id": "cc0e14b8-2784-4480-b644-033cbcc9534c",
+          "owner": 1,
+          "block": "b38ac5bc-994c-4c4f-906a-53450120c7c7",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 29.716400000004796,
+          "peerMs": 372.1625000000058,
+          "seenPeers": 4
+        },
+        {
+          "id": "adad5fa4-f67c-45bc-bce7-815c5fcf1a10",
+          "owner": 2,
+          "block": "f07e75fb-674b-4dff-87af-23678f979618",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 352.15439999999944,
+          "peerMs": 407.5763999999908,
+          "seenPeers": 4
+        },
+        {
+          "id": "b0fbb343-3872-49e2-a258-c27e591193ed",
+          "owner": 3,
+          "block": "80cb6eda-e07e-41b9-97cf-e25fc89f2073",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 95.18709999999555,
+          "peerMs": 371.79509999998845,
+          "seenPeers": 4
+        },
+        {
+          "id": "de7b6f2b-9725-43cd-8293-e499dccb696a",
+          "owner": 4,
+          "block": "ecb05cd4-8962-4356-9f7b-4a1fe8fb0d0a",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 56.72969999999623,
+          "peerMs": 371.66990000000806,
+          "seenPeers": 4
+        },
+        {
+          "id": "7a83050d-f8fa-4709-b9b9-4a0054758f6e",
+          "owner": 0,
+          "block": "778ceffa-226c-4217-bf4a-75de73d7116d",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 152.24980000000505,
+          "peerMs": 323.721000000005,
+          "seenPeers": 4
+        },
+        {
+          "id": "d4344730-8cb3-4bde-bc9a-4d0cfd756c7f",
+          "owner": 1,
+          "block": "b38ac5bc-994c-4c4f-906a-53450120c7c7",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 74.72280000000319,
+          "peerMs": 168.3596000000107,
+          "seenPeers": 4
+        },
+        {
+          "id": "a6cc8da0-91c1-4721-af4e-2f2a5903e441",
+          "owner": 2,
+          "block": "f07e75fb-674b-4dff-87af-23678f979618",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 52.560800000006566,
+          "peerMs": 168.11020000001008,
+          "seenPeers": 4
+        },
+        {
+          "id": "d1a46dc2-bf94-4008-b08d-18bd3c799e55",
+          "owner": 3,
+          "block": "80cb6eda-e07e-41b9-97cf-e25fc89f2073",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 33.37600000000384,
+          "peerMs": 167.90430000000924,
+          "seenPeers": 4
+        },
+        {
+          "id": "8d20f633-de5e-4358-a871-3a90da1d1977",
+          "owner": 4,
+          "block": "ecb05cd4-8962-4356-9f7b-4a1fe8fb0d0a",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 108.75350000000617,
+          "peerMs": 167.71590000001015,
+          "seenPeers": 4
+        }
+      ],
+      "errors": [],
+      "resources": [
+        {
+          "phase": "before",
+          "hostFreeBytes": 1872289792,
+          "containers": [
+            {
+              "BlockIO": "401MB / 63.6MB",
+              "CPUPerc": "2.54%",
+              "Container": "crm-feasibility-mongo-1",
+              "ID": "14504da8dca6",
+              "MemPerc": "55.16%",
+              "MemUsage": "423.6MiB / 768MiB",
+              "Name": "crm-feasibility-mongo-1",
+              "NetIO": "22.6MB / 55.3MB",
+              "PIDs": "99"
+            },
+            {
+              "BlockIO": "31.6MB / 0B",
+              "CPUPerc": "0.36%",
+              "Container": "crm-feasibility-redis-1",
+              "ID": "1bfb3f4741ef",
+              "MemPerc": "5.31%",
+              "MemUsage": "6.797MiB / 128MiB",
+              "Name": "crm-feasibility-redis-1",
+              "NetIO": "283kB / 280kB",
+              "PIDs": "6"
+            }
+          ],
+          "harnessRss": 81874944
+        },
+        {
+          "phase": "after",
+          "hostFreeBytes": 1870053376,
+          "containers": [
+            {
+              "BlockIO": "401MB / 68.7MB",
+              "CPUPerc": "1.95%",
+              "Container": "crm-feasibility-mongo-1",
+              "ID": "14504da8dca6",
+              "MemPerc": "55.25%",
+              "MemUsage": "424.3MiB / 768MiB",
+              "Name": "crm-feasibility-mongo-1",
+              "NetIO": "26.2MB / 65.1MB",
+              "PIDs": "99"
+            },
+            {
+              "BlockIO": "31.6MB / 0B",
+              "CPUPerc": "0.31%",
+              "Container": "crm-feasibility-redis-1",
+              "ID": "1bfb3f4741ef",
+              "MemPerc": "5.46%",
+              "MemUsage": "6.984MiB / 128MiB",
+              "Name": "crm-feasibility-redis-1",
+              "NetIO": "327kB / 331kB",
+              "PIDs": "6"
+            }
+          ],
+          "harnessRss": 82456576
+        }
+      ],
+      "atMeasurementEnd": {
+        "submitted": 50,
+        "accepted": 50,
+        "peerVisible": 50
+      },
+      "drainMs": 0.042199999996228144,
+      "logicalConvergence": true,
+      "ack": {
+        "count": 50,
+        "p50": 59.01480000000447,
+        "p95": 185.1018999999942,
+        "p99": null
+      },
+      "peer": {
+        "count": 50,
+        "p50": 179.88839999999618,
+        "p95": 372.1625000000058,
+        "p99": null
+      },
+      "finished": "2026-12-25T10:03:16.356Z"
+    },
+    {
+      "profile": "dual",
+      "clients": 10,
+      "repetition": 1,
+      "started": "2026-12-25T10:03:16.358Z",
+      "samples": [
+        {
+          "id": "3fbe1295-1dcf-44de-9d3a-acc3fd143075",
+          "owner": 0,
+          "block": "b5a54ee4-da2d-4b0f-87ef-765ad68b7402",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 48.15929999999935,
+          "peerMs": 345.82540000000154,
+          "seenPeers": 9
+        },
+        {
+          "id": "89e5e94e-1067-4f9b-8c16-0002d28ad283",
+          "owner": 1,
+          "block": "c0be983e-44f2-4e44-bfb0-d71c26722ca1",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 331.04929999999877,
+          "peerMs": 444.3226999999897,
+          "seenPeers": 9
+        },
+        {
+          "id": "d84af365-b1bb-48ea-afee-37f811326a83",
+          "owner": 2,
+          "block": "bfad2bf1-0cf2-42e0-b07d-8c4ac41bd049",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 122.81530000000203,
+          "peerMs": 345.35980000000563,
+          "seenPeers": 9
+        },
+        {
+          "id": "4f695b7b-ee6d-4ae3-a52e-2f3c18b5e8b3",
+          "owner": 3,
+          "block": "7ca9a512-f9ec-48df-af3e-1723347b6445",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 226.2448000000004,
+          "peerMs": 365.75019999999495,
+          "seenPeers": 9
+        },
+        {
+          "id": "4ee5aa13-184f-48cc-9634-7a9e1a0b5397",
+          "owner": 4,
+          "block": "6bab9280-9e9b-474c-98e4-02420c8e6c33",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 18.511899999997695,
+          "peerMs": 345.20909999999276,
+          "seenPeers": 9
+        },
+        {
+          "id": "c60eb93e-f31e-4dea-a00a-b35c53bf9659",
+          "owner": 5,
+          "block": "d7354dff-e2dd-40be-a2b8-0a3c19a18f79",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 33.725500000000466,
+          "peerMs": 345.1435000000056,
+          "seenPeers": 9
+        },
+        {
+          "id": "8a0f88b6-9938-4dcd-86b8-7cb25ed2935f",
+          "owner": 6,
+          "block": "cf1283f3-ebbc-4992-9b16-de0843201a84",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 88.09509999999136,
+          "peerMs": 345.0347000000038,
+          "seenPeers": 9
+        },
+        {
+          "id": "17246cbe-3a52-43a3-b88b-8b394d94d05b",
+          "owner": 7,
+          "block": "61df1159-4db4-4dde-8c7a-1906daa312aa",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 181.26919999999518,
+          "peerMs": 365.4116999999969,
+          "seenPeers": 9
+        },
+        {
+          "id": "5073deda-b07e-465d-8085-cbf44aa19bbe",
+          "owner": 8,
+          "block": "01c2c3c9-3b2f-438e-b7b7-9ba5d0979f39",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 66.31089999999676,
+          "peerMs": 344.84889999999723,
+          "seenPeers": 9
+        },
+        {
+          "id": "d10921c7-6a13-4675-9ca0-c9f028bfa9a7",
+          "owner": 9,
+          "block": "806eec92-9011-449e-8858-45febfc7b5d1",
+          "marker": "[000]",
+          "round": 0,
+          "phase": "warmup",
+          "ackMs": 143.88930000000983,
+          "peerMs": 344.7520999999979,
+          "seenPeers": 9
+        },
+        {
+          "id": "612523bf-f9df-475f-8abb-88a56b5716e2",
+          "owner": 0,
+          "block": "b5a54ee4-da2d-4b0f-87ef-765ad68b7402",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 60.69090000000142,
+          "peerMs": 453.7271999999939,
+          "seenPeers": 9
+        },
+        {
+          "id": "0ed30b1b-04e9-4d42-a749-e053492dc3ee",
+          "owner": 1,
+          "block": "c0be983e-44f2-4e44-bfb0-d71c26722ca1",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 380.97239999999874,
+          "peerMs": 951.517599999992,
+          "seenPeers": 9
+        },
+        {
+          "id": "dd8a9a83-4a80-401d-840b-9aa53303b87f",
+          "owner": 2,
+          "block": "bfad2bf1-0cf2-42e0-b07d-8c4ac41bd049",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 109.39770000000135,
+          "peerMs": 453.30710000000545,
+          "seenPeers": 9
+        },
+        {
+          "id": "e7e6e6d3-576a-4953-a990-e7109849afab",
+          "owner": 3,
+          "block": "7ca9a512-f9ec-48df-af3e-1723347b6445",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 29.135500000003958,
+          "peerMs": 453.13730000000214,
+          "seenPeers": 9
+        },
+        {
+          "id": "12f87ffb-79c4-4c4a-8df5-cd7ee7f35f42",
+          "owner": 4,
+          "block": "6bab9280-9e9b-474c-98e4-02420c8e6c33",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 123.08980000000156,
+          "peerMs": 452.97110000000976,
+          "seenPeers": 9
+        },
+        {
+          "id": "dc32b857-1097-4062-960f-b3368668b333",
+          "owner": 5,
+          "block": "d7354dff-e2dd-40be-a2b8-0a3c19a18f79",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 715.7474999999977,
+          "peerMs": 962.8371999999945,
+          "seenPeers": 9
+        },
+        {
+          "id": "ac03b1d5-e78c-4201-b300-868c2ee77af3",
+          "owner": 6,
+          "block": "cf1283f3-ebbc-4992-9b16-de0843201a84",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 80.8752999999997,
+          "peerMs": 452.6496000000043,
+          "seenPeers": 9
+        },
+        {
+          "id": "707e348a-1391-443f-ba44-cc5e96c818ce",
+          "owner": 7,
+          "block": "61df1159-4db4-4dde-8c7a-1906daa312aa",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 270.117900000012,
+          "peerMs": 950.5106000000087,
+          "seenPeers": 9
+        },
+        {
+          "id": "a13149e4-815c-40cf-b6e7-045a7021121b",
+          "owner": 8,
+          "block": "01c2c3c9-3b2f-438e-b7b7-9ba5d0979f39",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 289.41629999999714,
+          "peerMs": 950.3996999999945,
+          "seenPeers": 9
+        },
+        {
+          "id": "0edc8f49-dad8-4966-98e6-cb20f9b4ae05",
+          "owner": 9,
+          "block": "806eec92-9011-449e-8858-45febfc7b5d1",
+          "marker": "[001]",
+          "round": 1,
+          "phase": "warmup",
+          "ackMs": 43.27179999998771,
+          "peerMs": 452.2653999999893,
+          "seenPeers": 9
+        },
+        {
+          "id": "6f577f71-cdc6-43b1-9950-66753ac6b021",
+          "owner": 0,
+          "block": "b5a54ee4-da2d-4b0f-87ef-765ad68b7402",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 180.80040000000736,
+          "peerMs": 600.8516999999993,
+          "seenPeers": 9
+        },
+        {
+          "id": "89648de1-0b21-4e55-b996-e917635a130b",
+          "owner": 1,
+          "block": "c0be983e-44f2-4e44-bfb0-d71c26722ca1",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 104.5688000000082,
+          "peerMs": 496.4458000000013,
+          "seenPeers": 9
+        },
+        {
+          "id": "49c78518-27c3-4b1b-b023-a957c80f8099",
+          "owner": 2,
+          "block": "bfad2bf1-0cf2-42e0-b07d-8c4ac41bd049",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 573.5439000000042,
+          "peerMs": 841.5466000000015,
+          "seenPeers": 9
+        },
+        {
+          "id": "20dcbad3-f0f3-475f-848a-b02e47f29a68",
+          "owner": 3,
+          "block": "7ca9a512-f9ec-48df-af3e-1723347b6445",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 84.3744999999908,
+          "peerMs": 496.1872999999905,
+          "seenPeers": 9
+        },
+        {
+          "id": "955e4e76-21c4-461f-b330-8f88298c55ab",
+          "owner": 4,
+          "block": "6bab9280-9e9b-474c-98e4-02420c8e6c33",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 61.691500000000815,
+          "peerMs": 496.07940000000235,
+          "seenPeers": 9
+        },
+        {
+          "id": "2f58a265-b433-462d-8eea-a81958688b5a",
+          "owner": 5,
+          "block": "d7354dff-e2dd-40be-a2b8-0a3c19a18f79",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 364.39090000001306,
+          "peerMs": 600.101800000004,
+          "seenPeers": 9
+        },
+        {
+          "id": "c3958179-b349-4862-8646-d5280b0e1d66",
+          "owner": 6,
+          "block": "cf1283f3-ebbc-4992-9b16-de0843201a84",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 405.06320000000414,
+          "peerMs": 841.0013999999937,
+          "seenPeers": 9
+        },
+        {
+          "id": "d07e3856-af96-44f4-afd4-bd93815e83ca",
+          "owner": 7,
+          "block": "61df1159-4db4-4dde-8c7a-1906daa312aa",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 255.86789999999746,
+          "peerMs": 599.8485999999975,
+          "seenPeers": 9
+        },
+        {
+          "id": "0698d077-3cc6-4bc7-80d6-850c66659f69",
+          "owner": 8,
+          "block": "01c2c3c9-3b2f-438e-b7b7-9ba5d0979f39",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 161.1947000000073,
+          "peerMs": 599.7228000000032,
+          "seenPeers": 9
+        },
+        {
+          "id": "b00521f6-2210-4100-b544-4ff77fd85acb",
+          "owner": 9,
+          "block": "806eec92-9011-449e-8858-45febfc7b5d1",
+          "marker": "[002]",
+          "round": 2,
+          "phase": "warmup",
+          "ackMs": 973.7131999999983,
+          "peerMs": 1125.8209999999963,
+          "seenPeers": 9
+        },
+        {
+          "id": "2758908d-9996-411c-80a9-4e1ae4f3b866",
+          "owner": 0,
+          "block": "b5a54ee4-da2d-4b0f-87ef-765ad68b7402",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 26.147299999996903,
+          "peerMs": 161.6189000000013,
+          "seenPeers": 9
+        },
+        {
+          "id": "6035761d-35bb-4f7f-9c3e-13d9fc78437a",
+          "owner": 1,
+          "block": "c0be983e-44f2-4e44-bfb0-d71c26722ca1",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 180.51929999999993,
+          "peerMs": 708.025999999998,
+          "seenPeers": 9
+        },
+        {
+          "id": "7f06e730-fb45-4ef9-bda9-cb2c5c449dc8",
+          "owner": 2,
+          "block": "bfad2bf1-0cf2-42e0-b07d-8c4ac41bd049",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 284.1576000000059,
+          "peerMs": 707.8505000000005,
+          "seenPeers": 9
+        },
+        {
+          "id": "a42eaf1d-e47c-4f8b-a0fe-5743e5e03dfd",
+          "owner": 3,
+          "block": "7ca9a512-f9ec-48df-af3e-1723347b6445",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 234.96719999999914,
+          "peerMs": 707.6892999999982,
+          "seenPeers": 9
+        },
+        {
+          "id": "deb07395-b4f3-42bb-9971-c248e4b47f49",
+          "owner": 4,
+          "block": "6bab9280-9e9b-474c-98e4-02420c8e6c33",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 71.43680000001041,
+          "peerMs": 235.14860000000044,
+          "seenPeers": 9
+        },
+        {
+          "id": "df972930-6f02-4387-955c-bf08795e1351",
+          "owner": 5,
+          "block": "d7354dff-e2dd-40be-a2b8-0a3c19a18f79",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 610.2025999999896,
+          "peerMs": 1002.6861999999965,
+          "seenPeers": 9
+        },
+        {
+          "id": "a8d00368-ea54-4e91-bb49-e81b0340b0a4",
+          "owner": 6,
+          "block": "cf1283f3-ebbc-4992-9b16-de0843201a84",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 345.13829999999143,
+          "peerMs": 707.2725999999966,
+          "seenPeers": 9
+        },
+        {
+          "id": "f6a693db-882c-46c3-a834-991098f227dd",
+          "owner": 7,
+          "block": "61df1159-4db4-4dde-8c7a-1906daa312aa",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 219.1085999999923,
+          "peerMs": 707.1368999999977,
+          "seenPeers": 9
+        },
+        {
+          "id": "915aaf8a-ab85-4730-90f9-7ca067e205d1",
+          "owner": 8,
+          "block": "01c2c3c9-3b2f-438e-b7b7-9ba5d0979f39",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 370.81999999999243,
+          "peerMs": 707.014599999995,
+          "seenPeers": 9
+        },
+        {
+          "id": "7805b98a-1194-4b03-ad68-3b9a86b5ccae",
+          "owner": 9,
+          "block": "806eec92-9011-449e-8858-45febfc7b5d1",
+          "marker": "[003]",
+          "round": 3,
+          "phase": "warmup",
+          "ackMs": 699.2114000000001,
+          "peerMs": 1002.2151000000013,
+          "seenPeers": 9
+        },
+        {
+          "id": "ccbf5542-6521-434f-aafe-87aa9091d5bb",
+          "owner": 0,
+          "block": "b5a54ee4-da2d-4b0f-87ef-765ad68b7402",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 30.200299999996787,
+          "peerMs": 995.517599999992,
+          "seenPeers": 9
+        },
+        {
+          "id": "90edc940-e69e-4cf1-8489-b22eddedd607",
+          "owner": 1,
+          "block": "c0be983e-44f2-4e44-bfb0-d71c26722ca1",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 82.7210999999952,
+          "peerMs": 995.1952999999921,
+          "seenPeers": 9
+        },
+        {
+          "id": "5988bd34-9dd5-497f-bff7-83c7e30165b5",
+          "owner": 2,
+          "block": "bfad2bf1-0cf2-42e0-b07d-8c4ac41bd049",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 40.67859999999928,
+          "peerMs": 994.9992000000057,
+          "seenPeers": 9
+        },
+        {
+          "id": "4de17658-09f4-4415-a0e7-f867efbe8120",
+          "owner": 3,
+          "block": "7ca9a512-f9ec-48df-af3e-1723347b6445",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 425.2143999999971,
+          "peerMs": 994.8834999999963,
+          "seenPeers": 9
+        },
+        {
+          "id": "08c8fae2-a6bd-4975-9b08-6ebce98f0b38",
+          "owner": 4,
+          "block": "6bab9280-9e9b-474c-98e4-02420c8e6c33",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 440.6591000000044,
+          "peerMs": 994.6837999999989,
+          "seenPeers": 9
+        },
+        {
+          "id": "7e040faf-a5bc-40fb-8769-e00abbabde68",
+          "owner": 5,
+          "block": "d7354dff-e2dd-40be-a2b8-0a3c19a18f79",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 163.33839999999327,
+          "peerMs": 994.5599999999977,
+          "seenPeers": 9
+        },
+        {
+          "id": "3eae3cc9-a6d0-4590-b1e2-4dc26e22ec86",
+          "owner": 6,
+          "block": "cf1283f3-ebbc-4992-9b16-de0843201a84",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 63.10020000000077,
+          "peerMs": 528.389599999995,
+          "seenPeers": 9
+        },
+        {
+          "id": "990da6c6-7ef8-432c-926b-26cfd192f683",
+          "owner": 7,
+          "block": "61df1159-4db4-4dde-8c7a-1906daa312aa",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 98.88730000000214,
+          "peerMs": 994.3132999999943,
+          "seenPeers": 9
+        },
+        {
+          "id": "833b8793-c9bb-468e-a2c2-975f5ff9dc07",
+          "owner": 8,
+          "block": "01c2c3c9-3b2f-438e-b7b7-9ba5d0979f39",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 129.25280000000203,
+          "peerMs": 994.215200000006,
+          "seenPeers": 9
+        },
+        {
+          "id": "7c67c4ba-92dd-4b4b-956b-f399b168d596",
+          "owner": 9,
+          "block": "806eec92-9011-449e-8858-45febfc7b5d1",
+          "marker": "[004]",
+          "round": 4,
+          "phase": "warmup",
+          "ackMs": 282.9119999999966,
+          "peerMs": 994.113599999997,
+          "seenPeers": 9
+        },
+        {
+          "id": "72012e2a-c1d9-4296-90b9-0b42ca30f4c8",
+          "owner": 0,
+          "block": "b5a54ee4-da2d-4b0f-87ef-765ad68b7402",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 36.923399999999674,
+          "peerMs": 183.23679999999877,
+          "seenPeers": 9
+        },
+        {
+          "id": "d43c142f-02ce-4a35-b4bf-155487b683b8",
+          "owner": 1,
+          "block": "c0be983e-44f2-4e44-bfb0-d71c26722ca1",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 23.72370000000228,
+          "peerMs": 183.07580000000598,
+          "seenPeers": 9
+        },
+        {
+          "id": "f4dec66d-4533-497f-b020-93edb33c4cee",
+          "owner": 2,
+          "block": "bfad2bf1-0cf2-42e0-b07d-8c4ac41bd049",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 106.82559999999648,
+          "peerMs": 286.85839999999735,
+          "seenPeers": 9
+        },
+        {
+          "id": "6bde4f8f-5ec6-4dba-8f40-d4dc76f58dbb",
+          "owner": 3,
+          "block": "7ca9a512-f9ec-48df-af3e-1723347b6445",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 164.52790000000095,
+          "peerMs": 400.359300000011,
+          "seenPeers": 9
+        },
+        {
+          "id": "95c35983-18f0-482b-a916-448187d1ac0d",
+          "owner": 4,
+          "block": "6bab9280-9e9b-474c-98e4-02420c8e6c33",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 54.419899999993504,
+          "peerMs": 286.62059999999474,
+          "seenPeers": 9
+        },
+        {
+          "id": "e5d9f03a-5a68-4897-87f2-7912e033cc91",
+          "owner": 5,
+          "block": "d7354dff-e2dd-40be-a2b8-0a3c19a18f79",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 71.18249999999534,
+          "peerMs": 286.49520000000484,
+          "seenPeers": 9
+        },
+        {
+          "id": "0ddf4332-3bf4-412e-8c2c-c9032bd12724",
+          "owner": 6,
+          "block": "cf1283f3-ebbc-4992-9b16-de0843201a84",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 728.1650000000081,
+          "peerMs": 1019.7687000000005,
+          "seenPeers": 9
+        },
+        {
+          "id": "26f27393-cee0-4f21-84a7-316595cda728",
+          "owner": 7,
+          "block": "61df1159-4db4-4dde-8c7a-1906daa312aa",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 204.55289999999513,
+          "peerMs": 399.89590000000317,
+          "seenPeers": 9
+        },
+        {
+          "id": "4d22f4bb-d499-4fa7-850f-ac302fcfe531",
+          "owner": 8,
+          "block": "01c2c3c9-3b2f-438e-b7b7-9ba5d0979f39",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 92.21959999999672,
+          "peerMs": 286.1360999999888,
+          "seenPeers": 9
+        },
+        {
+          "id": "adc3eec2-8773-4363-9a37-576d20eafb4c",
+          "owner": 9,
+          "block": "806eec92-9011-449e-8858-45febfc7b5d1",
+          "marker": "[005]",
+          "round": 5,
+          "phase": "measure",
+          "ackMs": 268.7753999999986,
+          "peerMs": 399.6362999999983,
+          "seenPeers": 9
+        },
+        {
+          "id": "e84b59e1-3b8f-4f63-a6f7-0494f7d0cfd4",
+          "owner": 0,
+          "block": "b5a54ee4-da2d-4b0f-87ef-765ad68b7402",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 349.18339999999444,
+          "peerMs": 959.7825000000012,
+          "seenPeers": 9
+        },
+        {
+          "id": "d5257ac6-26f8-4cc9-9232-d22c223937e2",
+          "owner": 1,
+          "block": "c0be983e-44f2-4e44-bfb0-d71c26722ca1",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 58.41500000000815,
+          "peerMs": 547.925700000007,
+          "seenPeers": 9
+        },
+        {
+          "id": "a002821f-fda8-4e14-bca1-946bd5d1204f",
+          "owner": 2,
+          "block": "bfad2bf1-0cf2-42e0-b07d-8c4ac41bd049",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 238.51970000000438,
+          "peerMs": 547.7731000000058,
+          "seenPeers": 9
+        },
+        {
+          "id": "9ca5544f-2292-4f87-9f97-b10441672f1a",
+          "owner": 3,
+          "block": "7ca9a512-f9ec-48df-af3e-1723347b6445",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 79.05290000000969,
+          "peerMs": 547.636400000003,
+          "seenPeers": 9
+        },
+        {
+          "id": "24eb2a0d-fea5-47f6-87fd-52849e460425",
+          "owner": 4,
+          "block": "6bab9280-9e9b-474c-98e4-02420c8e6c33",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 487.55770000000484,
+          "peerMs": 959.141300000003,
+          "seenPeers": 9
+        },
+        {
+          "id": "5ec2b2b8-cb0d-44f7-b5bc-9b44e175334d",
+          "owner": 5,
+          "block": "d7354dff-e2dd-40be-a2b8-0a3c19a18f79",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 151.38700000000244,
+          "peerMs": 547.369200000001,
+          "seenPeers": 9
+        },
+        {
+          "id": "775def46-4f8a-43fb-bd2d-9e73b86cbb55",
+          "owner": 6,
+          "block": "cf1283f3-ebbc-4992-9b16-de0843201a84",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 169.61350000000675,
+          "peerMs": 547.2467000000033,
+          "seenPeers": 9
+        },
+        {
+          "id": "6e2fa0a8-72f9-4760-a049-a19b52f05f01",
+          "owner": 7,
+          "block": "61df1159-4db4-4dde-8c7a-1906daa312aa",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 113.61870000000636,
+          "peerMs": 547.1331000000064,
+          "seenPeers": 9
+        },
+        {
+          "id": "ffd56772-be53-4a00-bfde-b870f0cf4a6e",
+          "owner": 8,
+          "block": "01c2c3c9-3b2f-438e-b7b7-9ba5d0979f39",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 42.87989999999991,
+          "peerMs": 547.0130999999965,
+          "seenPeers": 9
+        },
+        {
+          "id": "a1bf76c3-3fa3-48bd-af3d-98bf2a5b0dc8",
+          "owner": 9,
+          "block": "806eec92-9011-449e-8858-45febfc7b5d1",
+          "marker": "[006]",
+          "round": 6,
+          "phase": "measure",
+          "ackMs": 94.25710000000254,
+          "peerMs": 546.9067000000068,
+          "seenPeers": 9
+        },
+        {
+          "id": "4cf94164-03f9-4896-ba3e-199adeee79ee",
+          "owner": 0,
+          "block": "b5a54ee4-da2d-4b0f-87ef-765ad68b7402",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 270.61969999999565,
+          "peerMs": 456.72859999998764,
+          "seenPeers": 9
+        },
+        {
+          "id": "f7631f38-06ae-4f18-afce-dc307fc86290",
+          "owner": 1,
+          "block": "c0be983e-44f2-4e44-bfb0-d71c26722ca1",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 102.62949999999546,
+          "peerMs": 456.56559999998717,
+          "seenPeers": 9
+        },
+        {
+          "id": "d7b51106-f9c7-4cf3-a489-3e79d11f6307",
+          "owner": 2,
+          "block": "bfad2bf1-0cf2-42e0-b07d-8c4ac41bd049",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 61.777900000000955,
+          "peerMs": 387.7702999999892,
+          "seenPeers": 9
+        },
+        {
+          "id": "33dcfaee-5afa-4254-863a-f716df8963fd",
+          "owner": 3,
+          "block": "7ca9a512-f9ec-48df-af3e-1723347b6445",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 156.2453999999998,
+          "peerMs": 456.31579999999667,
+          "seenPeers": 9
+        },
+        {
+          "id": "cd392311-78b3-4104-86d1-fd9318c724ae",
+          "owner": 4,
+          "block": "6bab9280-9e9b-474c-98e4-02420c8e6c33",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 229.93460000000778,
+          "peerMs": 456.219299999997,
+          "seenPeers": 9
+        },
+        {
+          "id": "1b5defd7-59be-4f46-ac9e-89d893976f53",
+          "owner": 5,
+          "block": "d7354dff-e2dd-40be-a2b8-0a3c19a18f79",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 174.96659999999974,
+          "peerMs": 456.11149999999907,
+          "seenPeers": 9
+        },
+        {
+          "id": "c0c9b0a9-8ae6-4989-bb1a-5257d8852fec",
+          "owner": 6,
+          "block": "cf1283f3-ebbc-4992-9b16-de0843201a84",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 42.22379999999248,
+          "peerMs": 387.3527999999933,
+          "seenPeers": 9
+        },
+        {
+          "id": "63404267-f4ad-4a3a-af6d-dde05c5a6112",
+          "owner": 7,
+          "block": "61df1159-4db4-4dde-8c7a-1906daa312aa",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 138.4539000000077,
+          "peerMs": 455.9517000000051,
+          "seenPeers": 9
+        },
+        {
+          "id": "12edd331-59d9-437a-a496-008da8259332",
+          "owner": 8,
+          "block": "01c2c3c9-3b2f-438e-b7b7-9ba5d0979f39",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 351.1545999999944,
+          "peerMs": 455.8625000000029,
+          "seenPeers": 9
+        },
+        {
+          "id": "ed922c8e-d0f8-4d16-9c5d-b45ebbe7aba4",
+          "owner": 9,
+          "block": "806eec92-9011-449e-8858-45febfc7b5d1",
+          "marker": "[007]",
+          "round": 7,
+          "phase": "measure",
+          "ackMs": 599.3398999999918,
+          "peerMs": 696.3849999999948,
+          "seenPeers": 9
+        },
+        {
+          "id": "19ee6cc3-d622-407a-9a3b-d5c961766827",
+          "owner": 0,
+          "block": "b5a54ee4-da2d-4b0f-87ef-765ad68b7402",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 78.27569999999832,
+          "peerMs": 1015.008600000001,
+          "seenPeers": 9
+        },
+        {
+          "id": "74f17fc2-9b77-4e16-a9fe-3537ff408fff",
+          "owner": 1,
+          "block": "c0be983e-44f2-4e44-bfb0-d71c26722ca1",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 214.99559999999474,
+          "peerMs": 1028.9487999999983,
+          "seenPeers": 9
+        },
+        {
+          "id": "39bbdd82-753d-49b8-8e59-95570807e82c",
+          "owner": 2,
+          "block": "bfad2bf1-0cf2-42e0-b07d-8c4ac41bd049",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 142.007099999988,
+          "peerMs": 1014.537599999996,
+          "seenPeers": 9
+        },
+        {
+          "id": "566c3838-fa28-4c45-acda-bf38520a84f8",
+          "owner": 3,
+          "block": "7ca9a512-f9ec-48df-af3e-1723347b6445",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 356.32189999999537,
+          "peerMs": 1028.6719999999914,
+          "seenPeers": 9
+        },
+        {
+          "id": "01cc916f-0846-43ec-80fb-ff5d152d4e60",
+          "owner": 4,
+          "block": "6bab9280-9e9b-474c-98e4-02420c8e6c33",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 983.2045999999973,
+          "peerMs": 1603.6851000000024,
+          "seenPeers": 9
+        },
+        {
+          "id": "c9ad8aed-0047-4014-ab80-44802498a72e",
+          "owner": 5,
+          "block": "d7354dff-e2dd-40be-a2b8-0a3c19a18f79",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 338.8912999999884,
+          "peerMs": 1028.4577999999892,
+          "seenPeers": 9
+        },
+        {
+          "id": "a022b465-ff6e-4022-a8d2-baea53af08bf",
+          "owner": 6,
+          "block": "cf1283f3-ebbc-4992-9b16-de0843201a84",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 99.11760000001232,
+          "peerMs": 1014.0843000000023,
+          "seenPeers": 9
+        },
+        {
+          "id": "ec8f8ecb-0faa-43de-8533-9a0829d67430",
+          "owner": 7,
+          "block": "61df1159-4db4-4dde-8c7a-1906daa312aa",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 49.80079999999725,
+          "peerMs": 1013.9438000000082,
+          "seenPeers": 9
+        },
+        {
+          "id": "14980eee-e5e9-4407-895a-498f636feb7b",
+          "owner": 8,
+          "block": "01c2c3c9-3b2f-438e-b7b7-9ba5d0979f39",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 454.8301999999967,
+          "peerMs": 1028.0636999999988,
+          "seenPeers": 9
+        },
+        {
+          "id": "8e59b35a-feb0-4c2b-9578-f53fa0fb241c",
+          "owner": 9,
+          "block": "806eec92-9011-449e-8858-45febfc7b5d1",
+          "marker": "[008]",
+          "round": 8,
+          "phase": "measure",
+          "ackMs": 227.2372000000032,
+          "peerMs": 1013.6863000000012,
+          "seenPeers": 9
+        },
+        {
+          "id": "1444efe5-316f-48a5-803c-b44b15e0b5f0",
+          "owner": 0,
+          "block": "b5a54ee4-da2d-4b0f-87ef-765ad68b7402",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 425.41049999999814,
+          "seenPeers": 8
+        },
+        {
+          "id": "8dc695ab-8a0e-43ea-96a4-567e58bb1f3f",
+          "owner": 1,
+          "block": "c0be983e-44f2-4e44-bfb0-d71c26722ca1",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 151.00909999999567,
+          "peerMs": 606.9140000000043,
+          "seenPeers": 9
+        },
+        {
+          "id": "0196b82a-6d2c-4d6a-b7fc-3f87a1804931",
+          "owner": 2,
+          "block": "bfad2bf1-0cf2-42e0-b07d-8c4ac41bd049",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 70.37519999999495,
+          "peerMs": 606.8021000000008,
+          "seenPeers": 9
+        },
+        {
+          "id": "9d534ddd-3876-43fa-a636-086f793e79f6",
+          "owner": 3,
+          "block": "7ca9a512-f9ec-48df-af3e-1723347b6445",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 86.30849999999919,
+          "peerMs": 606.6888999999937,
+          "seenPeers": 9
+        },
+        {
+          "id": "0a9b67e9-1da7-4921-8b90-d1e61fa190ae",
+          "owner": 4,
+          "block": "6bab9280-9e9b-474c-98e4-02420c8e6c33",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 492.8844000000099,
+          "seenPeers": 8
+        },
+        {
+          "id": "3321119e-98fd-4251-9e7c-91c24e02f331",
+          "owner": 5,
+          "block": "d7354dff-e2dd-40be-a2b8-0a3c19a18f79",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 106.53560000000289,
+          "peerMs": 606.4275000000052,
+          "seenPeers": 9
+        },
+        {
+          "id": "d34dcb8e-c571-4099-bb53-2f85bf5f68e6",
+          "owner": 6,
+          "block": "cf1283f3-ebbc-4992-9b16-de0843201a84",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 321.2896000000037,
+          "peerMs": 719.4538999999932,
+          "seenPeers": 9
+        },
+        {
+          "id": "38d11f80-a89a-4df0-9c35-55ad465de98b",
+          "owner": 7,
+          "block": "61df1159-4db4-4dde-8c7a-1906daa312aa",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 625.0583000000042,
+          "seenPeers": 8
+        },
+        {
+          "id": "6bd4ff69-9998-4be9-a5ee-0769cf7f388f",
+          "owner": 8,
+          "block": "01c2c3c9-3b2f-438e-b7b7-9ba5d0979f39",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 260.3081000000093,
+          "peerMs": 719.2321999999986,
+          "seenPeers": 9
+        },
+        {
+          "id": "ddc524ec-b7dd-4645-82ff-cc9133733ae1",
+          "owner": 9,
+          "block": "806eec92-9011-449e-8858-45febfc7b5d1",
+          "marker": "[009]",
+          "round": 9,
+          "phase": "measure",
+          "ackMs": 517.7609999999986,
+          "seenPeers": 8
+        },
+        {
+          "id": "cda0bf27-a9ef-48f4-9036-c11089f14db6",
+          "owner": 0,
+          "block": "b5a54ee4-da2d-4b0f-87ef-765ad68b7402",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 611.214100000012,
+          "seenPeers": 8
+        },
+        {
+          "id": "a2ecfae9-7a71-49b0-a919-439546a9e5a2",
+          "owner": 1,
+          "block": "c0be983e-44f2-4e44-bfb0-d71c26722ca1",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 58.825499999991735,
+          "seenPeers": 8
+        },
+        {
+          "id": "e1cfc6d1-ca6f-4bcb-8dc3-fce38e14f274",
+          "owner": 2,
+          "block": "bfad2bf1-0cf2-42e0-b07d-8c4ac41bd049",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 21.896200000002864,
+          "seenPeers": 8
+        },
+        {
+          "id": "d2167981-1d1e-4121-9855-e9f1fbd88213",
+          "owner": 3,
+          "block": "7ca9a512-f9ec-48df-af3e-1723347b6445",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 791.8302999999869,
+          "seenPeers": 8
+        },
+        {
+          "id": "0332c681-084c-409d-8fc7-7a6bea8a9644",
+          "owner": 4,
+          "block": "6bab9280-9e9b-474c-98e4-02420c8e6c33",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 231.81519999999728,
+          "seenPeers": 8
+        },
+        {
+          "id": "6a82c6a6-d5e9-4be4-ac94-5918ec216e62",
+          "owner": 5,
+          "block": "d7354dff-e2dd-40be-a2b8-0a3c19a18f79",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 104.24109999999928,
+          "seenPeers": 8
+        },
+        {
+          "id": "af2b5d60-e324-43f1-9092-e3c43eda6249",
+          "owner": 6,
+          "block": "cf1283f3-ebbc-4992-9b16-de0843201a84",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 119.76460000000952,
+          "seenPeers": 8
+        },
+        {
+          "id": "e0734ed7-2a30-4842-a4a7-98c07845d8ef",
+          "owner": 7,
+          "block": "61df1159-4db4-4dde-8c7a-1906daa312aa",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 977.3956000000035,
+          "seenPeers": 8
+        },
+        {
+          "id": "e96eb487-8ff0-451a-8178-3054b47f38a1",
+          "owner": 8,
+          "block": "01c2c3c9-3b2f-438e-b7b7-9ba5d0979f39",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "peerMs": 1957.7164000000048,
+          "seenPeers": 9
+        },
+        {
+          "id": "39d02845-8c91-4aa3-9b95-aaf03fafb5e7",
+          "owner": 9,
+          "block": "806eec92-9011-449e-8858-45febfc7b5d1",
+          "marker": "[010]",
+          "round": 10,
+          "phase": "measure",
+          "ackMs": 259.814200000008,
+          "seenPeers": 8
+        },
+        {
+          "id": "8f783855-f88d-4342-a0f4-f0b4137cc676",
+          "owner": 0,
+          "block": "b5a54ee4-da2d-4b0f-87ef-765ad68b7402",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 59.48410000000149,
+          "seenPeers": 8
+        },
+        {
+          "id": "5ca654ad-34df-4c4c-973c-858fe58dc1b6",
+          "owner": 1,
+          "block": "c0be983e-44f2-4e44-bfb0-d71c26722ca1",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 161.35130000000936,
+          "seenPeers": 8
+        },
+        {
+          "id": "b810d075-cc25-4570-bde9-732105aa0421",
+          "owner": 2,
+          "block": "bfad2bf1-0cf2-42e0-b07d-8c4ac41bd049",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 118.97789999999804,
+          "seenPeers": 8
+        },
+        {
+          "id": "1a015c22-3272-4b41-8754-a1014aa1b905",
+          "owner": 3,
+          "block": "7ca9a512-f9ec-48df-af3e-1723347b6445",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 1496.1039000000019,
+          "seenPeers": 8
+        },
+        {
+          "id": "2db727ad-2acb-4d9f-96e0-114dd8e33a06",
+          "owner": 4,
+          "block": "6bab9280-9e9b-474c-98e4-02420c8e6c33",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 278.11750000000757,
+          "seenPeers": 8
+        },
+        {
+          "id": "60033308-0937-48f9-b9dc-14dccbd7b5fe",
+          "owner": 5,
+          "block": "d7354dff-e2dd-40be-a2b8-0a3c19a18f79",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 78.83690000000934,
+          "seenPeers": 8
+        },
+        {
+          "id": "ca84694f-dd64-4c0c-8105-6d7691dd0153",
+          "owner": 6,
+          "block": "cf1283f3-ebbc-4992-9b16-de0843201a84",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 839.4476999999897,
+          "seenPeers": 8
+        },
+        {
+          "id": "28ca25c9-1127-4b0c-bfb9-e5293cfd4125",
+          "owner": 7,
+          "block": "61df1159-4db4-4dde-8c7a-1906daa312aa",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 715.8993000000046,
+          "seenPeers": 8
+        },
+        {
+          "id": "0e653e60-aeb4-4c05-8335-c65b4c8b3ad4",
+          "owner": 8,
+          "block": "01c2c3c9-3b2f-438e-b7b7-9ba5d0979f39",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "peerMs": 2253.553800000009,
+          "seenPeers": 9
+        },
+        {
+          "id": "5aefefe5-88b3-4dbf-8af7-a01a0678481f",
+          "owner": 9,
+          "block": "806eec92-9011-449e-8858-45febfc7b5d1",
+          "marker": "[011]",
+          "round": 11,
+          "phase": "measure",
+          "ackMs": 221.09120000000985,
+          "seenPeers": 8
+        },
+        {
+          "id": "d3202d01-4437-4810-983d-d68af89580f0",
+          "owner": 0,
+          "block": "b5a54ee4-da2d-4b0f-87ef-765ad68b7402",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 65.85929999999644,
+          "seenPeers": 8
+        },
+        {
+          "id": "3da1886f-e7ec-4c03-a2f1-7d42067a0bb8",
+          "owner": 1,
+          "block": "c0be983e-44f2-4e44-bfb0-d71c26722ca1",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 190.66730000000098,
+          "seenPeers": 8
+        },
+        {
+          "id": "db28d7fd-5d54-41f6-ac93-63d1e1461e38",
+          "owner": 2,
+          "block": "bfad2bf1-0cf2-42e0-b07d-8c4ac41bd049",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 48.38230000001204,
+          "seenPeers": 8
+        },
+        {
+          "id": "f2b2f067-d466-451c-9b3d-61fa4d883b5a",
+          "owner": 3,
+          "block": "7ca9a512-f9ec-48df-af3e-1723347b6445",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 973.6198999999906,
+          "seenPeers": 8
+        },
+        {
+          "id": "60073923-086f-4b77-85ef-fd4ac43c8f61",
+          "owner": 4,
+          "block": "6bab9280-9e9b-474c-98e4-02420c8e6c33",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 129.94319999999425,
+          "seenPeers": 8
+        },
+        {
+          "id": "9d3a9132-87c7-4391-b8be-03e837ab8cd2",
+          "owner": 5,
+          "block": "d7354dff-e2dd-40be-a2b8-0a3c19a18f79",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 27.64310000000114,
+          "seenPeers": 8
+        },
+        {
+          "id": "debfe818-b445-462e-9707-6d01834a8a27",
+          "owner": 6,
+          "block": "cf1283f3-ebbc-4992-9b16-de0843201a84",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 1131.6369000000122,
+          "seenPeers": 8
+        },
+        {
+          "id": "d4d0e703-6158-448a-9c81-9f00079e7d40",
+          "owner": 7,
+          "block": "61df1159-4db4-4dde-8c7a-1906daa312aa",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 1587.8564000000042,
+          "seenPeers": 8
+        },
+        {
+          "id": "1a70af93-64ba-47b6-93ab-b9cd7cf36d53",
+          "owner": 8,
+          "block": "01c2c3c9-3b2f-438e-b7b7-9ba5d0979f39",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "d9af684a-07cf-4753-a9d6-4f6599096f58",
+          "owner": 9,
+          "block": "806eec92-9011-449e-8858-45febfc7b5d1",
+          "marker": "[012]",
+          "round": 12,
+          "phase": "measure",
+          "ackMs": 213.71779999999853,
+          "seenPeers": 8
+        },
+        {
+          "id": "dba2184c-33b7-409b-8af8-fd764256c4f3",
+          "owner": 0,
+          "block": "b5a54ee4-da2d-4b0f-87ef-765ad68b7402",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 158.45400000001246,
+          "seenPeers": 8
+        },
+        {
+          "id": "4f7b8938-ac32-4171-9123-d6a56778fc0c",
+          "owner": 1,
+          "block": "c0be983e-44f2-4e44-bfb0-d71c26722ca1",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 65.11439999999129,
+          "seenPeers": 8
+        },
+        {
+          "id": "5c7d6ef2-3213-4c67-a6e6-c087c7910e42",
+          "owner": 2,
+          "block": "bfad2bf1-0cf2-42e0-b07d-8c4ac41bd049",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 176.0280000000057,
+          "seenPeers": 8
+        },
+        {
+          "id": "a4dc5089-ebaf-4733-b07d-1ae2836e35bd",
+          "owner": 3,
+          "block": "7ca9a512-f9ec-48df-af3e-1723347b6445",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 418.8770999999979,
+          "seenPeers": 8
+        },
+        {
+          "id": "ea79839b-c261-4b99-8b92-04ee55f10ad8",
+          "owner": 4,
+          "block": "6bab9280-9e9b-474c-98e4-02420c8e6c33",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 38.08179999999993,
+          "seenPeers": 8
+        },
+        {
+          "id": "8a069348-5013-4a8e-82fe-2518de801499",
+          "owner": 5,
+          "block": "d7354dff-e2dd-40be-a2b8-0a3c19a18f79",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 484.6154000000097,
+          "seenPeers": 8
+        },
+        {
+          "id": "f0555283-d203-41e4-add7-15bbf0b823ac",
+          "owner": 6,
+          "block": "cf1283f3-ebbc-4992-9b16-de0843201a84",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 790.210699999996,
+          "seenPeers": 8
+        },
+        {
+          "id": "60fb21ac-63c5-44a2-9750-7bae3a84a8af",
+          "owner": 7,
+          "block": "61df1159-4db4-4dde-8c7a-1906daa312aa",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 1254.7623000000021,
+          "seenPeers": 8
+        },
+        {
+          "id": "9d67043b-872f-4d06-9cea-ccc57912fd56",
+          "owner": 8,
+          "block": "01c2c3c9-3b2f-438e-b7b7-9ba5d0979f39",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "7ecae811-7013-4f55-9406-19071146514f",
+          "owner": 9,
+          "block": "806eec92-9011-449e-8858-45febfc7b5d1",
+          "marker": "[013]",
+          "round": 13,
+          "phase": "measure",
+          "ackMs": 505.8993999999948,
+          "seenPeers": 8
+        },
+        {
+          "id": "189374f9-2c40-450c-a5ab-9afb104225ad",
+          "owner": 0,
+          "block": "b5a54ee4-da2d-4b0f-87ef-765ad68b7402",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 71.61490000000049,
+          "seenPeers": 8
+        },
+        {
+          "id": "0440635d-6c1c-471b-87a8-da09d5a93564",
+          "owner": 1,
+          "block": "c0be983e-44f2-4e44-bfb0-d71c26722ca1",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 132.0066000000079,
+          "seenPeers": 8
+        },
+        {
+          "id": "694d4253-1a3b-4ae5-b5c8-9ba846c88cd7",
+          "owner": 2,
+          "block": "bfad2bf1-0cf2-42e0-b07d-8c4ac41bd049",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 27.7670999999973,
+          "seenPeers": 8
+        },
+        {
+          "id": "ecd2bd91-8b92-4321-a8f1-7072a210c243",
+          "owner": 3,
+          "block": "7ca9a512-f9ec-48df-af3e-1723347b6445",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 1671.3264999999956,
+          "seenPeers": 8
+        },
+        {
+          "id": "ea048808-58dd-4745-84b2-3e59f45ee448",
+          "owner": 4,
+          "block": "6bab9280-9e9b-474c-98e4-02420c8e6c33",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 369.511599999998,
+          "seenPeers": 8
+        },
+        {
+          "id": "8aa76e15-4e39-4bc9-ae68-4dff468d005a",
+          "owner": 5,
+          "block": "d7354dff-e2dd-40be-a2b8-0a3c19a18f79",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 1269.3938999999955,
+          "seenPeers": 8
+        },
+        {
+          "id": "c8a22ea4-eccb-4541-bff7-a5369d399128",
+          "owner": 6,
+          "block": "cf1283f3-ebbc-4992-9b16-de0843201a84",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 1021.1189000000013,
+          "seenPeers": 8
+        },
+        {
+          "id": "21c41862-247f-441a-b6ea-74520fa38d1c",
+          "owner": 7,
+          "block": "61df1159-4db4-4dde-8c7a-1906daa312aa",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 857.0328000000009,
+          "seenPeers": 8
+        },
+        {
+          "id": "28140e7c-2155-4103-a13e-4756e440101d",
+          "owner": 8,
+          "block": "01c2c3c9-3b2f-438e-b7b7-9ba5d0979f39",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "seenPeers": 0
+        },
+        {
+          "id": "56db3044-a2cd-481d-8731-74c1d22508d0",
+          "owner": 9,
+          "block": "806eec92-9011-449e-8858-45febfc7b5d1",
+          "marker": "[014]",
+          "round": 14,
+          "phase": "measure",
+          "ackMs": 226.6926999999996,
+          "seenPeers": 8
+        }
+      ],
+      "errors": [
+        "client 8 closed 1013",
+        "client 8 disconnected at 12",
+        "client 8 disconnected at 13",
+        "client 8 disconnected at 14",
+        "Timed out waiting for fixture"
+      ],
+      "resources": [
+        {
+          "phase": "before",
+          "hostFreeBytes": 1872916480,
+          "containers": [
+            {
+              "BlockIO": "401MB / 69.1MB",
+              "CPUPerc": "3.04%",
+              "Container": "crm-feasibility-mongo-1",
+              "ID": "14504da8dca6",
+              "MemPerc": "55.37%",
+              "MemUsage": "425.3MiB / 768MiB",
+              "Name": "crm-feasibility-mongo-1",
+              "NetIO": "26.5MB / 65.4MB",
+              "PIDs": "99"
+            },
+            {
+              "BlockIO": "31.6MB / 0B",
+              "CPUPerc": "0.35%",
+              "Container": "crm-feasibility-redis-1",
+              "ID": "1bfb3f4741ef",
+              "MemPerc": "6.61%",
+              "MemUsage": "8.465MiB / 128MiB",
+              "Name": "crm-feasibility-redis-1",
+              "NetIO": "356kB / 364kB",
+              "PIDs": "6"
+            }
+          ],
+          "harnessRss": 82264064
+        },
+        {
+          "phase": "after",
+          "hostFreeBytes": 1782272000,
+          "containers": [
+            {
+              "BlockIO": "401MB / 88MB",
+              "CPUPerc": "5.78%",
+              "Container": "crm-feasibility-mongo-1",
+              "ID": "14504da8dca6",
+              "MemPerc": "55.73%",
+              "MemUsage": "428MiB / 768MiB",
+              "Name": "crm-feasibility-mongo-1",
+              "NetIO": "41.4MB / 125MB",
+              "PIDs": "99"
+            },
+            {
+              "BlockIO": "31.6MB / 0B",
+              "CPUPerc": "0.35%",
+              "Container": "crm-feasibility-redis-1",
+              "ID": "1bfb3f4741ef",
+              "MemPerc": "4.74%",
+              "MemUsage": "6.066MiB / 128MiB",
+              "Name": "crm-feasibility-redis-1",
+              "NetIO": "447kB / 476kB",
+              "PIDs": "6"
+            }
+          ],
+          "harnessRss": 84414464
+        }
+      ],
+      "atMeasurementEnd": {
+        "submitted": 100,
+        "accepted": 92,
+        "peerVisible": 48
+      },
+      "drainMs": 15025.6391,
+      "logicalConvergence": false,
+      "ack": {
+        "count": 95,
+        "p50": 190.66730000000098,
+        "p95": 1254.7623000000021,
+        "p99": null
+      },
+      "peer": {
+        "count": 48,
+        "p50": 547.636400000003,
+        "p95": 1603.6851000000024,
+        "p99": null
+      },
+      "finished": "2026-12-25T10:03:49.596Z"
+    }
+  ],
+  "finished": "2026-12-25T10:03:49.598Z"
+}

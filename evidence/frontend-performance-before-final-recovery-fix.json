@@ -1,0 +1,166 @@
+{
+  "started": "2026-12-25T14:49:49.544Z",
+  "mode": "production Next.js, authenticated editor and frozen review, Lighthouse desktop laboratory navigation",
+  "audits": [
+    {
+      "view": "editor",
+      "url": "http://localhost:3000",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 0.96
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 173.38981701049804,
+          "display": "0.2 s"
+        },
+        "largest-contentful-paint": {
+          "value": 337.4467945373535,
+          "display": "0.3 s"
+        },
+        "cumulative-layout-shift": {
+          "value": 0.004263512498905524,
+          "display": "0.004"
+        },
+        "total-blocking-time": {
+          "value": 0,
+          "display": "0 ms"
+        },
+        "speed-index": {
+          "value": 173.38981701049804,
+          "display": "0.2 s"
+        },
+        "interactive": {
+          "value": 337.4467945373535,
+          "display": "0.3 s"
+        }
+      },
+      "authenticated": true
+    },
+    {
+      "view": "review",
+      "url": "http://localhost:3000/?review=6fd35651-c33d-46a9-8ffa-98b5aec1598d",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 0.96
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 169.40801701049804,
+          "display": "0.2 s"
+        },
+        "largest-contentful-paint": {
+          "value": 287.4370945373535,
+          "display": "0.3 s"
+        },
+        "cumulative-layout-shift": {
+          "value": 0.008327955192189825,
+          "display": "0.008"
+        },
+        "total-blocking-time": {
+          "value": 0,
+          "display": "0 ms"
+        },
+        "speed-index": {
+          "value": 169.40801701049804,
+          "display": "0.2 s"
+        },
+        "interactive": {
+          "value": 287.4370945373536,
+          "display": "0.3 s"
+        }
+      },
+      "authenticated": true
+    }
+  ],
+  "interactionSamples": [
+    {
+      "operation": 0,
+      "automationToDomMs": 15.88630000000012
+    },
+    {
+      "operation": 1,
+      "automationToDomMs": 9.649400000000242
+    },
+    {
+      "operation": 2,
+      "automationToDomMs": 7.8761000000013155
+    },
+    {
+      "operation": 3,
+      "automationToDomMs": 8.885399999999208
+    },
+    {
+      "operation": 4,
+      "automationToDomMs": 7.8127000000004045
+    },
+    {
+      "operation": 5,
+      "automationToDomMs": 7.327900000000227
+    },
+    {
+      "operation": 6,
+      "automationToDomMs": 9.03820000000087
+    },
+    {
+      "operation": 7,
+      "automationToDomMs": 8.016100000000733
+    },
+    {
+      "operation": 8,
+      "automationToDomMs": 7.548600000000079
+    },
+    {
+      "operation": 9,
+      "automationToDomMs": 6.082999999998719
+    },
+    {
+      "operation": 10,
+      "automationToDomMs": 6.910599999999249
+    },
+    {
+      "operation": 11,
+      "automationToDomMs": 6.766099999998914
+    },
+    {
+      "operation": 12,
+      "automationToDomMs": 6.834899999999834
+    },
+    {
+      "operation": 13,
+      "automationToDomMs": 6.821799999999712
+    },
+    {
+      "operation": 14,
+      "automationToDomMs": 6.558199999999488
+    },
+    {
+      "operation": 15,
+      "automationToDomMs": 7.71520000000055
+    },
+    {
+      "operation": 16,
+      "automationToDomMs": 7.177700000000186
+    },
+    {
+      "operation": 17,
+      "automationToDomMs": 6.388600000000224
+    },
+    {
+      "operation": 18,
+      "automationToDomMs": 6.404499999998734
+    },
+    {
+      "operation": 19,
+      "automationToDomMs": 6.168700000000172
+    }
+  ],
+  "checks": {
+    "editorTrace": true,
+    "interactionValuesVerified": true,
+    "reviewNavigationAuthenticated": true
+  },
+  "finished": "2026-12-25T14:50:04.625Z"
+}

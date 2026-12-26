@@ -1,0 +1,71 @@
+name: Verify
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24.24.0'
+          cache: npm
+      - run: docker run --rm -v "$PWD:/repo:ro" zricethezav/gitleaks@sha256:c00b6bd0aeb3071cbcb79009cb16a60dd9e0a7c60e2be9ab65d25e6bc8abbb7f dir /repo --redact --no-banner
+      - run: npm ci --ignore-scripts --no-fund
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: node scripts/check-doc-links.mjs
+      - run: node scripts/evidence-manifest.mjs
+      - run: npm audit --audit-level=high
+      - run: npm sbom --sbom-format cyclonedx > sbom.cdx.json
+      - name: Start authenticated test infrastructure
+        shell: bash
+        run: |
+          set -eu
+          printf 'CRM_MONGO_PASSWORD=%s\nCRM_APP_PASSWORD=%s\n' "$(openssl rand -hex 24)" "$(openssl rand -hex 24)" > .env.feasibility
+          docker compose --env-file .env.feasibility -f infra/compose.feasibility.yml up -d
+          set -a
+          source .env.feasibility
+          set +a
+          docker exec --env CRM_APP_PASSWORD crm-feasibility-mongo-1 bash -ec 'until mongosh --quiet -u "$MONGO_INITDB_ROOT_USERNAME" -p "$MONGO_INITDB_ROOT_PASSWORD" --authenticationDatabase admin --eval "db.adminCommand({ping:1})" >/dev/null 2>&1; do sleep 2; done; mongosh --quiet -u "$MONGO_INITDB_ROOT_USERNAME" -p "$MONGO_INITDB_ROOT_PASSWORD" --authenticationDatabase admin --eval "rs.initiate({_id:\"crmrs\",members:[{_id:0,host:\"localhost:27017\"}]})"; until mongosh --quiet -u "$MONGO_INITDB_ROOT_USERNAME" -p "$MONGO_INITDB_ROOT_PASSWORD" --authenticationDatabase admin --eval "if (!db.hello().isWritablePrimary) quit(1)" >/dev/null 2>&1; do sleep 2; done; mongosh --quiet -u "$MONGO_INITDB_ROOT_USERNAME" -p "$MONGO_INITDB_ROOT_PASSWORD" --authenticationDatabase admin --eval "const app=db.getSiblingDB(\"crm_app\"); app.createUser({user:\"crm_app\",pwd:process.env.CRM_APP_PASSWORD,roles:[{role:\"readWrite\",db:\"crm_app\"}]});"'
+      - run: npx playwright install --with-deps chromium firefox webkit
+      - run: npm run feasibility
+      - run: node --env-file=.env.feasibility node_modules/vitest/vitest.mjs run tests/domain.integration.test.ts tests/convergence.test.ts --reporter=json --outputFile=evidence/domain-integration.json
+      - run: npm run build
+        env:
+          NEXT_PUBLIC_CRM_SECONDARY_API: http://localhost:27482
+      - name: Actual browser and two-gateway checks
+        shell: bash
+        run: |
+          set -eu
+          CRM_REDIS_URL=redis://127.0.0.1:27281 npm run api > gateway-a.log 2>&1 &
+          CRM_REDIS_URL=redis://127.0.0.1:27281 CRM_PORT=27482 npm run api > gateway-b.log 2>&1 &
+          NEXT_PUBLIC_CRM_SECONDARY_API=http://localhost:27482 npm exec next start -- --hostname localhost --port 3000 > web.log 2>&1 &
+          for i in $(seq 1 60); do if curl -fsS http://localhost:27481/health >/dev/null && curl -fsS http://localhost:27482/health >/dev/null && curl -fsS http://localhost:3000 >/dev/null; then break; fi; sleep 1; done
+          curl -fsS http://localhost:27481/health
+          curl -fsS http://localhost:27482/health
+          node tests/dual-gateway.mjs
+          CRM_BROWSER_DUAL=1 node tests/browser-smoke.mjs chromium
+          sleep 60
+          node tests/browser-smoke.mjs firefox
+          node tests/browser-smoke.mjs webkit
+          sleep 60
+          node tests/contracts.mjs
+      - name: Collect verification artifacts
+        if: always()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: verification-evidence
+          path: |
+            evidence/*.json
+            evidence/screenshots/
+            sbom.cdx.json
+            gateway-a.log
+            gateway-b.log
+            web.log
+          if-no-files-found: ignore

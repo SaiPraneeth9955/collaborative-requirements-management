@@ -1,0 +1,48 @@
+{
+  "pdf": {
+    "pages": 8,
+    "format": "A4",
+    "allPagesRenderedAndVisuallyInspected": true,
+    "bytes": 264477,
+    "finalReinspection": {
+      "changedPagesVisuallyInspected": [
+        1,
+        4,
+        5,
+        8
+      ],
+      "unchangedPagesHashMatched": [
+        2,
+        3,
+        6,
+        7
+      ]
+    }
+  },
+  "video": {
+    "durationSeconds": 80.8,
+    "codec": "h264",
+    "width": 1920,
+    "height": 1080,
+    "frames": 2424,
+    "fullDecodePassed": true,
+    "captionCount": 12,
+    "captionTimingValidated": true,
+    "representativeFramesInspectedSeconds": [
+      3,
+      10,
+      20,
+      27,
+      34,
+      40,
+      48,
+      55,
+      63,
+      70,
+      76
+    ],
+    "source": "actual independent browser recording",
+    "bytes": 3018441
+  },
+  "verifiedAt": "2026-12-26T00:58:37.377Z"
+}

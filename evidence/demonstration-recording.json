@@ -1,0 +1,82 @@
+{
+  "started": "2026-12-26T00:45:56.000Z",
+  "scenes": [
+    {
+      "startMs": 315,
+      "title": "A shared specification",
+      "caption": "Two independently authenticated engineers open the same requirements document.",
+      "actor": "both"
+    },
+    {
+      "startMs": 7187,
+      "title": "Concurrent structured editing",
+      "caption": "Morgan authors a functional requirement while Samira adds a separate acceptance criterion.",
+      "actor": "both"
+    },
+    {
+      "startMs": 14366,
+      "title": "Offline continuity",
+      "caption": "Morgan disconnects and edits the requirement locally. The durable status is withdrawn.",
+      "actor": "a"
+    },
+    {
+      "startMs": 18387,
+      "title": "Offline reload",
+      "caption": "Reloading the offline shell restores the local Yjs document from IndexedDB.",
+      "actor": "a"
+    },
+    {
+      "startMs": 24234,
+      "title": "Reconnect and converge",
+      "caption": "The gateway revalidates access and acknowledges the pending update after MongoDB commit.",
+      "actor": "both"
+    },
+    {
+      "startMs": 31435,
+      "title": "Anchored feedback",
+      "caption": "A comment references the requirement identity and relative position, while the draft remains editable.",
+      "actor": "a"
+    },
+    {
+      "startMs": 37529,
+      "title": "Freeze an immutable review",
+      "caption": "A review snapshot captures the current update sequence and canonical content hash.",
+      "actor": "a"
+    },
+    {
+      "startMs": 43629,
+      "title": "Independent approval",
+      "caption": "Samira selects the frozen revision and approves the exact snapshot identity and hash.",
+      "actor": "b"
+    },
+    {
+      "startMs": 51782,
+      "title": "Publish a release baseline",
+      "caption": "Publication references the recorded approval and the same immutable snapshot.",
+      "actor": "b"
+    },
+    {
+      "startMs": 58830,
+      "title": "Continue editing separately",
+      "caption": "The working draft changes again, while the published review remains the original revision.",
+      "actor": "both"
+    },
+    {
+      "startMs": 66886,
+      "title": "Compare before and after",
+      "caption": "The review comparison shows the field-level draft change without modifying frozen requirements.",
+      "actor": "a"
+    }
+  ],
+  "gatewayEndpoints": [
+    [
+      "ws://localhost:27481/v1/collaboration"
+    ],
+    [
+      "ws://localhost:27482/v1/collaboration"
+    ]
+  ],
+  "durationMs": 72968,
+  "success": true,
+  "finished": "2026-12-26T00:47:10.533Z"
+}

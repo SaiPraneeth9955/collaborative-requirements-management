@@ -1,0 +1,22 @@
+{
+  "started": "2026-12-25T14:36:59.725Z",
+  "trials": [
+    {
+      "boundary": "before-update-commit",
+      "trial": 1,
+      "faultLog": "{\"event\":\"fault.boundary\",\"boundary\":\"before-update-commit\",\"identity\":\"349ad9b0-c0a4-46bd-924b-d75d3e0ec9f4\"}",
+      "exitCode": 1,
+      "signal": null,
+      "ackObserved": false,
+      "beforeRetry": {
+        "committed": 0,
+        "updates": 0,
+        "snapshots": 0,
+        "sequence": 0,
+        "watermark": 0
+      }
+    }
+  ],
+  "error": "Boundary timeout",
+  "finished": "2026-12-25T14:37:20.264Z"
+}

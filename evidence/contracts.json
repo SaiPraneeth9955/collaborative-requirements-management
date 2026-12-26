@@ -1,0 +1,261 @@
+{
+  "started": "2026-12-26T01:00:01.040Z",
+  "checks": [
+    {
+      "method": "GET",
+      "path": "/workspaces",
+      "expected": 401,
+      "actual": 401
+    },
+    {
+      "method": "POST",
+      "path": "/register",
+      "expected": 400,
+      "actual": 400
+    },
+    {
+      "method": "POST",
+      "path": "/register",
+      "expected": 403,
+      "actual": 403
+    },
+    {
+      "method": "POST",
+      "path": "/register",
+      "expected": 201,
+      "actual": 201
+    },
+    {
+      "method": "POST",
+      "path": "/login",
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "method": "POST",
+      "path": "/register",
+      "expected": 201,
+      "actual": 201
+    },
+    {
+      "method": "POST",
+      "path": "/login",
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "method": "POST",
+      "path": "/workspaces",
+      "expected": 403,
+      "actual": 403
+    },
+    {
+      "method": "POST",
+      "path": "/workspaces",
+      "expected": 400,
+      "actual": 400
+    },
+    {
+      "method": "POST",
+      "path": "/workspaces",
+      "expected": 413,
+      "actual": 413
+    },
+    {
+      "method": "POST",
+      "path": "/workspaces",
+      "expected": 201,
+      "actual": 201
+    },
+    {
+      "method": "GET",
+      "path": "/workspaces",
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "method": "POST",
+      "path": "/workspaces/:uuid/projects",
+      "expected": 201,
+      "actual": 201
+    },
+    {
+      "method": "POST",
+      "path": "/workspaces/:uuid/projects/:uuid/documents",
+      "expected": 201,
+      "actual": 201
+    },
+    {
+      "method": "GET",
+      "path": "/workspaces/:uuid/documents/:uuid",
+      "expected": 404,
+      "actual": 404
+    },
+    {
+      "method": "GET",
+      "path": "/workspaces/not-a-uuid/documents/:uuid",
+      "expected": 400,
+      "actual": 400
+    },
+    {
+      "method": "GET",
+      "path": "/workspaces/:uuid/projects/:uuid/documents?after[$gt]=x",
+      "expected": 400,
+      "actual": 400
+    },
+    {
+      "method": "GET",
+      "path": "/workspaces/:uuid/projects/:uuid/documents?search=Validation",
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "method": "GET",
+      "path": "/workspaces/:uuid/documents/:uuid",
+      "expected": 403,
+      "actual": 403
+    },
+    {
+      "method": "POST",
+      "path": "/workspaces/:uuid/documents/:uuid/members",
+      "expected": 201,
+      "actual": 201
+    },
+    {
+      "method": "GET",
+      "path": "/workspaces/:uuid/documents/:uuid/access",
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "method": "POST",
+      "path": "/workspaces/:uuid/documents/:uuid/reviews",
+      "expected": 403,
+      "actual": 403
+    },
+    {
+      "method": "POST",
+      "path": "/workspaces/:uuid/documents/:uuid/comments",
+      "expected": 422,
+      "actual": 422
+    },
+    {
+      "websocket": "invalid Origin rejected"
+    },
+    {
+      "websocket": "upgrade rejected",
+      "status": 401
+    },
+    {
+      "websocket": "malformed binary rejected",
+      "status": 422
+    },
+    {
+      "websocket": "valid binary acknowledged"
+    },
+    {
+      "websocket": "reader mutation rejected",
+      "status": 403
+    },
+    {
+      "method": "POST",
+      "path": "/workspaces/:uuid/documents/:uuid/reviews",
+      "expected": 201,
+      "actual": 201
+    },
+    {
+      "method": "GET",
+      "path": "/workspaces/:uuid/documents/:uuid/snapshots/:uuid",
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "method": "GET",
+      "path": "/workspaces/:uuid/documents/:uuid/snapshots/:uuid",
+      "expected": 404,
+      "actual": 404
+    },
+    {
+      "method": "POST",
+      "path": "/workspaces/:uuid/documents/:uuid/comments",
+      "expected": 201,
+      "actual": 201
+    },
+    {
+      "method": "PATCH",
+      "path": "/workspaces/:uuid/documents/:uuid/comments/:uuid",
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "method": "PATCH",
+      "path": "/workspaces/:uuid/documents/:uuid/comments/:uuid",
+      "expected": 404,
+      "actual": 404
+    },
+    {
+      "method": "POST",
+      "path": "/workspaces/:uuid/documents/:uuid/reviews/:uuid/publish",
+      "expected": 422,
+      "actual": 422
+    },
+    {
+      "method": "POST",
+      "path": "/workspaces/:uuid/documents/:uuid/reviews/:uuid/decision",
+      "expected": 409,
+      "actual": 409
+    },
+    {
+      "method": "POST",
+      "path": "/workspaces/:uuid/documents/:uuid/reviews/:uuid/publish",
+      "expected": 403,
+      "actual": 403
+    },
+    {
+      "method": "PATCH",
+      "path": "/workspaces/:uuid/documents/:uuid/members/:uuid",
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "method": "GET",
+      "path": "/workspaces/:uuid/documents/:uuid",
+      "expected": 403,
+      "actual": 403
+    },
+    {
+      "method": "GET",
+      "path": "/workspaces/:uuid/documents/:uuid",
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "method": "POST",
+      "path": "/workspaces/:uuid/documents/:uuid/compact",
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "websocket": "upgrade rejected",
+      "status": 429
+    },
+    {
+      "websocket": "bounded connection work queue closed flooding peer",
+      "code": 1013
+    },
+    {
+      "method": "POST",
+      "path": "/logout",
+      "expected": 204,
+      "actual": 204
+    },
+    {
+      "method": "GET",
+      "path": "/session",
+      "expected": 401,
+      "actual": 401
+    }
+  ],
+  "success": true,
+  "finished": "2026-12-26T01:00:02.262Z"
+}

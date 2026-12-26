@@ -1,0 +1,11 @@
+node_modules
+.next
+.git
+.internal
+.env*
+evidence
+output
+test-results
+playwright-report
+*.tsbuildinfo
+public/demo-source

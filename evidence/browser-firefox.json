@@ -1,0 +1,56 @@
+{
+  "started": "2026-12-26T00:44:57.093Z",
+  "engine": "firefox",
+  "dualBrowser": false,
+  "checks": {
+    "authenticatedIndependentBrowsers": true,
+    "keyboardEditing": true,
+    "concurrentStructuredEditing": true,
+    "anchoredFeedback": true,
+    "reviewApprovalPublication": true,
+    "keyboardApproval": true,
+    "offlineReloadReconnect": true,
+    "structuredRevisionComparison": true,
+    "mobileNoHorizontalOverflow": true,
+    "authenticatedServerRenderedAccount": true,
+    "permissionManagementViaUI": true,
+    "offlinePermissionRevocation": true
+  },
+  "accessibility": [
+    {
+      "view": "editor",
+      "violations": []
+    },
+    {
+      "view": "published-review",
+      "violations": []
+    }
+  ],
+  "responsive": [
+    {
+      "width": 360,
+      "noOverflow": true
+    },
+    {
+      "width": 390,
+      "noOverflow": true
+    },
+    {
+      "width": 768,
+      "noOverflow": true
+    },
+    {
+      "width": 1024,
+      "noOverflow": true
+    },
+    {
+      "width": 1440,
+      "noOverflow": true
+    },
+    {
+      "width": 1920,
+      "noOverflow": true
+    }
+  ],
+  "finished": "2026-12-26T00:45:19.925Z"
+}

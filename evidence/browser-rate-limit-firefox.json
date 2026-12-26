@@ -1,0 +1,9 @@
+{
+  "started": "2026-12-25T09:55:21.907Z",
+  "engine": "firefox",
+  "checks": {},
+  "accessibility": [],
+  "responsive": [],
+  "error": "/register: 429 {\"error\":\"Too many attempts\"}",
+  "finished": "2026-12-25T09:55:22.970Z"
+}

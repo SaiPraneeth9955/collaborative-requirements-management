@@ -1,0 +1,5 @@
+crm-clean-verification-web-1 Up About a minute 127.0.0.1:27500->3000/tcp
+crm-clean-verification-gateway-b-1 Up About a minute 127.0.0.1:27492->27481/tcp
+crm-clean-verification-redis-1 Up About a minute 6379/tcp
+crm-clean-verification-gateway-1 Up About a minute 127.0.0.1:27491->27481/tcp
+crm-clean-verification-mongo-1 Up 2 minutes 27017/tcp

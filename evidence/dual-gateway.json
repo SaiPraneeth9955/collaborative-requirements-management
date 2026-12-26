@@ -1,0 +1,22 @@
+{
+  "started": "2026-12-26T00:49:08.331Z",
+  "checks": {
+    "distributedPresence": true,
+    "concurrentDualGatewayConvergence": true,
+    "missedNotificationDurableCatchUp": true,
+    "afterRedisResume": true,
+    "retransmissionDeduplication": true,
+    "freshConnectionReconstruction": true
+  },
+  "samples": [
+    {
+      "scenario": "two simultaneous updates",
+      "durationMs": 68.23999999999995
+    },
+    {
+      "scenario": "redis paused, durable polling",
+      "durationMs": 1398.8761
+    }
+  ],
+  "finished": "2026-12-26T00:49:10.417Z"
+}

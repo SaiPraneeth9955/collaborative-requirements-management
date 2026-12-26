@@ -1,0 +1,71 @@
+- main:
+  - button "Requirements Management"
+  - text: Checkout recovery specification MO
+  - link "Morgan Ellis":
+    - /url: /account
+  - button "Sign out"
+  - button "← Documents"
+  - text: REQUIREMENTS SPECIFICATION
+  - heading "Checkout recovery specification" [level=1]
+  - status: "Durably saved · #51"
+  - text: 2 requirements You SC 2 connected
+  - button "Working draft" [pressed]
+  - button "Review revisions 0"
+  - button "Access & history"
+  - button "Freeze review revision"
+  - navigation "Requirements outline":
+    - heading "Document outline" [level=2]
+    - button "01 Payment authorization survives interruption"
+    - button "02 Idempotent capture"
+    - button "+ Add requirement"
+  - text: Structured requirements
+  - button "Undo"
+  - button "Redo"
+  - button "+ Requirement"
+  - article:
+    - text: REQ-9F7755E1
+    - combobox "Requirement type":
+      - option "objective"
+      - option "functional" [selected]
+      - option "acceptance"
+      - option "constraint"
+      - option "dependency"
+      - option "non-goal"
+      - option "technical"
+    - combobox "Priority":
+      - option "critical"
+      - option "high"
+      - option "normal" [selected]
+      - option "low"
+    - button "Move requirement up" [disabled]: ↑
+    - button "Move requirement down": ↓
+    - button "Delete requirement": ×
+    - textbox "Requirement title": Payment authorization survives interruption
+    - textbox "Requirement content":
+      - /placeholder: Describe expected behavior and verifiable criteria…
+      - text: Recover an existing authorization on reload, while preserving the payment reference.
+    - button "Feedback (0 open)"
+  - article:
+    - text: REQ-0353C890
+    - combobox "Requirement type":
+      - option "objective"
+      - option "functional" [selected]
+      - option "acceptance"
+      - option "constraint"
+      - option "dependency"
+      - option "non-goal"
+      - option "technical"
+    - combobox "Priority":
+      - option "critical"
+      - option "high"
+      - option "normal" [selected]
+      - option "low"
+    - button "Move requirement up": ↑
+    - button "Move requirement down" [disabled]: ↓
+    - button "Delete requirement": ×
+    - textbox "Requirement title": Idempotent capture
+    - textbox "Requirement content":
+      - /placeholder: Describe expected behavior and verifiable criteria…
+      - text: Retransmitted capture requests return the original result.
+    - paragraph: Another collaborator is working here
+    - button "Feedback (0 open)"

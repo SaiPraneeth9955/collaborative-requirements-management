@@ -1,0 +1,376 @@
+{
+  "workloads": [
+    {
+      "sourceFingerprint": "125c4b861521ab02df11200763acf0d3ed30c0b525c6101142f8a7ce8e6a65e9",
+      "methodology": {
+        "warmupSec": 10,
+        "measureSec": 30,
+        "repetitions": 3,
+        "profiles": [
+          "single"
+        ],
+        "clients": [
+          2,
+          5,
+          10
+        ],
+        "operation": "one deterministic six-character append to client-owned Y.Text per client per second; no update backlog admission cap in generator",
+        "peerVisibility": "all other replicas have observed the exact operation marker",
+        "fixture": "one structured block per client",
+        "mode": "real WebSocket clients, not browser rendering"
+      },
+      "groups": [
+        {
+          "clients": 2,
+          "repetitions": 3,
+          "submitted": 180,
+          "accepted": 180,
+          "peerVisible": 180,
+          "ackP95RangeMs": [
+            48.01690000000235,
+            52.56170000000566
+          ],
+          "peerP95RangeMs": [
+            67.19470000000001,
+            71.34930000000168
+          ],
+          "logicalConvergence": true,
+          "errors": []
+        },
+        {
+          "clients": 5,
+          "repetitions": 3,
+          "submitted": 450,
+          "accepted": 450,
+          "peerVisible": 450,
+          "ackP95RangeMs": [
+            184.61019999999553,
+            597.0954999999958
+          ],
+          "peerP95RangeMs": [
+            256.4363000000012,
+            1387.2883999999904
+          ],
+          "logicalConvergence": true,
+          "errors": []
+        },
+        {
+          "clients": 10,
+          "repetitions": 3,
+          "submitted": 900,
+          "accepted": 899,
+          "peerVisible": 880,
+          "ackP95RangeMs": [
+            680.8188000000082,
+            732.522100000002
+          ],
+          "peerP95RangeMs": [
+            962.7748000000138,
+            1064.168799999985
+          ],
+          "logicalConvergence": true,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "sourceFingerprint": "125c4b861521ab02df11200763acf0d3ed30c0b525c6101142f8a7ce8e6a65e9",
+      "methodology": {
+        "warmupSec": 10,
+        "measureSec": 30,
+        "repetitions": 3,
+        "profiles": [
+          "dual"
+        ],
+        "clients": [
+          2,
+          5,
+          10
+        ],
+        "operation": "one deterministic six-character append to client-owned Y.Text per client per second; no update backlog admission cap in generator",
+        "peerVisibility": "all other replicas have observed the exact operation marker",
+        "fixture": "one structured block per client",
+        "mode": "real WebSocket clients, not browser rendering"
+      },
+      "groups": [
+        {
+          "clients": 2,
+          "repetitions": 3,
+          "submitted": 180,
+          "accepted": 180,
+          "peerVisible": 180,
+          "ackP95RangeMs": [
+            49.8634999999922,
+            53.980600000002596
+          ],
+          "peerP95RangeMs": [
+            70.10989999999583,
+            77.72369999998773
+          ],
+          "logicalConvergence": true,
+          "errors": []
+        },
+        {
+          "clients": 5,
+          "repetitions": 3,
+          "submitted": 450,
+          "accepted": 450,
+          "peerVisible": 450,
+          "ackP95RangeMs": [
+            148.32910000000265,
+            169.98080000001937
+          ],
+          "peerP95RangeMs": [
+            198.1694000000134,
+            224.39960000000428
+          ],
+          "logicalConvergence": true,
+          "errors": []
+        },
+        {
+          "clients": 10,
+          "repetitions": 3,
+          "submitted": 900,
+          "accepted": 900,
+          "peerVisible": 900,
+          "ackP95RangeMs": [
+            445.35129999998026,
+            462.3556000000099
+          ],
+          "peerP95RangeMs": [
+            634.6748999999836,
+            714.1985999999451
+          ],
+          "logicalConvergence": true,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "sourceFingerprint": "b1bd5d8ca49b8268b77c1a5f635585a52e8ba1d597ef5d6e01d2ff6f1392fd8f",
+      "methodology": {
+        "warmupSec": 30,
+        "measureSec": 60,
+        "repetitions": 1,
+        "profiles": [
+          "dual"
+        ],
+        "clients": [
+          10
+        ],
+        "operation": "one deterministic five-character append to client-owned Y.Text per client per second; no update backlog admission cap in generator",
+        "peerVisibility": "all other replicas have observed the exact operation marker",
+        "fixture": "one structured block per client plus fixed-size extra requirements",
+        "extraBlocks": 60,
+        "mode": "real WebSocket clients, not browser rendering"
+      },
+      "groups": [
+        {
+          "clients": 10,
+          "repetitions": 1,
+          "submitted": 600,
+          "accepted": 598,
+          "peerVisible": 580,
+          "ackP95RangeMs": [
+            787.3730999999971,
+            787.3730999999971
+          ],
+          "peerP95RangeMs": [
+            1994.1668999999965,
+            1994.1668999999965
+          ],
+          "logicalConvergence": true,
+          "errors": []
+        }
+      ]
+    }
+  ],
+  "crashes": {
+    "trials": 10,
+    "passed": 10,
+    "byBoundary": {
+      "before-update-commit": [
+        {
+          "success": true,
+          "ackObserved": false,
+          "recoveryMs": 64844.56079999999
+        },
+        {
+          "success": true,
+          "ackObserved": false,
+          "recoveryMs": 87206.1081
+        }
+      ],
+      "after-update-commit": [
+        {
+          "success": true,
+          "ackObserved": false,
+          "recoveryMs": 62.25600000002305
+        },
+        {
+          "success": true,
+          "ackObserved": false,
+          "recoveryMs": 69.00899999999092
+        }
+      ],
+      "after-ack-before-broadcast": [
+        {
+          "success": true,
+          "ackObserved": true,
+          "recoveryMs": 68.56450000000768
+        },
+        {
+          "success": true,
+          "ackObserved": true,
+          "recoveryMs": 84.03820000000997
+        }
+      ],
+      "during-snapshot": [
+        {
+          "success": true,
+          "ackObserved": false
+        },
+        {
+          "success": true,
+          "ackObserved": false
+        }
+      ],
+      "during-compaction": [
+        {
+          "success": true,
+          "ackObserved": false
+        },
+        {
+          "success": true,
+          "ackObserved": false
+        }
+      ]
+    }
+  },
+  "backup": {
+    "success": true,
+    "backupMs": 468.92039999999974,
+    "restoreMs": 2099.9094000000005,
+    "counts": {
+      "organizations": 1,
+      "users": 2,
+      "projects": 1,
+      "memberships": 2,
+      "documents": 1,
+      "crdt_updates": 1,
+      "update_receipts": 2,
+      "snapshots": 2,
+      "reviews": 1,
+      "review_decisions": 1,
+      "release_baselines": 1,
+      "anchored_comments": 1,
+      "audit_records": 3
+    }
+  },
+  "database": {
+    "projectListing": {
+      "beforeExamined": 4000,
+      "afterExamined": 25,
+      "returned": 25
+    },
+    "updateReconstruction": {
+      "beforeExamined": 12000,
+      "afterExamined": 60,
+      "returned": 60
+    },
+    "latestSnapshot": {
+      "beforeExamined": 2000,
+      "afterExamined": 1,
+      "returned": 1
+    },
+    "reviewDecisions": {
+      "beforeExamined": 2000,
+      "afterExamined": 1,
+      "returned": 1
+    },
+    "titleSearch": {
+      "beforeExamined": 4000,
+      "afterExamined": 25,
+      "returned": 25
+    }
+  },
+  "frontend": [
+    {
+      "view": "editor",
+      "url": "http://localhost:3000",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 0.96
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 173.45931701049804,
+          "display": "0.2 s"
+        },
+        "largest-contentful-paint": {
+          "value": 304.86830000000003,
+          "display": "0.3 s"
+        },
+        "cumulative-layout-shift": {
+          "value": 0.003883035745556432,
+          "display": "0.004"
+        },
+        "total-blocking-time": {
+          "value": 0,
+          "display": "0 ms"
+        },
+        "speed-index": {
+          "value": 173.45931701049804,
+          "display": "0.2 s"
+        },
+        "interactive": {
+          "value": 304.8683000000001,
+          "display": "0.3 s"
+        }
+      },
+      "authenticated": true
+    },
+    {
+      "view": "review",
+      "url": "http://localhost:3000/?review=4bd8ad24-9af0-4503-8ff7-cdc04954124b",
+      "scores": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 0.96
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 169.44346701049804,
+          "display": "0.2 s"
+        },
+        "largest-contentful-paint": {
+          "value": 275.8164945373535,
+          "display": "0.3 s"
+        },
+        "cumulative-layout-shift": {
+          "value": 0.007947478438840732,
+          "display": "0.008"
+        },
+        "total-blocking-time": {
+          "value": 0,
+          "display": "0 ms"
+        },
+        "speed-index": {
+          "value": 169.44346701049804,
+          "display": "0.2 s"
+        },
+        "interactive": {
+          "value": 275.8164945373535,
+          "display": "0.3 s"
+        }
+      },
+      "authenticated": true
+    }
+  ],
+  "domain": {
+    "passed": 7,
+    "total": 7,
+    "success": true
+  }
+}

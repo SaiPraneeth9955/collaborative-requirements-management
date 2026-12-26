@@ -1,0 +1,489 @@
+{
+  "database": "crm_explain_5c32c1b62d144b94a1924ef7939dd06c",
+  "started": "2026-12-25T09:59:43.426Z",
+  "fixture": {
+    "documents": 4000,
+    "updates": 12000,
+    "snapshots": 2000,
+    "reviews": 2000
+  },
+  "before": {
+    "projectListing": {
+      "returned": 25,
+      "examined": 4000,
+      "keysExamined": 0,
+      "executionMs": 1,
+      "plan": {
+        "isCached": false,
+        "stage": "SORT",
+        "sortPattern": {
+          "key": 1
+        },
+        "memLimit": 104857600,
+        "limitAmount": 25,
+        "type": "simple",
+        "inputStage": {
+          "stage": "COLLSCAN",
+          "filter": {
+            "$and": [
+              {
+                "project": {
+                  "$eq": "project-2"
+                }
+              },
+              {
+                "tenant": {
+                  "$eq": "tenant-1"
+                }
+              },
+              {
+                "key": {
+                  "$gt": "00001000"
+                }
+              }
+            ]
+          },
+          "direction": "forward"
+        }
+      }
+    },
+    "updateReconstruction": {
+      "returned": 60,
+      "examined": 12000,
+      "keysExamined": 0,
+      "executionMs": 3,
+      "plan": {
+        "isCached": false,
+        "stage": "SORT",
+        "sortPattern": {
+          "sequence": 1
+        },
+        "memLimit": 104857600,
+        "type": "simple",
+        "inputStage": {
+          "stage": "COLLSCAN",
+          "filter": {
+            "$and": [
+              {
+                "document": {
+                  "$eq": "document-1"
+                }
+              },
+              {
+                "tenant": {
+                  "$eq": "tenant-1"
+                }
+              },
+              {
+                "sequence": {
+                  "$lte": 90
+                }
+              },
+              {
+                "sequence": {
+                  "$gt": 30
+                }
+              }
+            ]
+          },
+          "direction": "forward"
+        }
+      }
+    },
+    "latestSnapshot": {
+      "returned": 1,
+      "examined": 2000,
+      "keysExamined": 0,
+      "executionMs": 0,
+      "plan": {
+        "isCached": false,
+        "stage": "SORT",
+        "sortPattern": {
+          "sequence": -1
+        },
+        "memLimit": 104857600,
+        "limitAmount": 1,
+        "type": "simple",
+        "inputStage": {
+          "stage": "COLLSCAN",
+          "filter": {
+            "$and": [
+              {
+                "document": {
+                  "$eq": "document-1"
+                }
+              },
+              {
+                "kind": {
+                  "$eq": "compaction"
+                }
+              },
+              {
+                "tenant": {
+                  "$eq": "tenant-1"
+                }
+              },
+              {
+                "sequence": {
+                  "$lte": 20
+                }
+              }
+            ]
+          },
+          "direction": "forward"
+        }
+      }
+    },
+    "reviewDecisions": {
+      "returned": 1,
+      "examined": 2000,
+      "keysExamined": 0,
+      "executionMs": 1,
+      "plan": {
+        "isCached": false,
+        "stage": "COLLSCAN",
+        "filter": {
+          "$and": [
+            {
+              "document": {
+                "$eq": "document-1"
+              }
+            },
+            {
+              "review": {
+                "$eq": "review-3"
+              }
+            },
+            {
+              "tenant": {
+                "$eq": "tenant-1"
+              }
+            }
+          ]
+        },
+        "direction": "forward"
+      }
+    },
+    "titleSearch": {
+      "returned": 25,
+      "examined": 4000,
+      "keysExamined": 0,
+      "executionMs": 1,
+      "plan": {
+        "isCached": false,
+        "stage": "SORT",
+        "sortPattern": {
+          "key": 1
+        },
+        "memLimit": 104857600,
+        "limitAmount": 25,
+        "type": "simple",
+        "inputStage": {
+          "stage": "COLLSCAN",
+          "filter": {
+            "$and": [
+              {
+                "project": {
+                  "$eq": "project-2"
+                }
+              },
+              {
+                "tenant": {
+                  "$eq": "tenant-1"
+                }
+              },
+              {
+                "title": {
+                  "$regex": "Specification",
+                  "$options": "i"
+                }
+              }
+            ]
+          },
+          "direction": "forward"
+        }
+      }
+    }
+  },
+  "storageBefore": {
+    "documents": {
+      "size": 496890,
+      "storageSize": 4096,
+      "totalIndexSize": 4096
+    },
+    "crdt_updates": {
+      "size": 1902000,
+      "storageSize": 4096,
+      "totalIndexSize": 4096
+    },
+    "snapshots": {
+      "size": 260332,
+      "storageSize": 4096,
+      "totalIndexSize": 4096
+    },
+    "review_decisions": {
+      "size": 230200,
+      "storageSize": 4096,
+      "totalIndexSize": 4096
+    }
+  },
+  "after": {
+    "projectListing": {
+      "returned": 25,
+      "examined": 25,
+      "keysExamined": 25,
+      "executionMs": 2,
+      "plan": {
+        "isCached": false,
+        "stage": "LIMIT",
+        "limitAmount": 25,
+        "inputStage": {
+          "stage": "FETCH",
+          "inputStage": {
+            "stage": "IXSCAN",
+            "keyPattern": {
+              "tenant": 1,
+              "project": 1,
+              "key": 1
+            },
+            "indexName": "tenant_1_project_1_key_1",
+            "isMultiKey": false,
+            "multiKeyPaths": {
+              "tenant": [],
+              "project": [],
+              "key": []
+            },
+            "isUnique": false,
+            "isSparse": false,
+            "isPartial": false,
+            "indexVersion": 2,
+            "direction": "forward",
+            "indexBounds": {
+              "tenant": [
+                "[\"tenant-1\", \"tenant-1\"]"
+              ],
+              "project": [
+                "[\"project-2\", \"project-2\"]"
+              ],
+              "key": [
+                "(\"00001000\", {})"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "updateReconstruction": {
+      "returned": 60,
+      "examined": 60,
+      "keysExamined": 60,
+      "executionMs": 0,
+      "plan": {
+        "isCached": false,
+        "stage": "FETCH",
+        "inputStage": {
+          "stage": "IXSCAN",
+          "keyPattern": {
+            "tenant": 1,
+            "document": 1,
+            "sequence": 1
+          },
+          "indexName": "tenant_1_document_1_sequence_1",
+          "isMultiKey": false,
+          "multiKeyPaths": {
+            "tenant": [],
+            "document": [],
+            "sequence": []
+          },
+          "isUnique": false,
+          "isSparse": false,
+          "isPartial": false,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+            "tenant": [
+              "[\"tenant-1\", \"tenant-1\"]"
+            ],
+            "document": [
+              "[\"document-1\", \"document-1\"]"
+            ],
+            "sequence": [
+              "(30, 90]"
+            ]
+          }
+        }
+      }
+    },
+    "latestSnapshot": {
+      "returned": 1,
+      "examined": 1,
+      "keysExamined": 1,
+      "executionMs": 1,
+      "plan": {
+        "isCached": false,
+        "stage": "LIMIT",
+        "limitAmount": 1,
+        "inputStage": {
+          "stage": "FETCH",
+          "inputStage": {
+            "stage": "IXSCAN",
+            "keyPattern": {
+              "tenant": 1,
+              "document": 1,
+              "kind": 1,
+              "sequence": -1
+            },
+            "indexName": "tenant_1_document_1_kind_1_sequence_-1",
+            "isMultiKey": false,
+            "multiKeyPaths": {
+              "tenant": [],
+              "document": [],
+              "kind": [],
+              "sequence": []
+            },
+            "isUnique": false,
+            "isSparse": false,
+            "isPartial": false,
+            "indexVersion": 2,
+            "direction": "forward",
+            "indexBounds": {
+              "tenant": [
+                "[\"tenant-1\", \"tenant-1\"]"
+              ],
+              "document": [
+                "[\"document-1\", \"document-1\"]"
+              ],
+              "kind": [
+                "[\"compaction\", \"compaction\"]"
+              ],
+              "sequence": [
+                "[20, -inf.0]"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "reviewDecisions": {
+      "returned": 1,
+      "examined": 1,
+      "keysExamined": 1,
+      "executionMs": 1,
+      "plan": {
+        "isCached": false,
+        "stage": "FETCH",
+        "inputStage": {
+          "stage": "IXSCAN",
+          "keyPattern": {
+            "tenant": 1,
+            "document": 1,
+            "review": 1,
+            "reviewer": 1
+          },
+          "indexName": "tenant_1_document_1_review_1_reviewer_1",
+          "isMultiKey": false,
+          "multiKeyPaths": {
+            "tenant": [],
+            "document": [],
+            "review": [],
+            "reviewer": []
+          },
+          "isUnique": false,
+          "isSparse": false,
+          "isPartial": false,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+            "tenant": [
+              "[\"tenant-1\", \"tenant-1\"]"
+            ],
+            "document": [
+              "[\"document-1\", \"document-1\"]"
+            ],
+            "review": [
+              "[\"review-3\", \"review-3\"]"
+            ],
+            "reviewer": [
+              "[MinKey, MaxKey]"
+            ]
+          }
+        }
+      }
+    },
+    "titleSearch": {
+      "returned": 25,
+      "examined": 25,
+      "keysExamined": 25,
+      "executionMs": 0,
+      "plan": {
+        "isCached": false,
+        "stage": "LIMIT",
+        "limitAmount": 25,
+        "inputStage": {
+          "stage": "FETCH",
+          "filter": {
+            "title": {
+              "$regex": "Specification",
+              "$options": "i"
+            }
+          },
+          "inputStage": {
+            "stage": "IXSCAN",
+            "keyPattern": {
+              "tenant": 1,
+              "project": 1,
+              "key": 1
+            },
+            "indexName": "tenant_1_project_1_key_1",
+            "isMultiKey": false,
+            "multiKeyPaths": {
+              "tenant": [],
+              "project": [],
+              "key": []
+            },
+            "isUnique": false,
+            "isSparse": false,
+            "isPartial": false,
+            "indexVersion": 2,
+            "direction": "forward",
+            "indexBounds": {
+              "tenant": [
+                "[\"tenant-1\", \"tenant-1\"]"
+              ],
+              "project": [
+                "[\"project-2\", \"project-2\"]"
+              ],
+              "key": [
+                "[MinKey, MaxKey]"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "storageAfter": {
+    "documents": {
+      "size": 496890,
+      "storageSize": 4096,
+      "totalIndexSize": 94208
+    },
+    "crdt_updates": {
+      "size": 1902000,
+      "storageSize": 266240,
+      "totalIndexSize": 450560
+    },
+    "snapshots": {
+      "size": 260332,
+      "storageSize": 49152,
+      "totalIndexSize": 94208
+    },
+    "review_decisions": {
+      "size": 230200,
+      "storageSize": 45056,
+      "totalIndexSize": 114688
+    }
+  },
+  "success": true,
+  "finished": "2026-12-25T09:59:44.009Z"
+}

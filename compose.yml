@@ -1,0 +1,81 @@
+name: collaborative-requirements-management
+services:
+  mongo:
+    image: mongo:8.0@sha256:409c6c0c62512e19f2b24460e17d5114ed147d555ef4b782d72c902cb816c81c
+    mem_limit: 768m
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: crm_admin
+      MONGO_INITDB_ROOT_PASSWORD: ${CRM_MONGO_PASSWORD:?Set CRM_MONGO_PASSWORD}
+    entrypoint: ["/bin/bash", "-ec"]
+    command:
+      - |
+        umask 077
+        if [ ! -s /data/configdb/replica.key ]; then openssl rand -base64 512 > /data/configdb/replica.key; fi
+        chown mongodb:mongodb /data/configdb/replica.key
+        exec docker-entrypoint.sh mongod --replSet crmrs --keyFile /data/configdb/replica.key --bind_ip_all --wiredTigerCacheSizeGB 0.25
+    volumes:
+      - mongo-data:/data/db
+      - mongo-config:/data/configdb
+  init-db:
+    image: mongo:8.0@sha256:409c6c0c62512e19f2b24460e17d5114ed147d555ef4b782d72c902cb816c81c
+    depends_on: [mongo]
+    environment:
+      CRM_MONGO_HOST: mongo:27017
+      CRM_REPLICA_HOST: mongo:27017
+      CRM_MONGO_PASSWORD: ${CRM_MONGO_PASSWORD:?Set CRM_MONGO_PASSWORD}
+      CRM_APP_PASSWORD: ${CRM_APP_PASSWORD:?Set CRM_APP_PASSWORD}
+    entrypoint: ["/bin/sh", "/init-db.sh"]
+    volumes:
+      - ./infra/init-db.sh:/init-db.sh:ro
+  redis:
+    image: redis:7.4-alpine@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
+    profiles: [dual]
+    mem_limit: 128m
+    command: ["redis-server", "--maxmemory", "64mb", "--maxmemory-policy", "noeviction", "--save", "", "--appendonly", "no"]
+  gateway:
+    build:
+      context: .
+      target: gateway
+    mem_limit: 512m
+    environment:
+      CRM_MONGO_URI: mongodb://crm_app:${CRM_APP_PASSWORD:?Set CRM_APP_PASSWORD}@mongo:27017/crm_app?authSource=crm_app&replicaSet=crmrs&directConnection=true
+      CRM_WEB_ORIGIN: http://localhost:27500
+      CRM_PORT: 27481
+      CRM_REDIS_URL: ${CRM_REDIS_URL:-}
+    depends_on:
+      init-db:
+        condition: service_completed_successfully
+    ports: ["127.0.0.1:27491:27481"]
+  gateway-b:
+    profiles: [dual]
+    build:
+      context: .
+      target: gateway
+    mem_limit: 512m
+    environment:
+      CRM_MONGO_URI: mongodb://crm_app:${CRM_APP_PASSWORD:?Set CRM_APP_PASSWORD}@mongo:27017/crm_app?authSource=crm_app&replicaSet=crmrs&directConnection=true
+      CRM_WEB_ORIGIN: http://localhost:27500
+      CRM_PORT: 27481
+      CRM_REDIS_URL: redis://redis:6379
+    depends_on:
+      init-db:
+        condition: service_completed_successfully
+      redis:
+        condition: service_started
+    ports: ["127.0.0.1:27492:27481"]
+  web:
+    build:
+      context: .
+      target: web
+      args:
+        NEXT_PUBLIC_CRM_API: http://localhost:27491
+        NEXT_PUBLIC_CRM_SECONDARY_API: ${CRM_SECONDARY_API:-}
+    mem_limit: 512m
+    environment:
+      CRM_SERVER_API: http://gateway:27481
+    depends_on: [gateway]
+    ports: ["127.0.0.1:27500:3000"]
+volumes:
+  mongo-data:
+  mongo-config:
+

@@ -1,0 +1,1 @@
+{"mongoVersion":"8.0.40","redisVersion":"7.4.12","dockerVersion":"29.10.2","nodeVersion":"24.20.0","npmVersion":"11.19.0","physicalRamBytes":16387997696,"preflightAvailableRamBytes":2067505152,"dockerMemoryBytes":7935496192,"mongoObservedMiB":420,"redisObservedMiB":6.707,"profile":"isolated feasibility, one point-in-time sample"}

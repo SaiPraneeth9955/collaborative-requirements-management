@@ -1,0 +1,3 @@
+{"BlockIO":"45.6MB / 3.67MB","CPUPerc":"1.26%","Container":"crm-clean-verification-mongo-1","ID":"a7233d720022","MemPerc":"33.63%","MemUsage":"258.3MiB / 768MiB","Name":"crm-clean-verification-mongo-1","NetIO":"1.05MB / 2.58MB","PIDs":"94"}
+{"BlockIO":"32.8MB / 106kB","CPUPerc":"0.34%","Container":"crm-clean-verification-gateway-1","ID":"cb062b708801","MemPerc":"20.76%","MemUsage":"106.3MiB / 512MiB","Name":"crm-clean-verification-gateway-1","NetIO":"2.63MB / 1.15MB","PIDs":"24"}
+{"BlockIO":"3.96MB / 0B","CPUPerc":"0.00%","Container":"crm-clean-verification-web-1","ID":"bbcb65a7aabb","MemPerc":"8.46%","MemUsage":"43.3MiB / 512MiB","Name":"crm-clean-verification-web-1","NetIO":"35.9kB / 483kB","PIDs":"11"}

@@ -1,0 +1,19 @@
+{
+  "started": "2026-12-26T00:50:45.868Z",
+  "checks": {
+    "ongoingGatewayDurability": true,
+    "abruptPresenceExpiry": true,
+    "restartedGatewayReconstruction": true,
+    "postRestartCollaboration": true
+  },
+  "samples": {
+    "presenceExpiryMs": 14762.446399999999,
+    "restartAndCatchupMs": 3469.378399999998
+  },
+  "terminated": {
+    "code": null,
+    "signal": "SIGKILL"
+  },
+  "success": true,
+  "finished": "2026-12-26T00:51:07.075Z"
+}

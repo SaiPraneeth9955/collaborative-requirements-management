@@ -1,0 +1,6 @@
+*.sh text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+# Checksums cover the exact recorded evidence and presentation bytes.
+evidence/** -text
+output/** -text

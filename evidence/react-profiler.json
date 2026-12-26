@@ -1,0 +1,341 @@
+{
+  "started": "2026-12-26T00:57:48.112Z",
+  "mode": "Next.js production profiling build (--profile), separate from ordinary Lighthouse build",
+  "samples": [
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.4000000059604645,
+      "baseDuration": 0.29999998211860657,
+      "startTime": 3694.800000011921,
+      "commitTime": 3695.2000000178814
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.20000001788139343,
+      "baseDuration": 0.20000001788139343,
+      "startTime": 3698.4000000059605,
+      "commitTime": 3698.7000000178814
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.19999998807907104,
+      "baseDuration": 0.19999998807907104,
+      "startTime": 3721.7000000178814,
+      "commitTime": 3722.2000000178814
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.10000002384185791,
+      "baseDuration": 0,
+      "startTime": 3732.9000000059605,
+      "commitTime": 3733.2000000178814
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.19999998807907104,
+      "baseDuration": 0.09999999403953552,
+      "startTime": 3756,
+      "commitTime": 3756.4000000059605
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.09999999403953552,
+      "baseDuration": 0,
+      "startTime": 3778.0999999940395,
+      "commitTime": 3778.5
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.19999998807907104,
+      "baseDuration": 0.09999999403953552,
+      "startTime": 3804.300000011921,
+      "commitTime": 3804.5999999940395
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.09999999403953552,
+      "baseDuration": 0,
+      "startTime": 3814.7000000178814,
+      "commitTime": 3815
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.20000001788139343,
+      "baseDuration": 0.10000002384185791,
+      "startTime": 3839.0999999940395,
+      "commitTime": 3839.5
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.20000001788139343,
+      "baseDuration": 0.20000001788139343,
+      "startTime": 3849.0999999940395,
+      "commitTime": 3849.4000000059605
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.30000001192092896,
+      "baseDuration": 0.20000001788139343,
+      "startTime": 3877.0999999940395,
+      "commitTime": 3877.5999999940395
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.30000001192092896,
+      "baseDuration": 0.30000001192092896,
+      "startTime": 3887.0999999940395,
+      "commitTime": 3887.5
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.20000001788139343,
+      "baseDuration": 0.20000001788139343,
+      "startTime": 3913,
+      "commitTime": 3913.300000011921
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.30000001192092896,
+      "baseDuration": 0.10000002384185791,
+      "startTime": 3923.5999999940395,
+      "commitTime": 3924
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.09999999403953552,
+      "baseDuration": 0.09999999403953552,
+      "startTime": 3946.800000011921,
+      "commitTime": 3947.0999999940395
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.19999998807907104,
+      "baseDuration": 0.19999998807907104,
+      "startTime": 3964.0999999940395,
+      "commitTime": 3964.5
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.20000001788139343,
+      "baseDuration": 0.20000001788139343,
+      "startTime": 3992.4000000059605,
+      "commitTime": 3992.7000000178814
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.29999998211860657,
+      "baseDuration": 0.19999998807907104,
+      "startTime": 4002.7000000178814,
+      "commitTime": 4003
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.09999999403953552,
+      "baseDuration": 0.09999999403953552,
+      "startTime": 4026.300000011921,
+      "commitTime": 4026.7000000178814
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.20000001788139343,
+      "baseDuration": 0.20000001788139343,
+      "startTime": 4036.0999999940395,
+      "commitTime": 4036.4000000059605
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.4000000059604645,
+      "baseDuration": 0.4000000059604645,
+      "startTime": 4062.300000011921,
+      "commitTime": 4062.7000000178814
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0,
+      "baseDuration": 0,
+      "startTime": 4072.0999999940395,
+      "commitTime": 4072.5
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.4000000059604645,
+      "baseDuration": 0.30000001192092896,
+      "startTime": 4094.7000000178814,
+      "commitTime": 4095.2000000178814
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.29999998211860657,
+      "baseDuration": 0.29999998211860657,
+      "startTime": 4115.700000017881,
+      "commitTime": 4116
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.20000001788139343,
+      "baseDuration": 0.20000001788139343,
+      "startTime": 4139.4000000059605,
+      "commitTime": 4139.700000017881
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.09999999403953552,
+      "baseDuration": 0.09999999403953552,
+      "startTime": 4149.0999999940395,
+      "commitTime": 4149.4000000059605
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.5,
+      "baseDuration": 0.20000001788139343,
+      "startTime": 4173.5999999940395,
+      "commitTime": 4174.0999999940395
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.19999998807907104,
+      "baseDuration": 0.19999998807907104,
+      "startTime": 4182.800000011921,
+      "commitTime": 4183
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.19999998807907104,
+      "baseDuration": 0.19999998807907104,
+      "startTime": 4205.4000000059605,
+      "commitTime": 4205.800000011921
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.29999998211860657,
+      "baseDuration": 0.29999998211860657,
+      "startTime": 4215.700000017881,
+      "commitTime": 4216.200000017881
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.19999998807907104,
+      "baseDuration": 0.19999998807907104,
+      "startTime": 4249.200000017881,
+      "commitTime": 4249.700000017881
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.30000001192092896,
+      "baseDuration": 0.20000001788139343,
+      "startTime": 4311.5999999940395,
+      "commitTime": 4312
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.20000001788139343,
+      "baseDuration": 0.09999999403953552,
+      "startTime": 4334.4000000059605,
+      "commitTime": 4334.9000000059605
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.29999998211860657,
+      "baseDuration": 0.29999998211860657,
+      "startTime": 4350.800000011921,
+      "commitTime": 4351.200000017881
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.20000001788139343,
+      "baseDuration": 0,
+      "startTime": 4387.5999999940395,
+      "commitTime": 4387.9000000059605
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.09999999403953552,
+      "baseDuration": 0.09999999403953552,
+      "startTime": 4445.0999999940395,
+      "commitTime": 4445.5
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.29999998211860657,
+      "baseDuration": 0.19999998807907104,
+      "startTime": 4466.300000011921,
+      "commitTime": 4466.700000017881
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.19999998807907104,
+      "baseDuration": 0.09999999403953552,
+      "startTime": 4489.5,
+      "commitTime": 4489.800000011921
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.4000000059604645,
+      "baseDuration": 0.4000000059604645,
+      "startTime": 4513.800000011921,
+      "commitTime": 4514.300000011921
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.30000001192092896,
+      "baseDuration": 0.30000001192092896,
+      "startTime": 4523.0999999940395,
+      "commitTime": 4523.5
+    },
+    {
+      "id": "requirements-editor",
+      "phase": "update",
+      "actualDuration": 0.3999999761581421,
+      "baseDuration": 0.3999999761581421,
+      "startTime": 4546.700000017881,
+      "commitTime": 4547.0999999940395
+    }
+  ],
+  "commitCount": 41,
+  "p50Ms": 0.20000001788139343,
+  "p95Ms": 0.4000000059604645,
+  "blockCount": 20,
+  "localEdits": 20,
+  "success": true,
+  "finished": "2026-12-26T00:57:52.935Z"
+}

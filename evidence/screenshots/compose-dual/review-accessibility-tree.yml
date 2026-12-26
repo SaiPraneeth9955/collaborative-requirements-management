@@ -1,0 +1,39 @@
+- main:
+  - button "Requirements Management"
+  - text: Checkout recovery specification SA
+  - link "Samira Chen":
+    - /url: /account
+  - button "Sign out"
+  - button "← Documents"
+  - text: REQUIREMENTS SPECIFICATION
+  - heading "Checkout recovery specification" [level=1]
+  - status: "Durably saved · #54"
+  - text: 2 requirements You ME 2 connected
+  - button "Working draft"
+  - button "Review revisions 1" [pressed]
+  - button "Access & history"
+  - button "Freeze review revision"
+  - complementary:
+    - heading "Frozen revisions" [level=2]
+    - button "Revision 1 published":
+      - strong: Revision 1
+      - text: published
+  - text: IMMUTABLE SNAPSHOT
+  - heading "Revision 1" [level=2]
+  - paragraph: "published · Update #61"
+  - code: 5df19c7a73afe3691fb79a5a1c0d67ccdca57a92aa91ce5c1b61b54f2ac832a1
+  - button "Request changes" [disabled]
+  - button "Approve" [disabled]
+  - button "Publish baseline" [disabled]
+  - text: Compare revision 1 with
+  - combobox "Compare revision 1 with":
+    - option "Working draft" [selected]
+  - text: 0 added 0 modified 0 removed
+  - article:
+    - text: REQ-76295CE8 · functional · critical
+    - heading "Payment authorization survives interruption" [level=3]
+    - paragraph: Recover an existing authorization on reload, while preserving the payment reference.
+  - article:
+    - text: REQ-A8AE2D11 · functional · normal
+    - heading "Idempotent capture" [level=3]
+    - paragraph: Retransmitted capture requests return the original result.

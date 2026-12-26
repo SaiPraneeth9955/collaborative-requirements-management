@@ -1,0 +1,23 @@
+{
+  "started": "2026-12-25T09:57:57.340Z",
+  "engine": "firefox",
+  "checks": {
+    "authenticatedIndependentBrowsers": true,
+    "concurrentStructuredEditing": true,
+    "anchoredFeedback": true,
+    "reviewApprovalPublication": true
+  },
+  "accessibility": [
+    {
+      "view": "editor",
+      "violations": []
+    },
+    {
+      "view": "published-review",
+      "violations": []
+    }
+  ],
+  "responsive": [],
+  "error": "locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByText(/Durably saved/) to be visible\u001b[22m\n",
+  "finished": "2026-12-25T09:58:39.663Z"
+}
